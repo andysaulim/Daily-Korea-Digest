@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 48.18
+  },
+  {
+   "startTime": 48.18,
+   "title": "Bank of Korea resumes rate hikes as AI boom fuels growth",
+   "url": "https://www.wsj.com/economy/central-banking/bank-of-korea-resumes-rate-hikes-as-ai-boom-fuels-growth-f28c5cdb",
+   "endTime": 145.88
+  },
+  {
+   "startTime": 145.88,
+   "title": "Lee appoints Lee Yong-cheol justice minister after 93-day vacancy",
+   "url": "https://www.hani.co.kr/arti/politics/bluehouse/1289654.html",
+   "endTime": 240.83
+  },
+  {
+   "startTime": 240.83,
+   "title": "Korea's National Growth Fund approves 4.3 trillion won for five…",
+   "url": "https://www.koreaherald.com/article/10953011",
+   "endTime": 332.54
+  },
+  {
+   "startTime": 332.54,
+   "title": "Pyongyang",
+   "endTime": 384.77
+  },
+  {
+   "startTime": 384.77,
+   "title": "The round-up",
+   "endTime": 563.62
+  },
+  {
+   "startTime": 563.62,
+   "title": "Capitol Hill",
+   "endTime": 580.66
+  },
+  {
+   "startTime": 580.66,
+   "title": "Korea and the World",
+   "endTime": 604.99
+  },
+  {
+   "startTime": 604.99,
+   "title": "Markets",
+   "endTime": 646.22
+  }
+ ]
+}

@@ -1,40 +1,5 @@
 [
   {
-    "date": "2026-10-30",
-    "title": "Korea Daily Brief | Friday, October 30",
-    "summary": "Kim drones missile salvo, National Intelligence Service confirms U.S. intel cutoff, KHNP Czech collapse, Lee-Merz strategic partnership, Binance 6.3 billion dollars North Korea hack.",
-    "file": "digest_2026-10-30.mp3",
-    "bytes": 5026432,
-    "seconds": 628,
-    "script": "written",
-    "transcript_text": "digest_2026-10-30.txt",
-    "notes": [
-      {
-        "headline": "Kim attends drone expo, North Korea fires ~10 ballistic missiles from Wonsan",
-        "source": "NK News / Korea Herald / Korea Times",
-        "url": "https://www.nknews.org/2026/10/kim-jong-un-calls-for-absolute-superiority-in-drones-at-north-korean-uav-expo/"
-      },
-      {
-        "headline": "NIS confirms US restricted intelligence sharing after Seoul disclosed North Korean nuclear site",
-        "source": "NK News / Hankyoreh",
-        "url": "https://www.nknews.org/2026/10/us-curbed-intel-sharing-over-seouls-disclosure-of-north-korean-nuke-site-nis/"
-      },
-      {
-        "headline": "Korea Hydro and Nuclear Power ends contractor talks, putting $18.7B Czech nuclear plant at risk",
-        "source": "Korea JoongAng Daily / UPI / Chosun Ilbo",
-        "url": "https://www.koreajoongangdaily.com/business/khnp-ends-daewoodoosan-talks-on-187-billion-czech-nuclear-plant/12946437"
-      },
-      {
-        "headline": "Lee and Merz launch 'enhanced strategic partnership,' sign double-tax treaty amendment",
-        "source": "Korea.net / Reuters",
-        "url": "https://www.korea.net/NewsFocus/policies/view?articleId=302012"
-      }
-    ],
-    "transcript": "digest_2026-10-30.vtt",
-    "chapters": "digest_2026-10-30.chapters.json",
-    "page": "listen/2026-10-30.html"
-  },
-  {
     "date": "2026-10-31",
     "title": "Korea Daily Brief | Saturday, October 31",
     "summary": "U.S.-South Korea-Japan foreign ministers reaffirm denuclearization at G20, North Korean drone expo targets South Korea and U.S. assets, Binance 6.3 billion dollar hack linked to North Korea, Hanwha wins 269 million dollars U.S. Navy contract, wartime operational control transfer progress signaled.",
@@ -977,5 +942,35 @@
     "transcript": "digest_2026-11-28.vtt",
     "chapters": "digest_2026-11-28.chapters.json",
     "page": "listen/2026-11-28.html"
+  },
+  {
+    "date": "2026-11-29",
+    "title": "Korea Daily Brief | Sunday, November 29",
+    "summary": "Kim-Xi summit signals multiply in Dandong, Lee backs wartime operational control transfer, appoints justice minister, Bank of Korea resumes rate hikes, Stock rescue fund talks begin.",
+    "file": "digest_2026-11-29.mp3",
+    "bytes": 5170665,
+    "seconds": 646,
+    "script": "written",
+    "transcript_text": "digest_2026-11-29.txt",
+    "notes": [
+      {
+        "headline": "Bank of Korea resumes rate hikes as AI boom fuels growth",
+        "source": "WSJ",
+        "url": "https://www.wsj.com/economy/central-banking/bank-of-korea-resumes-rate-hikes-as-ai-boom-fuels-growth-f28c5cdb"
+      },
+      {
+        "headline": "Lee appoints Lee Yong-cheol justice minister after 93-day vacancy",
+        "source": "Hankyoreh",
+        "url": "https://www.hani.co.kr/arti/politics/bluehouse/1289654.html"
+      },
+      {
+        "headline": "Korea's National Growth Fund approves 4.3 trillion won for five projects, Hyundai AI factory gets largest slice",
+        "source": "Korea Herald",
+        "url": "https://www.koreaherald.com/article/10953011"
+      }
+    ],
+    "transcript": "digest_2026-11-29.vtt",
+    "chapters": "digest_2026-11-29.chapters.json",
+    "page": "listen/2026-11-29.html"
   }
 ]
