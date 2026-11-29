@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-11-29",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "State media confirmed a Russian economic cooperation delegation departed Pyongyang and Russian culture ministry officials left after WPK conference cultural activities, while KCNA maintained complete silence on the Kim-Xi summit speculation proliferating in foreign media."
+    },
+    {
       "date": "2026-11-28",
       "silence_today": false,
       "watch_flag": false,
@@ -126,13 +132,7 @@
       "silence_today": false,
       "watch_flag": false,
       "bottom_line": "State media focused on domestic welfare and construction themes; the most significant DPRK external event was the Jo Yong-won delegation to Moscow, reported via external sources rather than KCNA."
-    },
-    {
-      "date": "2026-11-15",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "State media led with the departure of the Jo Yong-won delegation to Russia, framing the visit as an expression of deepening DPRK-Russia alliance relations; domestic content covered welfare and technology topics, with all recent weapons tests remaining absent from internal KCNA output."
     }
   ],
-  "last_updated": "2026-11-28T12:09:04.414440+00:00"
+  "last_updated": "2026-11-29T12:09:41.157672+00:00"
 }
