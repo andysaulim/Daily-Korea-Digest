@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-11-30",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA confirmed Kim's China state visit and separately reported his inspection of a new missile education school and Air Force anniversary activities, while announcing that both a WPK plenum and an SPA session will be held in December — an unprecedented scheduling convergence."
+    },
+    {
       "date": "2026-11-29",
       "silence_today": false,
       "watch_flag": false,
@@ -126,13 +132,7 @@
       "silence_today": false,
       "watch_flag": false,
       "bottom_line": "State media led with Kim's Samjiyon tourism inspection and domestic welfare content; Jo Yong Won's Moscow visit signaling DPRK-Russia alignment dominated external coverage days before the APEC summit."
-    },
-    {
-      "date": "2026-11-16",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "State media focused on domestic welfare and construction themes; the most significant DPRK external event was the Jo Yong-won delegation to Moscow, reported via external sources rather than KCNA."
     }
   ],
-  "last_updated": "2026-11-29T12:09:41.157672+00:00"
+  "last_updated": "2026-11-30T12:09:10.482254+00:00"
 }
