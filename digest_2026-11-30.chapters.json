@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 39.76
+  },
+  {
+   "startTime": 39.76,
+   "title": "Kim Jong Un confirms state visit to China at Xi's invitation, NIS…",
+   "url": "https://edition.cnn.com/2026/11/29/asia/xi-jinping-invites-north-koreas-kim-jong-un-to-visit-intl-hnk",
+   "endTime": 127.3
+  },
+  {
+   "startTime": 127.3,
+   "title": "KOSPI surges 6.2% to 5,221 as stabilization fund deploys and foreign…",
+   "url": "https://www.koreatimes.co.kr/economy/others/20261130/seoul-stocks-surge-more-than-6-on-foreign-buying-stabilization-fund-hopes?utm_source=rss",
+   "endTime": 218.34
+  },
+  {
+   "startTime": 218.34,
+   "title": "Former PM Han Duck-soo sentenced to three years in prison for…",
+   "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261130/ex-pm-han-sentenced-to-3-years-in-prison-in-dereliction-of-duty-case?utm_source=rss",
+   "endTime": 279.34
+  },
+  {
+   "startTime": 279.34,
+   "title": "Pyongyang",
+   "endTime": 332.66
+  },
+  {
+   "startTime": 332.66,
+   "title": "The round-up",
+   "endTime": 533.43
+  },
+  {
+   "startTime": 533.43,
+   "title": "Capitol Hill",
+   "endTime": 555.93
+  },
+  {
+   "startTime": 555.93,
+   "title": "Korea and the World",
+   "endTime": 586.23
+  },
+  {
+   "startTime": 586.23,
+   "title": "Markets",
+   "endTime": 614.61
+  }
+ ]
+}

@@ -1,40 +1,5 @@
 [
   {
-    "date": "2026-10-31",
-    "title": "Korea Daily Brief | Saturday, October 31",
-    "summary": "U.S.-South Korea-Japan foreign ministers reaffirm denuclearization at G20, North Korean drone expo targets South Korea and U.S. assets, Binance 6.3 billion dollar hack linked to North Korea, Hanwha wins 269 million dollars U.S. Navy contract, wartime operational control transfer progress signaled.",
-    "file": "digest_2026-10-31.mp3",
-    "bytes": 5016296,
-    "seconds": 626,
-    "script": "written",
-    "transcript_text": "digest_2026-10-31.txt",
-    "notes": [
-      {
-        "headline": "US, ROK, Japan FMs sign Arctic-Pacific partnership pact, reaffirm DPRK denuclearization at G20",
-        "source": "US State Department",
-        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/10/united-states-japan-republic-of-korea-rok-trilateral-foreign-ministers-meeting-2/"
-      },
-      {
-        "headline": "North Korea exhibits drones targeting mock ROK guard post and US tank at 'Unmanned Aviation Technology Development-2026'",
-        "source": "Dong-A Ilbo",
-        "url": "https://www.donga.com/en/article/all/20261031/6440851/1"
-      },
-      {
-        "headline": "Trump says US investigating Binance hack; blockchain firms tie $6.3B theft to North Korean group TraderTraitor",
-        "source": "The Hill / The Hill International",
-        "url": "https://thehill.com/policy/technology/6185518-trump-binance-crypto-hack-north-korea/"
-      },
-      {
-        "headline": "Seoul signals OPCON transfer could advance in early 2027, eyes December SCM for timeline",
-        "source": "Dong-A Ilbo",
-        "url": "https://www.donga.com/en/article/all/20261031/6440866/1"
-      }
-    ],
-    "transcript": "digest_2026-10-31.vtt",
-    "chapters": "digest_2026-10-31.chapters.json",
-    "page": "listen/2026-10-31.html"
-  },
-  {
     "date": "2026-11-01",
     "title": "Korea Daily Brief | Sunday, November 1",
     "summary": "North Korean cluster warhead test, FBI pins 6.3 billion dollars Binance hack on North Korea, South Korean October exports near 115 billion dollar record, Cho at G20 Atlanta.",
@@ -972,5 +937,43 @@
     "transcript": "digest_2026-11-29.vtt",
     "chapters": "digest_2026-11-29.chapters.json",
     "page": "listen/2026-11-29.html"
+  },
+  {
+    "date": "2026-11-30",
+    "title": "Korea Daily Brief | Monday, November 30",
+    "summary": "Kim Jong Un confirms China state visit, KOSPI surges 6.2 percent on stabilization fund, Han Duck-soo sentenced 3 years, South Korean military reshuffle.",
+    "file": "digest_2026-11-30.mp3",
+    "bytes": 4917950,
+    "seconds": 614,
+    "script": "written",
+    "script_repaired": [
+      "Brent crude fell about 7 percent to around 88 dollars and 73 cents."
+    ],
+    "transcript_text": "digest_2026-11-30.txt",
+    "notes": [
+      {
+        "headline": "Kim Jong Un confirms state visit to China at Xi's invitation, NIS assesses Monday departure",
+        "source": "CNN / CNBC / Reuters / AP / WSJ / Bloomberg / NK News",
+        "url": "https://edition.cnn.com/2026/11/29/asia/xi-jinping-invites-north-koreas-kim-jong-un-to-visit-intl-hnk"
+      },
+      {
+        "headline": "KOSPI surges 6.2% to 5,221 as stabilization fund deploys and foreign buyers return",
+        "source": "Korea Times / Reuters",
+        "url": "https://www.koreatimes.co.kr/economy/others/20261130/seoul-stocks-surge-more-than-6-on-foreign-buying-stabilization-fund-hopes?utm_source=rss"
+      },
+      {
+        "headline": "Former PM Han Duck-soo sentenced to three years in prison for dereliction of duty",
+        "source": "Korea Times",
+        "url": "https://www.koreatimes.co.kr/southkorea/law-crime/20261130/ex-pm-han-sentenced-to-3-years-in-prison-in-dereliction-of-duty-case?utm_source=rss"
+      },
+      {
+        "headline": "Army chief Gen. Kim Gyu-ha named new JCS chairman in major ROK general officer reshuffle",
+        "source": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261130006251315"
+      }
+    ],
+    "transcript": "digest_2026-11-30.vtt",
+    "chapters": "digest_2026-11-30.chapters.json",
+    "page": "listen/2026-11-30.html"
   }
 ]
