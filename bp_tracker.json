@@ -3,7 +3,7 @@
     "Yongbyon Nuclear Complex": {
       "name": "Yongbyon Nuclear Complex",
       "status": "elevated",
-      "note": "As of April 2026: Enrichment building expansion complete, new centrifuge hall operational. 5 MWe reactor and IRT-2000 both running. Thermal signatures consistent with increased plutonium/HEU production.",
+      "note": "As of April 2026: Enrichment building expansion complete, new centrifuge hall operational. 5 MWe reactor and IRT-2000 both running. Thermal signatures consistent with increased plutonium/HEU production. South Korean authorities assessed that Kim Jong Un's November 25 inspection of uranium enrichment facilities, warheads including Hwasan-series tactical warheads and hydrogen bombs, and equipment associated with a nuclear-powered submarine reactor, is located at Yongbyon — his third confirmed visit there, following January 2025 and June 2026.",
       "last_source_date": "2026-11-26",
       "direction": "up"
     },
@@ -45,8 +45,8 @@
     "Sinuiju–Dandong (NK-China border)": {
       "name": "Sinuiju–Dandong (NK-China border)",
       "status": "activity",
-      "note": "As of November 29, 2026: Construction barriers have appeared along the railway line through Dandong and the hotel overlooking the Sino-Korean Friendship Bridge (Yalu River Bridge) has blocked reservations through December 4, consistent with security preparations for a potential Kim Jong Un transit by special train. NK News Planet Labs satellite imagery analyzed through November 15, 2026 confirms trucks filling Sinuiju customs facility from October 16, the day after the New Yalu River Bridge officially opened. Daily NK reported November 23 that low-income families in Sinuiju are sinking into crisis as market prices for food and daily necessities soar. NK News reported November 26 that Dandong has announced plans to simplify customs procedures for small-scale border trade and make greater use of the New Yalu River Bridge over the next five years.",
-      "last_source_date": "2026-11-29",
+      "note": "As of November 29, 2026: Construction barriers appeared along the railway line through Dandong and the hotel overlooking the Sino-Korean Friendship Bridge (Yalu River Bridge) blocked reservations through December 4, consistent with security preparations for a Kim Jong Un transit by special train. Kim's armored train crossed the Sinuiju-Dandong bridge at around midnight December 1 local time (confirmed by Japan's Fuji News Network citing local security personnel), with the train arriving at Beijing Railway Station around 2 p.m. local time December 1.",
+      "last_source_date": "2026-12-01",
       "direction": "up"
     },
     "Rason SEZ": {
@@ -78,5 +78,5 @@
       "direction": "up"
     }
   },
-  "last_updated": "2026-11-30T12:09:10.483407+00:00"
+  "last_updated": "2026-12-01T12:09:43.655580+00:00"
 }

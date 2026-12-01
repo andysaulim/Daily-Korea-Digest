@@ -1,6 +1,19 @@
 {
   "days": [
     {
+      "date": "2026-12-01",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA's dominant output was Kim Jong Un's departure for and arrival in Beijing for his first state visit to China, with the bilateral summit statement characterizing China as DPRK's foremost strategic priority.",
+      "quotes": [
+        {
+          "speaker": "Kim Jong Un",
+          "quote": "The North Korea-China relationship is the most solid strategic choice and the foremost strategic priority in our external affairs.",
+          "source": "Breaking news report on Kim-Xi summit, Dong-A Ilbo Dec 1 2026"
+        }
+      ]
+    },
+    {
       "date": "2026-11-30",
       "silence_today": false,
       "watch_flag": false,
@@ -126,13 +139,7 @@
       "silence_today": false,
       "watch_flag": false,
       "bottom_line": "State media led with Kim's Samjiyon tourism inspection and domestic welfare content; the KCNA report that Russia will erect a Kursk monument honoring North Korean troops marks the first domestic acknowledgment of DPRK military participation in the Ukraine conflict."
-    },
-    {
-      "date": "2026-11-17",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "State media led with Kim's Samjiyon tourism inspection and domestic welfare content; Jo Yong Won's Moscow visit signaling DPRK-Russia alignment dominated external coverage days before the APEC summit."
     }
   ],
-  "last_updated": "2026-11-30T12:09:10.482254+00:00"
+  "last_updated": "2026-12-01T12:09:43.654591+00:00"
 }
