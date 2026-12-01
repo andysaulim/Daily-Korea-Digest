@@ -1914,5 +1914,12 @@
     "top_stories_count": 4,
     "word_count": 2860,
     "url": "digest_2026-11-30.html"
+  },
+  {
+    "date": "2026-12-01",
+    "headline_re": "Kim arrives in Beijing for first state visit · ROK exports hit $1 trillion annual record · KOSPI rises fourth day",
+    "top_stories_count": 3,
+    "word_count": 2842,
+    "url": "digest_2026-12-01.html"
   }
 ]

@@ -1,0 +1,48 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 42.55
+  },
+  {
+   "startTime": 42.55,
+   "title": "Kim Jong Un arrives in Beijing for first state visit to China in 44…",
+   "url": "https://en.yna.co.kr/view/AEN20261201000355315",
+   "endTime": 130.15
+  },
+  {
+   "startTime": 130.15,
+   "title": "ROK exports double in November, annual total crosses $1 trillion for…",
+   "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
+   "endTime": 218.99
+  },
+  {
+   "startTime": 218.99,
+   "title": "Seoul assesses Kim's Nov. 25 nuclear inspection was at Yongbyon…",
+   "url": "https://www.donga.com/en/article/all/20261201/6485047/1",
+   "endTime": 310.81
+  },
+  {
+   "startTime": 310.81,
+   "title": "Pyongyang",
+   "endTime": 355.2
+  },
+  {
+   "startTime": 355.2,
+   "title": "The round-up",
+   "endTime": 545.4
+  },
+  {
+   "startTime": 545.4,
+   "title": "Korea and the World",
+   "endTime": 585.59
+  },
+  {
+   "startTime": 585.59,
+   "title": "Markets",
+   "endTime": 622.63
+  }
+ ]
+}
