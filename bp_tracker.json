@@ -38,29 +38,29 @@
     "Tumangang–Khasan (NK-Russia border)": {
       "name": "Tumangang–Khasan (NK-Russia border)",
       "status": "activity",
-      "note": "As of March 2026: Road bridge construction accelerated, completion target moved to Summer 2026. Passenger rail service resumed mid-2025. Ore and tank car traffic at highest levels since project began. Russian Transport Ministry applications filed November 13, 2026 for a 14-daily-round-trip Vladivostok-Rason bus route over the new vehicle bridge, with experts noting the service will likely transport DPRK workers more than Russian tourists.",
-      "last_source_date": "2026-11-13",
+      "note": "As of November 13, 2026: Road bridge construction accelerated, completion target moved to Summer 2026. Passenger rail service resumed mid-2025. Ore and tank car traffic at highest levels since project began. Russian Transport Ministry applications filed November 13, 2026 for a 14-daily-round-trip Vladivostok-Rason bus route over the new vehicle bridge, with experts noting the service will likely transport DPRK workers more than Russian tourists. Daily NK now reports North Korea has ordered officials to finish preparations for the Rason-Vladivostok bus route by early December 2026, with the order coming in a joint directive from three bodies.",
+      "last_source_date": "2026-12-02",
       "direction": "up"
     },
     "Sinuiju–Dandong (NK-China border)": {
       "name": "Sinuiju–Dandong (NK-China border)",
       "status": "activity",
-      "note": "As of November 29, 2026: Construction barriers appeared along the railway line through Dandong and the hotel overlooking the Sino-Korean Friendship Bridge (Yalu River Bridge) blocked reservations through December 4, consistent with security preparations for a Kim Jong Un transit by special train. Kim's armored train crossed the Sinuiju-Dandong bridge at around midnight December 1 local time (confirmed by Japan's Fuji News Network citing local security personnel), with the train arriving at Beijing Railway Station around 2 p.m. local time December 1.",
-      "last_source_date": "2026-12-01",
+      "note": "As of December 1, 2026: Construction barriers appeared along the railway line through Dandong and the hotel overlooking the Sino-Korean Friendship Bridge (Yalu River Bridge) blocked reservations through December 4, consistent with security preparations for a Kim Jong Un transit by special train. Kim's armored train crossed the Sinuiju-Dandong bridge at around midnight December 1 local time (confirmed by Japan's Fuji News Network citing local security personnel), with the train arriving at Beijing Railway Station around 2 p.m. local time December 1. Reuters bridge traffic reporting Dec 2 notes ongoing heavy China-DPRK trade flows at this crossing.",
+      "last_source_date": "2026-12-02",
       "direction": "up"
     },
     "Rason SEZ": {
       "name": "Rason SEZ",
       "status": "activity",
-      "note": "As of November 2025: Chinese businesspeople re-entry to Rason SEZ expanded. Coal exports through Rason at highest levels in years throughout 2025. Arms export berth also active. This report is from November 2025 and may not reflect the current state.",
-      "last_source_date": "2025-11",
+      "note": "As of November 2025: Chinese businesspeople re-entry to Rason SEZ expanded. Coal exports through Rason at highest levels in years throughout 2025. Arms export berth also active. This report is from November 2025 and may not reflect the current state. Daily NK separately reports North Korea has set an early December 2026 deadline for preparations for a Rason-Vladivostok bus route across the new Tumen River road bridge.",
+      "last_source_date": "2026-12-02",
       "direction": "up"
     },
     "Yellow Sea NLL": {
       "name": "Yellow Sea NLL",
       "status": "activity",
-      "note": "Herald Economy reported November 23 that a North Korean vessel marked 'Marine Police' was spotted near Yeonpyeong Island, with the ROK Joint Chiefs confirming they are tracking and monitoring the vessel. Daily NK reports (Nov 29) that the IV Corps in South Hwanghae province has completely overhauled its posture since 2024, shifting from coastal defense toward an offensive orientation against the five West Sea islands, with new artillery positioning and drone integration.",
-      "last_source_date": "2026-11-29",
+      "note": "Herald Economy reported November 23 that a North Korean vessel marked 'Marine Police' was spotted near Yeonpyeong Island, with the ROK Joint Chiefs confirming they are tracking and monitoring the vessel. Daily NK reports (Nov 29) that the IV Corps in South Hwanghae province has completely overhauled its posture since 2024, shifting from coastal defense toward an offensive orientation against the five West Sea islands, with new artillery positioning and drone integration. NK News reports December 2 that a North Korean mine was found washed ashore on Maldo Island in Ganghwa County around 8:30 a.m., with county officials warning residents not to touch suspicious objects.",
+      "last_source_date": "2026-12-02",
       "direction": "up"
     },
     "Yellow Sea PMZ": {
@@ -78,5 +78,5 @@
       "direction": "up"
     }
   },
-  "last_updated": "2026-12-01T12:09:43.655580+00:00"
+  "last_updated": "2026-12-02T12:09:30.960588+00:00"
 }

@@ -1,6 +1,19 @@
 {
   "days": [
     {
+      "date": "2026-12-02",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA output centered on Kim's Beijing state visit and his declaration of China as North Korea's foremost strategic priority, with both sides' readouts omitting any mention of denuclearization or the nuclear program.",
+      "quotes": [
+        {
+          "speaker": "Kim Jong Un",
+          "quote": "The North Korea-China relationship is the most solid strategic choice and the foremost strategic priority in our external affairs.",
+          "source": "KCNA via Yonhap, Dec 2 2026"
+        }
+      ]
+    },
+    {
       "date": "2026-12-01",
       "silence_today": false,
       "watch_flag": false,
@@ -133,13 +146,7 @@
           "source": "Kim Jong Un slams 'enemy' naval activities amid Trump's calls to meet in China"
         }
       ]
-    },
-    {
-      "date": "2026-11-18",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "State media led with Kim's Samjiyon tourism inspection and domestic welfare content; the KCNA report that Russia will erect a Kursk monument honoring North Korean troops marks the first domestic acknowledgment of DPRK military participation in the Ukraine conflict."
     }
   ],
-  "last_updated": "2026-12-01T12:09:43.654591+00:00"
+  "last_updated": "2026-12-02T12:09:30.959183+00:00"
 }
