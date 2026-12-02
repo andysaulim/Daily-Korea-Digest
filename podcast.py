@@ -1006,7 +1006,7 @@ FORMAT: plain spoken text only, paragraphs separated by a blank line, segments s
 _SCRIPT_KEYS = ("re_line", "top_stories", "overnight_items", "kcna_delta", "key_stat",
                 "rok_government", "rok_assembly", "rok_personnel", "capitol_hill",
                 "hill_calendar", "business_economy", "northeast_asia", "korea_world",
-                "public_sentiment", "social_statements",
+                "public_sentiment", "social_statements", "korea_chair_podcasts",
                 "official_x_posts", "calendar_watch", "also_today", "opeds_today",
                 "academic_today", "imagery_report", "market_indicators")
 

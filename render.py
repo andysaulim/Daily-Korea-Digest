@@ -1972,6 +1972,34 @@ def render(digest: dict) -> str:
         </div>
         """)
 
+    # ── 12b2. From the Korea Chair (its own podcasts, from transcripts) ──
+    chair_items = [i for i in (digest.get("korea_chair_podcasts") or []) if isinstance(i, dict)]
+    if chair_items:
+        chair_html = ""
+        for item in chair_items:
+            guests = _str(item.get("guests"))
+            body = _emphasis(_esc(item.get("summary", "")))
+            quote = _str(item.get("key_quote"))
+            if quote:
+                who = _str(item.get("quote_speaker"))
+                body += (f'<div style="margin-top:6px;padding-left:12px;border-left:3px solid {TAEGUK_RED};'
+                         f'font-style:italic;">&ldquo;{_esc(quote)}&rdquo;'
+                         + (f'<span style="font-style:normal;color:{MUTE};">, {_esc(who)}</span>' if who else "")
+                         + '</div>')
+            chair_html += _item_block(
+                cat=_esc(guests) if guests else "",
+                src=_esc(_str(item.get("show")) or "CSIS Korea Chair"),
+                headline=_emphasis(_esc(item.get("episode_title", ""))),
+                body=body,
+                url=item.get("url", ""),
+            )
+        sections.append(f"""
+        <div {_SEC}>
+          <a name="chair" id="chair"></a>{_sec_label("From the Korea Chair")}
+          {chair_html}
+        </div>
+        """)
+
     # ── 12c. Public Sentiment Tracker ──────────────────────────────────
     sentiment = digest.get("public_sentiment") or {}
     if sentiment and any(sentiment.values()):
@@ -3089,7 +3117,7 @@ _V2_DARK_EXEMPT |= {_V2_NUM, _V2_STAT_BG, _V2_BLACK, _V2_ON_BLACK}
 # the first screens. (A Leaders' words card once followed the top stories;
 # the owner removed it, and its quotes are back under Statements.)
 _V2_ORDER = ("top-stories", "overnight", "key-stat", "kcna", "rok-gov", "election",
-             "trade", "hill", "nea", "world", "business", "upcoming", "analysis", "sentiment",
+             "trade", "hill", "nea", "world", "business", "upcoming", "analysis", "chair", "sentiment",
              "wire", "satellite")
 
 # Bar labels in sentence case; the bar sets them in capitals, the contents line as written.
@@ -3101,6 +3129,7 @@ _V2_LABELS = {
     "northeast asia watch": "Northeast Asia watch", "korea and the world": "Korea and the world",
     "business & economy": "Business &amp; economy", "public sentiment": "Public sentiment",
     "the wire": "The wire", "stat of the day": "Stat of the day",
+    "from the korea chair": "From the Korea Chair",
     "satellite & location watch": "Satellite &amp; location watch",
 }
 # Contents entries, by anchor: a word or two each, so the line of links
@@ -3110,6 +3139,7 @@ _V2_TOC_SHORT = {
     "top-stories": "Top stories", "overnight": "Overnight", "kcna": "Pyongyang",
     "rok-gov": "Seoul", "election": "Election", "trade": "Trade", "hill": "Congress",
     "nea": "Northeast Asia", "world": "World", "business": "Business", "upcoming": "Upcoming",
+    "chair": "Korea Chair",
     "analysis": "Analysis", "sentiment": "Polling", "wire": "Wire", "key-stat": "Stat of the day",
     "satellite": "Satellite",
 }

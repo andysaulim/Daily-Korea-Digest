@@ -3392,7 +3392,49 @@ def check_front_pages_dropped():
     return problems
 
 
+def check_korea_chair_podcasts():
+    """The Impossible State and Capital Cable, from their transcripts: own section, verbatim quotes only."""
+    import chair_podcasts as cp, digest, render, io, zipfile
+    problems = []
+    if cp.show_of("IS Ep. 214 - Kim's New Constitution.docx")[0] != "The Impossible State" \
+            or cp.show_of("Capital Cable #146 transcript.docx")[0] != "Capital Cable":
+        problems.append("show not read from the file name")
+    if cp.episode_title("IS Ep. 214 - Kim's New Constitution (transcript).docx") != "Ep. 214 - Kim's New Constitution":
+        problems.append(f"episode title: {cp.episode_title('IS Ep. 214 - Kim' + chr(39) + 's New Constitution (transcript).docx')!r}")
+    buf = io.BytesIO()
+    with zipfile.ZipFile(buf, "w") as z:
+        z.writestr("word/document.xml", '<w:document><w:body><w:p><w:r><w:t>Victor Cha:</w:t></w:r>'
+                   '<w:r><w:t xml:space="preserve"> Welcome back.</w:t></w:r></w:p><w:p><w:r><w:t>Line two</w:t></w:r></w:p>'
+                   '</w:body></w:document>')
+    if cp.docx_text(buf.getvalue()) != "Victor Cha: Welcome back.\nLine two":
+        problems.append("docx text not read")
+    ep = {"show": "The Impossible State", "show_url": "https://www.csis.org/podcasts/impossible-state",
+          "title": "Ep. 214 - Kim's New Constitution",
+          "text": "Victor Cha: Welcome. " * 100 + "Andy Lim: The two-state line is now law. It added 3 articles."}
+    kept, _ = cp.validate([{"episode_title": "Ep. 214 - Kim's New Constitution", "summary":
+                            "They discuss it. It added 3 articles. It added 12 clauses.",
+                            "key_quote": "The two-state line is now law.", "quote_speaker": "Andy Lim"},
+                           {"episode_title": "Something invented", "summary": "x.", "key_quote": "Never said."}], [ep])
+    if len(kept) != 1 or "12 clauses" in kept[0]["summary"] or kept[0].get("key_quote") != "The two-state line is now law.":
+        problems.append(f"validation wrong: {kept}")
+    bad, _ = cp.validate([{"episode_title": ep["title"], "summary": "A.", "key_quote": "Words nobody said."}], [ep])
+    if bad and bad[0].get("key_quote"):
+        problems.append("a quote not in the transcript survived")
+    if cp.fetch() != []:
+        problems.append("fetch did something with no folder configured")
+    prompt = digest.build_user_prompt({"chair_podcasts": [ep]}, "Wednesday")
+    if "KOREA CHAIR PODCASTS" not in prompt or "korea_chair_podcasts" not in digest.SYSTEM_PROMPT + prompt:
+        problems.append("the prompt does not offer the transcripts")
+    html = render.render({"korea_chair_podcasts": kept, "top_stories": []})
+    if 'name="chair"' not in html or "Ep. 214" not in html:
+        problems.append("no From the Korea Chair section")
+    if 'name="chair"' in render.render({"korea_chair_podcasts": [], "top_stories": []}):
+        problems.append("an empty Korea Chair section was rendered")
+    return problems
+
+
 CHECKS = [
+    ("Korea Chair podcasts from transcripts", check_korea_chair_podcasts),
     ("front pages and listings are not articles", check_front_pages_dropped),
     ("Week in Review audio edition", check_weekly_audio),
     ("English articles read in full", check_fulltext_for_english),

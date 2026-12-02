@@ -2970,6 +2970,24 @@ def _drop_content_farms(articles: list) -> list:
     return out
 
 
+def _chair_podcasts() -> list:
+    """New Impossible State / Capital Cable transcripts (chair_podcasts.py). Never raises."""
+    try:
+        import chair_podcasts
+        prev = set()
+        try:
+            from podcast import _previous_issue
+            today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+            prev = {str(i.get("episode_title") or "") for i in
+                    ((_previous_issue(today) or {}).get("korea_chair_podcasts") or []) if isinstance(i, dict)}
+        except Exception:                                       # noqa: BLE001
+            pass
+        return chair_podcasts.fetch(previous_titles=prev)
+    except Exception as e:                                      # noqa: BLE001
+        print(f"  ⚠  Korea Chair podcasts skipped: {e}")
+        return []
+
+
 def collect() -> dict:
     """Run all tier collectors + market data and return combined payload."""
     _source_health.clear()  # Reset health tracking for this run
@@ -3099,6 +3117,7 @@ def collect() -> dict:
         "korea_world_articles": korea_world,
         "hill_calendar": results.get("hill_calendar") or [],
         "think_tank_events": think_tank_events,
+        "chair_podcasts": _chair_podcasts(),
         "fulltext_stats": _ft_stats,
         "hill_calendar_stats": dict(_hill_calendar_stats),
         "market_indicators": results["markets"],
