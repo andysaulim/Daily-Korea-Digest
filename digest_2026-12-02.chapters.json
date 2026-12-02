@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 53.51
+  },
+  {
+   "startTime": 53.51,
+   "title": "Kim calls China ties North Korea's 'primary strategic task'",
+   "url": "https://www.nknews.org/2026/12/north-korea-china-ties-are-the-foremost-priority-kim-jong-un-reportedly-says/",
+   "endTime": 184.61
+  },
+  {
+   "startTime": 184.61,
+   "title": "DP and PPP agree on 825 trillion won 2027 budget hours before legal…",
+   "url": "https://en.yna.co.kr/view/AEN20261202003900315",
+   "endTime": 267.8
+  },
+  {
+   "startTime": 267.8,
+   "title": "Seoul and Washington explore parallel independent commands as OPCON…",
+   "url": "https://en.yna.co.kr/view/AEN20261202005900315",
+   "endTime": 364.35
+  },
+  {
+   "startTime": 364.35,
+   "title": "Pyongyang",
+   "endTime": 409.3
+  },
+  {
+   "startTime": 409.3,
+   "title": "The round-up",
+   "endTime": 646.44
+  },
+  {
+   "startTime": 646.44,
+   "title": "Capitol Hill",
+   "endTime": 673.55
+  },
+  {
+   "startTime": 673.55,
+   "title": "Korea and the World",
+   "endTime": 694.82
+  },
+  {
+   "startTime": 694.82,
+   "title": "Markets",
+   "endTime": 725.37
+  }
+ ]
+}

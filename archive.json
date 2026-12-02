@@ -1921,5 +1921,12 @@
     "top_stories_count": 3,
     "word_count": 2842,
     "url": "digest_2026-12-01.html"
+  },
+  {
+    "date": "2026-12-02",
+    "headline_re": "Kim-Xi summit deepens DPRK-China ties, nuclear omitted · ROK Assembly passes 825T won budget · OPCON parallel command option floated · Apache squadron deactivated",
+    "top_stories_count": 3,
+    "word_count": 3005,
+    "url": "digest_2026-12-02.html"
   }
 ]
