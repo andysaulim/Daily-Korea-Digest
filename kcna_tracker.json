@@ -1,6 +1,19 @@
 {
   "days": [
     {
+      "date": "2026-12-03",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA output centered on Kim's conclusion of his China state visit and departure, with a parallel government delegation dispatched to Russia the same day — the joint readout with Beijing contained no mention of denuclearization.",
+      "quotes": [
+        {
+          "speaker": "Kim Jong Un",
+          "quote": "The North Korea-China relationship is the most solid strategic choice and the foremost strategic priority in our external affairs.",
+          "source": "Kim tells China's Xi North Korea's primary strategic task is boosting their ties, KCNA says"
+        }
+      ]
+    },
+    {
       "date": "2026-12-02",
       "silence_today": false,
       "watch_flag": false,
@@ -133,20 +146,7 @@
           "source": "Kim Jong Un slams 'enemy' naval activities amid Trump's calls to meet in China"
         }
       ]
-    },
-    {
-      "date": "2026-11-19",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "State media led with Kim's east-coast naval university and construction site inspection and his criticism of adversary naval activity; Russia's announcement of a Kursk monument honoring DPRK troops marks the first KCNA acknowledgment of North Korean military participation in Ukraine.",
-      "quotes": [
-        {
-          "speaker": "Kim Jong Un",
-          "quote": "The university's primary duty is to train professional naval commanders.",
-          "source": "Kim Jong Un slams 'enemy' naval activities amid Trump's calls to meet in China"
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-02T12:09:30.959183+00:00"
+  "last_updated": "2026-12-03T12:10:40.463514+00:00"
 }

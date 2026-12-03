@@ -4,7 +4,7 @@
       "name": "Yongbyon Nuclear Complex",
       "status": "elevated",
       "note": "As of April 2026: Enrichment building expansion complete, new centrifuge hall operational. 5 MWe reactor and IRT-2000 both running. Thermal signatures consistent with increased plutonium/HEU production. South Korean authorities assessed that Kim Jong Un's November 25 inspection of uranium enrichment facilities, warheads including Hwasan-series tactical warheads and hydrogen bombs, and equipment associated with a nuclear-powered submarine reactor, is located at Yongbyon — his third confirmed visit there, following January 2025 and June 2026.",
-      "last_source_date": "2026-11-26",
+      "last_source_date": "2026-12-03",
       "direction": "up"
     },
     "Sinpo South Shipyard": {
@@ -45,14 +45,14 @@
     "Sinuiju–Dandong (NK-China border)": {
       "name": "Sinuiju–Dandong (NK-China border)",
       "status": "activity",
-      "note": "As of December 1, 2026: Construction barriers appeared along the railway line through Dandong and the hotel overlooking the Sino-Korean Friendship Bridge (Yalu River Bridge) blocked reservations through December 4, consistent with security preparations for a Kim Jong Un transit by special train. Kim's armored train crossed the Sinuiju-Dandong bridge at around midnight December 1 local time (confirmed by Japan's Fuji News Network citing local security personnel), with the train arriving at Beijing Railway Station around 2 p.m. local time December 1. Reuters bridge traffic reporting Dec 2 notes ongoing heavy China-DPRK trade flows at this crossing.",
-      "last_source_date": "2026-12-02",
+      "note": "As of December 1, 2026: Construction barriers appeared along the railway line through Dandong and the hotel overlooking the Sino-Korean Friendship Bridge (Yalu River Bridge) blocked reservations through December 4, consistent with security preparations for a Kim Jong Un transit by special train. Kim's armored train crossed the Sinuiju-Dandong bridge at around midnight December 1 local time (confirmed by Japan's Fuji News Network citing local security personnel), with the train arriving at Beijing Railway Station around 2 p.m. local time December 1. Reuters bridge traffic reporting Dec 2 notes ongoing heavy China-DPRK trade flows at this crossing. Kim Jong Un concluded his state visit and headed home via train on December 3.",
+      "last_source_date": "2026-12-03",
       "direction": "up"
     },
     "Rason SEZ": {
       "name": "Rason SEZ",
       "status": "activity",
-      "note": "As of November 2025: Chinese businesspeople re-entry to Rason SEZ expanded. Coal exports through Rason at highest levels in years throughout 2025. Arms export berth also active. This report is from November 2025 and may not reflect the current state. Daily NK separately reports North Korea has set an early December 2026 deadline for preparations for a Rason-Vladivostok bus route across the new Tumen River road bridge.",
+      "note": "As of November 2025: Chinese businesspeople re-entry to Rason SEZ expanded. Coal exports through Rason at highest levels in years throughout 2025. Arms export berth also active. Daily NK separately reports North Korea has set an early December 2026 deadline for preparations for a Rason-Vladivostok bus route across the new Tumen River road bridge.",
       "last_source_date": "2026-12-02",
       "direction": "up"
     },
@@ -78,5 +78,5 @@
       "direction": "up"
     }
   },
-  "last_updated": "2026-12-02T12:09:30.960588+00:00"
+  "last_updated": "2026-12-03T12:10:40.464327+00:00"
 }
