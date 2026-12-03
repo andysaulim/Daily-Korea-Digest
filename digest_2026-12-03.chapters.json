@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 44.17
+  },
+  {
+   "startTime": 44.17,
+   "title": "Kim Jong Un heads home after completing China state visit",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/kim-jong-un-heads-home-after-state-visit-to-china-yonhap-says",
+   "endTime": 159.52
+  },
+  {
+   "startTime": 159.52,
+   "title": "Seoul passes record $54.8B defense budget with OPCON and nuclear sub…",
+   "url": "https://www.nknews.org/2026/12/seoul-passes-record-55b-defense-budget-amid-north-korea-threats-opcon-push/",
+   "endTime": 274.7
+  },
+  {
+   "startTime": 274.7,
+   "title": "Lee vows constitutional reform on second anniversary of Yoon martial…",
+   "url": "https://en.yna.co.kr/view/AEN20261203010700315",
+   "endTime": 358.86
+  },
+  {
+   "startTime": 358.86,
+   "title": "Pyongyang",
+   "endTime": 409.9
+  },
+  {
+   "startTime": 409.9,
+   "title": "The round-up",
+   "endTime": 525.1
+  },
+  {
+   "startTime": 525.1,
+   "title": "Capitol Hill",
+   "endTime": 552.72
+  },
+  {
+   "startTime": 552.72,
+   "title": "Korea and the World",
+   "endTime": 587.07
+  },
+  {
+   "startTime": 587.07,
+   "title": "Markets",
+   "endTime": 622.47
+  }
+ ]
+}
