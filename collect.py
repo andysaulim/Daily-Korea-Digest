@@ -2945,6 +2945,10 @@ def is_index_page(article: dict) -> bool:
     title = re.sub(r"\s+", " ", str(article.get("title") or "")).strip().lower()
     if not title:
         return False
+    # An organization's legal name as the whole title: "재단법인 아산정책연구원"
+    # (the Asan Institute's homepage, through Google News, most days in November).
+    if re.fullmatch(r"(?:재단법인|사단법인|\(재\)|\(사\))\s*\S+(?:\s\S+)?", title):
+        return True
     names = {str(article.get(k) or "").strip().lower() for k in ("source", "feed", "publisher")}
     host = links.base_domain(url).split(".")[0] if url else ""
     return title in names or (bool(host) and title.replace(" ", "") == host)
@@ -2964,6 +2968,24 @@ def _drop_content_farms(articles: list) -> list:
             continue
         out.append(a)
     return out
+
+
+def _chair_podcasts() -> list:
+    """New Impossible State / Capital Cable transcripts (chair_podcasts.py). Never raises."""
+    try:
+        import chair_podcasts
+        prev = set()
+        try:
+            from podcast import _previous_issue
+            today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+            prev = {str(i.get("episode_title") or "") for i in
+                    ((_previous_issue(today) or {}).get("korea_chair_podcasts") or []) if isinstance(i, dict)}
+        except Exception:                                       # noqa: BLE001
+            pass
+        return chair_podcasts.fetch(previous_titles=prev)
+    except Exception as e:                                      # noqa: BLE001
+        print(f"  ⚠  Korea Chair podcasts skipped: {e}")
+        return []
 
 
 def collect() -> dict:
@@ -3095,6 +3117,7 @@ def collect() -> dict:
         "korea_world_articles": korea_world,
         "hill_calendar": results.get("hill_calendar") or [],
         "think_tank_events": think_tank_events,
+        "chair_podcasts": _chair_podcasts(),
         "fulltext_stats": _ft_stats,
         "hill_calendar_stats": dict(_hill_calendar_stats),
         "market_indicators": results["markets"],

@@ -687,6 +687,19 @@ THINK-TANK EVENTS (upcoming; each date read from the event's own page)
 {json.dumps(rows, ensure_ascii=False, indent=1)}
 These are event listings, not analysis: never put one in opeds_today or academic_today, and never describe one as a report or an analysis. They are added to the Upcoming calendar automatically after you return, so do not add them to calendar_watch yourself."""
 
+    # The Korea Chair's own podcasts (chair_podcasts.py): a transcript saved
+    # to Drive since the last issue. Its own section, written from it alone.
+    chair_block = ""
+    chair = payload.get("chair_podcasts") or []
+    if chair:
+        eps = "\n\n".join(f"--- {e['show']}: {e['title']} ---\n{e['text'][:24000]}" for e in chair)
+        chair_block = f"""
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+KOREA CHAIR PODCASTS (new episode transcripts, CSIS Korea Chair)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+{eps}
+Use these ONLY for korea_chair_podcasts, one item per episode above."""
+
     # Pass market data if available
     market_block = ""
     markets = payload.get("market_indicators")
@@ -889,6 +902,7 @@ US-KOREA INVESTMENT LEDGER
 {satellite_block}
 {hill_block}
 {world_block}
+{chair_block}
 {events_block}
 {db_block}
 {x_block}
@@ -1019,6 +1033,7 @@ Return a digest object with:
   Each: url, source, chamber ("House", "Senate", "Both" or null), category (EXACTLY one of: Legislation, Hearing, CRS Report, Letter, Statement, Caucus), bill (the bill or resolution number EXACTLY as the source writes it, e.g. "S. 2296" or "H.Res. 412" — null unless the source states it), headline, body_text (1-2 sentences, under 45 words: what the measure or member does, its status, and the Korea provision — stated as the source states it).
   SOURCE-OR-SKIP: an empty array is the right answer on most days. Never name a bill number, a sponsor, a vote count or a hearing date the source does not state. A member of Congress's party and state only if the source gives them. Do NOT fill this section from memory of what Congress is working on.
   NO OVERLAP: a story that is one of the day's top stories stays in top_stories and is not repeated here. Put a Congress story here rather than in overnight_items or also_today. A US nomination or confirmation for a Korea post goes in rok_personnel; tariff rates and trade measures already tracked go in us_korea_deals. Upcoming hearings are listed automatically from the committee schedules — do not add them to calendar_watch or here unless an article reports on them.
+- korea_chair_podcasts: one item per episode in the KOREA CHAIR PODCASTS block, if there is one; otherwise an empty array. Each: episode_title (exactly as the block names it), guests (names and titles as the hosts introduce them; null if none), summary (two or three sentences on what was argued and by whom, from the transcript alone; report, do not praise or promote; no figure the transcript does not state), key_quote (one sentence a speaker said, copied word for word from the transcript; null if none fits), quote_speaker (who said it). English only.
 - korea_world: array of 0-3 items (MAX 3) — Korea's relations BEYOND the United States and Northeast Asia, drawn from the KOREA AND THE WORLD block above or from tier 1. Covers: Europe, the EU and NATO (including the Poland arms deals); the Middle East and the Gulf; Southeast and South Asia; Africa, Latin America and Central Asia; Ukraine; the UN, IAEA, G20 and WTO; defense exports, nuclear-plant and overseas construction deals, and aid.
   Each: url, source, region (EXACTLY one of: Europe, Middle East, Southeast Asia, South Asia, Africa, Latin America, Central Asia, Ukraine, Oceania, Multilateral), category (EXACTLY one of: Defense exports, Nuclear & energy, Construction, Trade, Diplomacy, Aid, Multilateral), headline, body_text (1-2 sentences, under 45 words: who agreed or did what, with the value or quantity only if the source states it).
   SCOPE — STRICT: the US-Korea relationship belongs in us_korea_deals or the news sections; Japan, China, Russia, Taiwan, Mongolia and US-ROK-Japan trilateral belong in northeast_asia. This section is mainly South Korea's external relations. A North Korea story belongs here only when a third country or multilateral body is the actor (a UN resolution, a third government's sanctions); DPRK weapons, provocations and NK-Russia cooperation stay in top_stories or overnight_items. Overseas defense-export, nuclear-plant and construction deals go here rather than in business_economy. Empty array if nothing qualifies — never fill from memory.
@@ -1052,7 +1067,7 @@ def _count_digest_words(digest: dict) -> int:
     # figure was wrong in both directions at once.
     for section_key in ("top_stories", "overnight_items", "also_today", "business_economy",
                          "opeds_today", "academic_today", "social_statements",
-                         "northeast_asia", "capitol_hill", "korea_world",
+                         "northeast_asia", "capitol_hill", "korea_world", "korea_chair_podcasts",
                          "rok_government", "rok_assembly",
                          "rok_personnel", "calendar_watch", "official_x_posts",
                          "on_this_day", "bp_locations"):

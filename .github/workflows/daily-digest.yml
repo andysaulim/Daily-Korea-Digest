@@ -243,6 +243,10 @@ jobs:
           HEALTH_REPORT: ${{ vars.HEALTH_REPORT }}
           # Optional: a Bank of Korea ECOS key for the base rate.
           ECOS_API_KEY: ${{ secrets.ECOS_API_KEY }}
+          # Optional: The Impossible State / Capital Cable transcripts in Drive
+          # (chair_podcasts.py). The folder is shared with the service account.
+          PODCAST_TRANSCRIPTS_FOLDER: ${{ vars.PODCAST_TRANSCRIPTS_FOLDER }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
           # Optional: "v2" sends the new design to the list (render.DESIGN).
           BRIEF_DESIGN: ${{ vars.BRIEF_DESIGN }}
           # Optional. Unset is fine: send_email.py already defaults the reply
@@ -300,6 +304,10 @@ jobs:
           HEALTH_REPORT_TO: ${{ vars.HEALTH_REPORT_TO }}
           HEALTH_REPORT: ${{ vars.HEALTH_REPORT }}
           ECOS_API_KEY: ${{ secrets.ECOS_API_KEY }}
+          # Optional: The Impossible State / Capital Cable transcripts in Drive
+          # (chair_podcasts.py). The folder is shared with the service account.
+          PODCAST_TRANSCRIPTS_FOLDER: ${{ vars.PODCAST_TRANSCRIPTS_FOLDER }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
         run: |
           set -o pipefail
           echo "::notice::TEST SEND to ${{ inputs.send_to }} — the distribution list is not used."

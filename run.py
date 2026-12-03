@@ -2827,6 +2827,18 @@ def main():
         for _line in fill_analysis(payload or {}, digest_data):
             # An annotation, so the run summary says whether the fill ran.
             print(f"::notice title=Analysis fill::{_line}")
+        # From the Korea Chair: only what the episode transcripts support.
+        try:
+            import chair_podcasts
+            _eps = (payload or {}).get("chair_podcasts") or []
+            digest_data["korea_chair_podcasts"], _cp_log = chair_podcasts.validate(
+                digest_data.get("korea_chair_podcasts") or [], _eps)
+            for _line in _cp_log:
+                print(f"::notice title=Korea Chair podcasts::{_line}")
+            if _eps and not digest_data["korea_chair_podcasts"]:
+                warn("Korea Chair podcast left out", f"{len(_eps)} new transcript(s) collected, none in the brief")
+        except Exception as _e:                                 # noqa: BLE001
+            warn("Korea Chair podcasts skipped", str(_e))
         for _line in verify_calendar(digest_data, payload):
             print(f"::notice title=Upcoming check::{_line}")
         # Every number and date against the article its item cites
