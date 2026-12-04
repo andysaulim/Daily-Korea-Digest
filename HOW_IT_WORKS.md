@@ -171,6 +171,5 @@ LLMs can't reliably track state across sessions. Kim Jong Un's last public appea
 | `kim_tracker.py` | 247 | Kim Jong Un appearance tracker |
 | `kcna_tracker.py` | 120 | KCNA rhetoric baseline |
 | `bp_tracker.py` | 103 | Satellite facility tracker |
-| `tension_scorer.py` | 404 | Peninsula tension index (0-10) |
 | `weekly.py` | 392 | Friday "Week in Review" synthesis |
 | `update_readme.py` | 124 | README stats updater |
