@@ -32,10 +32,19 @@ Orchestrated by `run.py`. Triggered via external cron (cron-job.org) → GitHub 
 | `korea_calendar.py` | Fixed observances, computed from today's date rather than recalled |
 | `test_sources.py` | Guards the prompt's source claims against the actual feed list |
 | `test_render_visual.py` | Measures contrast, typeface count and mobile overflow in a browser |
+| `factcheck.py` | Before send: every figure and date checked against the cited articles; unsupported sentences and items removed |
+| `health_report.py` | The owner's run report email: what was removed, flagged or fell back (`HEALTH_REPORT_TO`) |
+| `english.py` | English-only pass: outlet names, untranslated quotes, em dashes |
+| `links.py` | Link repair, Google News decoding, labels, dead-link checks |
+| `coverage_audit.py` | Widely covered stories the brief missed; notable Analysis pieces left unused |
+| `chair_podcasts.py` | The Impossible State / Capital Cable transcripts from Drive (needs `PODCAST_TRANSCRIPTS_FOLDER`, `GOOGLE_SERVICE_ACCOUNT_JSON`) |
+| `podcast.py` | Audio edition (daily and Week in Review), ElevenLabs only |
+| `web_page.py` | The published web edition |
+| `gallup_update.py` | Gallup baseline: `--approval --dp --ppp --ind --dates` by hand (the automatic read has never worked) |
 
 ## Persistent State
 
-Tracker files (`kim_tracker.json`, `kcna_tracker.json`, `bp_tracker.json`, `feed_health.json`, `metrics.jsonl`) are cached across GitHub Actions runs. They prevent the AI from hallucinating baselines — real historical data is injected into the prompt instead.
+Tracker files (`kim_tracker.json`, `kcna_tracker.json`, `bp_tracker.json`, `feed_health.json`, `metrics.jsonl`) are cached across GitHub Actions runs. `gallup_baseline.json` and `bok_rate.json` (the last BOK base rate read from ECOS or the news) are committed after each run. They prevent the AI from hallucinating baselines — real historical data is injected into the prompt instead.
 
 ## Sourcing
 

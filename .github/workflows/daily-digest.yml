@@ -387,7 +387,7 @@ jobs:
           # the cache is evicted after seven idle days, and a miss used to
           # restart each one from an empty baseline. restore_state.py picks
           # the newer of the two copies at the start of the next run.
-          for f in README.md gallup_baseline.json metrics.jsonl \
+          for f in README.md gallup_baseline.json bok_rate.json metrics.jsonl \
                    kim_tracker.json kcna_tracker.json bp_tracker.json feed_health.json; do
             [ -e "$f" ] && git add "$f" || echo "  (no $f this run)"
           done
