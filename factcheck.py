@@ -147,6 +147,10 @@ def date_supported(month: int, day: int, text: str, pub: date | None, today: dat
         mm = int(m.group(1)) if m.group(1) else None
         if int(m.group(2)) == day and (mm is None or mm == month):
             return True
+    # A day with no month, as a headline gives it: "hearings ... on 10th, ... on 14th".
+    for m in re.finditer(r"\bon (?:the )?(\d{1,2})(?:st|nd|rd|th)\b", text or "", re.I):
+        if int(m.group(1)) == day:
+            return True
     try:
         when = date(today.year, month, day)
     except ValueError:
@@ -317,6 +321,27 @@ def check(digest: dict, payload: dict, today: date | None = None) -> list[dict]:
         return supported(fig, vals) or (distinctive(fig) and supported(fig, corpus_vals))
 
     findings = []
+
+    def corpus_date(mm: int, dd: int, item: dict) -> bool:
+        """The date stated by another article in today's input on the same subject.
+
+        On 3 December the confirmation hearings of the foreign and
+        unification minister nominees on December 10 and 14 were removed
+        three times: the items cited Yonhap English ("this month"), while
+        News1 ("on 10th ... on 14th") and Yonhap's Korean desk (10일·14일)
+        gave the days. Same subject: two or more of the item's headline
+        words in the other article's title.
+        """
+        words = links.tokens(str(item.get("headline") or item.get("action") or item.get("event") or ""))
+        if len(words) < 2:
+            return False
+        for a in index.values():
+            t = index.tok(a) if hasattr(index, "tok") else links.tokens(a.get("title") or "")
+            if len(words & t) >= 2 and date_supported(
+                    mm, dd, f'{a.get("title", "")} {a.get("summary", "")}', _pub(a), today):
+                return True
+        return False
+
     for sec, (head_fields, body_fields) in SECTIONS.items():
         for i, item in enumerate(digest.get(sec) or []):
             if not isinstance(item, dict):
@@ -338,7 +363,7 @@ def check(digest: dict, payload: dict, today: date | None = None) -> list[dict]:
                         findings.append({"section": sec, "index": i, "field": field, "claim": fig[2],
                                          "kind": "figure", "head": field in head_fields})
                 for mm, dd, raw in dates(value):
-                    if not date_supported(mm, dd, text, pub, today):
+                    if not date_supported(mm, dd, text, pub, today) and not corpus_date(mm, dd, item):
                         findings.append({"section": sec, "index": i, "field": field, "claim": raw,
                                          "kind": "date", "head": field in head_fields})
     # The glance and the stat of the day cite no article of their own: their
@@ -376,7 +401,8 @@ def check(digest: dict, payload: dict, today: date | None = None) -> list[dict]:
         except ValueError:
             continue
         text = " ".join(f'{a.get("title", "")} {a.get("summary", "")}' for a in arts)
-        if mon and not date_supported(mon, day, text, max((p for p in map(_pub, arts) if p), default=None), today):
+        if mon and not date_supported(mon, day, text, max((p for p in map(_pub, arts) if p), default=None), today) \
+                and not corpus_date(mon, day, c):
             findings.append({"section": "calendar_watch", "index": i, "field": "day",
                              "claim": f'{c.get("month")} {day}', "kind": "date", "head": True})
     return findings
