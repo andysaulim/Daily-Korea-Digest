@@ -3446,7 +3446,31 @@ def check_korea_chair_podcasts():
     return problems
 
 
+def check_analysis_pool():
+    """The Analysis pool holds analysis: Korean op-ed feeds keep only opinion, CSIS Korea Chair takes the Korea filter."""
+    import collect
+    problems = []
+    keep = lambda src, title, link="https://www.koreaherald.com/article/1": collect._analysis_relevant(
+        src, {"title": title, "summary": "", "link": link})
+    for title, want in (("[Editorial] Don't legitimize NK nukes", True), ("[Wang Son-taek] From diplomatic dynamism", True),
+                        ("Baemin's delivery robots go 7,000 km a month", False),
+                        ("Jeon Do-yeon makes history as first Asian best actress", False)):
+        if keep("Korea Herald Opinion", title) != want:
+            problems.append(f"Korea Herald Opinion filter wrong on {title!r}")
+    if not keep("Chosun English Opinion", "Audit reversal", "https://www.chosun.com/english/opinion-en/2026/12/03/x/"):
+        problems.append("a Chosun opinion URL was dropped")
+    if keep("CSIS Korea Chair", "Yemen's Trajectory and the Need for a New Strategy", "https://www.csis.org/analysis/yemen"):
+        problems.append("CSIS Korea Chair still bypasses the Korea filter")
+    if not keep("CSIS Korea Chair", "Kim Jong-un's State Visit: China and North Korea, Together Again?", "https://www.csis.org/analysis/kim"):
+        problems.append("a CSIS Korea piece was dropped")
+    for t in ("- CSIS | Center for Strategic and International Studies", "Expected inflation and saving | 국외연구자료 | KDI"):
+        if keep("KDI" if "KDI" in t else "CSIS Korea Chair", t):
+            problems.append(f"junk kept: {t!r}")
+    return problems
+
+
 CHECKS = [
+    ("Analysis pool holds analysis", check_analysis_pool),
     ("Korea Chair podcasts from transcripts", check_korea_chair_podcasts),
     ("front pages and listings are not articles", check_front_pages_dropped),
     ("Week in Review audio edition", check_weekly_audio),

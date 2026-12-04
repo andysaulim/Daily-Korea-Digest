@@ -466,7 +466,10 @@ ANALYSIS_KIND = {name: ("news" if name == "NKPro" else "oped" if name in _OPED_F
 
 # Analysis feeds about nothing but Korea: no relevance filter, which would drop
 # a KINU paper on "the 2027 unification budget" for naming no keyword.
-KOREA_ANALYSIS_FEEDS = {"CSIS Korea Chair", "Beyond Parallel", "38 North", "KEIA", "AccessDPRK",
+# "CSIS Korea Chair" is not here: its search returns any csis.org page that
+# names the chair or Victor Cha, which in December 2026 meant Yemen, the CDC,
+# Taiwan's local elections and staff profiles. It takes the Korea filter.
+KOREA_ANALYSIS_FEEDS = {"Beyond Parallel", "38 North", "KEIA", "AccessDPRK",
                         "ASAN Institute", "EAI", "KINU", "Sejong Institute", "KIDA", "KDI", "IFANS",
                         "NKPro", "Korea Herald Opinion", "JoongAng Opinion", "Chosun English Opinion",
                         "Korean J. Def. Analysis", "North Korean Review", "Korea Journal",
@@ -1443,8 +1446,28 @@ def _tier2_hours(source: str) -> int:
     return TIER2_OPED_HOURS if ANALYSIS_KIND.get(source) == "oped" else TIER2_HOURS
 
 
+# The Korean papers' op-ed searches return the whole paper: on 1-3 December
+# 2026 "Korea Herald Opinion" gave about 60 items a day and the Chosun feed
+# 50-80, nearly all news, business and entertainment, every one tagged as an
+# op-ed. They filled the Analysis pool and buried the think-tank pieces.
+_KOREAN_OPED_FEEDS = {"Korea Herald Opinion", "JoongAng Opinion", "Chosun English Opinion"}
+_OPED_TITLE = re.compile(
+    r"^\s*\[(?!photo|graphic|video|news|herald interview|interview|weekender|k-|today|eye|poll|gallery)[^\]]{3,40}\]"
+    r"|\b(?:editorial|column|op-ed|opinion|viewpoint|commentary|contribution)\b|사설|칼럼|시론|기고|오피니언", re.I)
+_OPED_URL = re.compile(r"/(?:opinion|opinions|column|columns|editorial|editorials|oped)(?:/|\b)", re.I)
+# KDI's site search returns its digests of foreign papers (국외연구자료),
+# research about other economies.
+_NOT_ANALYSIS = re.compile(r"국외연구자료|^\s*-\s+CSIS\b", re.I)
+
+
 def _analysis_relevant(source: str, entry) -> bool:
     if _is_entertainment(entry):
+        return False
+    title = str(entry.get("title", ""))
+    if _NOT_ANALYSIS.search(title):
+        return False
+    if source in _KOREAN_OPED_FEEDS and not (_OPED_TITLE.search(title)
+                                             or _OPED_URL.search(str(entry.get("link", "")))):
         return False
     return source in KOREA_ANALYSIS_FEEDS or _is_korea_related(entry)
 
