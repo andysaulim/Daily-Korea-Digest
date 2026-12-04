@@ -2524,7 +2524,38 @@ def _collect_markets() -> dict:
 # The WSJ reported the hold at 3.00% on 22 October 2026, after back-to-back
 # hikes. It had read 2.50% since before those hikes, and the brief of 28
 # October repeated that figure as the rate the bank had just held.
-BOK_RATE_FALLBACK = {"value": "3.00%", "last_change": "Oct 2026", "as_of": "2026-10-22"}
+BOK_RATE_FALLBACK = {"value": "3.25%", "last_change": "Nov 2026", "as_of": "2026-11-26"}
+# The last rate read from ECOS or from the reporting of a decision, carried
+# between runs (committed by the workflow beside gallup_baseline.json). The
+# constant above went stale once already: the bank raised to 3.25% on 26
+# November and the strip showed 3.00% for a week, because the decision was
+# read from the news only on the day it was reported.
+BOK_RATE_FILE = "bok_rate.json"
+
+
+def _stored_bok_rate() -> dict:
+    try:
+        with open(BOK_RATE_FILE, encoding="utf-8") as f:
+            rec = json.load(f)
+        if str(rec.get("value", "")).endswith("%"):
+            return rec
+    except Exception:                                           # noqa: BLE001
+        pass
+    return dict(BOK_RATE_FALLBACK)
+
+
+def _store_bok_rate(rec: dict) -> None:
+    try:
+        prev = _stored_bok_rate()
+        out = {"value": rec["value"],
+               "last_change": rec.get("last_change") or (prev.get("last_change") if prev.get("value") == rec["value"]
+                                                         else datetime.now(timezone.utc).strftime("%b %Y")),
+               "as_of": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "source": rec.get("source", "")}
+        with open(BOK_RATE_FILE, "w", encoding="utf-8") as f:
+            json.dump(out, f, indent=2)
+            f.write("\n")
+    except Exception:                                           # noqa: BLE001
+        pass
 
 
 def _fetch_bok_rate() -> dict:
@@ -2558,11 +2589,14 @@ def _fetch_bok_rate() -> dict:
                     changed = datetime.strptime(changed[:6], "%Y%m").strftime("%b %Y")
                 except ValueError:
                     pass
-                return {"value": f"{latest:.2f}%", "last_change": changed, "source": "ECOS"}
+                rec = {"value": f"{latest:.2f}%", "last_change": changed, "source": "ECOS"}
+                _store_bok_rate(rec)
+                return rec
     except Exception:
         pass
-    print(f"    ⚠  BOK rate: ECOS unavailable, using last known ({BOK_RATE_FALLBACK['value']})")
-    return dict(BOK_RATE_FALLBACK, fallback=True)
+    last = _stored_bok_rate()
+    print(f"    ⚠  BOK rate: ECOS unavailable, using last known ({last['value']}, {last.get('as_of', '')})")
+    return {"value": last["value"], "last_change": last.get("last_change", ""), "fallback": True}
 
 
 _BOK_DECISION = re.compile(
@@ -3082,7 +3116,8 @@ def collect() -> dict:
     if (markets.get("bok_rate") or {}).get("fallback"):
         news_rate = bok_rate_from_news(results["tier1"])
         if news_rate:
-            markets["bok_rate"] = news_rate
+            _store_bok_rate(news_rate)
+            markets["bok_rate"] = dict(news_rate, last_change=_stored_bok_rate().get("last_change", ""))
             print(f"    🏦  BOK rate from today's reporting: {news_rate['value']}")
     tier3 = results["tier3"]
     tier4 = results["tier4"]

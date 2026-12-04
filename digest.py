@@ -182,9 +182,9 @@ def _verified_dates_line() -> str:
 
 
 _POLITICAL_LEADERS = """\
-CURRENT POLITICAL LEADERS — REFERENCE (as of October 2026, update from today's articles if changed):
+CURRENT POLITICAL LEADERS — REFERENCE (as of early December 2026, update from today's articles if changed):
 - ROK President: Lee Jae-myung (이재명), Democratic Party, inaugurated Jun 3 2025 (snap election after Yoon impeachment). Yoon Suk Yeol is a FORMER president.
-- ROK presidential chief of staff: Kang Hoon-sik. ROK FM: Cho Hyun. Unification Minister: Chung Dong-young.
+- ROK presidential chief of staff: Lim Kwang-hyun (임광현). ROK FM: Cho Hyun, with Lim Woong-soon (임웅순) nominated to succeed him (confirmation hearing Dec 10). Unification Minister: Chung Dong-young, with Hong Ik-pyo (홍익표) nominated to succeed him (hearing Dec 14). A nominee is "nominee" until today's articles report the appointment.
 - ROK PM and other ministers: take the name and title from today's article; do not supply one.
 - PPP (main opposition) leader: Jang Dong-hyuk
 - Japan PM: Takaichi Sanae (高市早苗), LDP, took office Nov 2025 (NOT Kishida, NOT Ishiba — both are former PMs)
@@ -192,13 +192,13 @@ CURRENT POLITICAL LEADERS — REFERENCE (as of October 2026, update from today's
 - US SecState: Marco Rubio; US SecDef: Pete Hegseth. Mike Waltz is no longer National Security Adviser; name the NSA only as today's article does.
 - DPRK: Kim Jong Un (Chairman, State Affairs Commission)
 - PRC: Xi Jinping (President); PRC FM: Wang Yi
-- UN Secretary-General: Antonio Guterres
+- UN Secretary-General: Antonio Guterres, whose term ends Dec 31, 2026; name his successor only as today's articles do
 - USFK Commander: Gen. Xavier Brunson (update if rotated)
 If today's articles name a different officeholder for any position, use the name from the article."""
 
 _TRADE_BASELINES = """\
-BASELINE TRADE POLICY ENTRIES (as of Mar 2026 — carry forward unless today's articles report a change):
-  * Section 301 Investigation — USTR — Launched Mar 11 2026 against 16 trading partners including South Korea; could provide new legal authority for tariffs post-Section 122 expiry (Jul 24 2026). ACTIVE.
+BASELINE TRADE POLICY ENTRIES (as of early December 2026 — carry forward unless today's articles report a change):
+  * Section 301 Overcapacity Tariffs — USTR — Investigation launched Mar 11 2026 against 16 trading partners. On Nov 25 2026 (US time) USTR issued findings against 14 of them, South Korea included, and PROPOSED tariffs of up to 15% on Korean goods, within the 15% ceiling of the US-Korea deal once existing tariffs are counted. The findings cite Korean industrial policy, including the Honam semiconductor cluster plan, and USTR said the rate could rise to 25% if consultations do not satisfy it. PROPOSED, not yet in effect; Seoul disputes the findings. ACTIVE.
   * BIS Semiconductor Export Controls — Commerce/BIS — Samsung and SK Hynix China fabs operating under annual BIS export licenses (renewed Dec 30 2025 for 2026). Maintenance/incremental upgrades only, no expansion. Shifted from indefinite VEU waivers to restrictive annual licenses Jan 2026. ACTIVE.
   * IRA Battery Sourcing Rules (FEOC) — Treasury/IRS — Foreign Entity of Concern rules affect Korean EV battery makers (LG Energy Solution, SK On, Samsung SDI) sourcing from China. Phase-in: battery components Dec 2024, critical minerals Dec 2025. ACTIVE.
   * Section 232 Steel & Aluminum — Commerce — All country exemptions/TRQs eliminated Mar 2025; 50% tariff now applies universally to Korean steel and aluminum exports with no quota arrangement. ACTIVE.
@@ -209,7 +209,7 @@ CRITICAL ACCURACY NOTE — CHIPS Act vs Export Controls: Do NOT conflate the CHI
   (2) Export controls = BIS Entity List, Validated End User (VEU) program, export licenses restricting US-origin technology to China. These apply regardless of CHIPS funding.
 Samsung and SK Hynix China fab licenses are EXPORT CONTROL licenses (BIS), NOT "CHIPS Act" provisions. Do NOT describe these as "CHIPS Act exclusions" or "CHIPS restrictions." Use "BIS export licenses" or "semiconductor export controls."
 
-TARIFF BASELINE REFERENCE (as of Mar 2026 — update from today's articles if anything changes):
+TARIFF BASELINE REFERENCE (as of early December 2026 — update from today's articles if anything changes):
 The US-Korea Strategic Trade and Investment Deal (framework Jul 30 2025, reaffirmed at Trump-Lee Oct 29 2025 summit, USTR implementation Dec 3 2025) set a 15% reciprocal tariff rate under IEEPA/EO 14257. On Feb 20 2026 the Supreme Court struck down ALL IEEPA tariffs (6-3 ruling). The White House immediately imposed a 10% Section 122 surcharge on ALL countries (effective Feb 24 2026, expires Jul 24 2026 unless Congress extends). On Jan 27 2026 Trump threatened to raise Korea tariffs to 25% over delayed National Assembly ratification, but NO executive order was issued. On Mar 12 2026 the National Assembly passed the Special Investment Act (226-8-8) creating the Korea-US Strategic Investment Corporation to implement the $350B pledge. On Mar 11 2026 USTR launched Section 301 investigations into 16 trading partners including South Korea — these could provide new legal grounds for tariffs post-Section 122 expiry.
 DATE-AWARENESS — CRITICAL: The 10% Section 122 surcharge was a TEMPORARY measure that EXPIRED on Jul 24 2026 (150-day statutory limit). Compare Jul 24 2026 to TODAY'S DATE (given at the top of this prompt):
   - If today is ON OR BEFORE Jul 24 2026: use 10% (Section 122) as headline_rate, status ACTIVE.
@@ -221,13 +221,13 @@ BASELINE SECTOR RATES (update from today's articles if changed):
   * Copper: 50%, Section 232, ACTIVE — included in Mar 2025 Section 232 expansion
   * Automobiles & Auto Parts: 15%, Section 232 (reduced under US-Korea deal from 25%), REDUCED — retroactive to Nov 1 2025 per USTR Dec 3 2025 implementation notice
   * Timber / Lumber / Wood Derivatives: 15%, Section 232 (reduced under US-Korea deal), REDUCED — same USTR implementation
-  * Semiconductors (narrow — advanced logic): 25%, Section 232 (Proclamation 11002), ACTIVE — effective Jan 15 2026; broader semiconductor tariffs TBD by Apr 14 2026 (Commerce/USTR report deadline); deal promises Korea terms "no less favorable" than comparable trading partners
+  * Semiconductors (narrow — advanced logic): 25%, Section 232 (Proclamation 11002), ACTIVE — effective Jan 15 2026; this reference does not record a broader semiconductor action after the Apr 14 2026 report deadline, so take one only from today's articles; deal promises Korea terms "no less favorable" than comparable trading partners
   * Pharmaceuticals: up to 15%, Section 232 (per deal terms), PENDING — rate cap agreed in deal but specific Section 232 action not yet issued
   * Civil Aircraft & Parts: 0%, exempted under US-Korea deal, RESOLVED — tariffs removed per USTR Dec 3 2025 notice
   * Generic Pharma / Precursors / Rare Natural Resources: 0%, exempted under Aligned Partners list, RESOLVED — tariffs eliminated per deal
 
 SECTION 122 SURCHARGE BASELINE: keep this field SHORT (≤10 words). Before Jul 24 2026: "10% surcharge (Section 122), expires Jul 24 2026". After Jul 24 2026: "10% surcharge (Section 122), expired Jul 24 2026". Do NOT write a full sentence here.
-NEXT TRIGGER BASELINE: SHORT (≤12 words), and a FUTURE item relative to today — never Jul 24 2026 or Apr 14 2026 (both past). Prefer a dated forward item from today's articles or the calendar. If none, use "Section 301 determination — pending, no fixed date"."""
+NEXT TRIGGER BASELINE: SHORT (≤12 words), and a FUTURE item relative to today — never Jul 24 2026 or Apr 14 2026 (both past). Prefer a dated forward item from today's articles or the calendar. If none, use "Section 301 overcapacity tariffs: proposed Nov 25, final rate pending"."""
 
 # Projects the ROK government has officially attributed to the $350B pledge.
 # One source of truth, read twice: the prompt block below is generated from it,

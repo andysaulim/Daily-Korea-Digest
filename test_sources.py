@@ -3469,7 +3469,31 @@ def check_analysis_pool():
     return problems
 
 
+def check_bok_rate_persists():
+    """A rate read from ECOS or the news is kept for later runs; the fallback is the stored one."""
+    import collect, os, tempfile
+    problems = []
+    saved = collect.BOK_RATE_FILE
+    with tempfile.TemporaryDirectory() as d:
+        collect.BOK_RATE_FILE = os.path.join(d, "bok_rate.json")
+        try:
+            if collect._stored_bok_rate()["value"] != collect.BOK_RATE_FALLBACK["value"]:
+                problems.append("no stored rate did not fall back to the constant")
+            collect._store_bok_rate({"value": "3.50%", "source": "today's reporting"})
+            if collect._stored_bok_rate()["value"] != "3.50%":
+                problems.append("a rate read from the news was not kept")
+        finally:
+            collect.BOK_RATE_FILE = saved
+    if collect.bok_rate_from_news([{"title": "한은, 기준금리 3.25%로 인상"}, {"title": "반도체 호황·물가 부담에…한은, 기준금리 3.25%로 인상"}]) \
+            != {"value": "3.25%", "last_change": "", "source": "today's reporting"}:
+        problems.append("the 26 November hike was not read from the Korean headlines")
+    if "bok_rate.json" not in open(".github/workflows/daily-digest.yml", encoding="utf-8").read():
+        problems.append("the workflow does not commit bok_rate.json")
+    return problems
+
+
 CHECKS = [
+    ("BOK rate persists between runs", check_bok_rate_persists),
     ("Analysis pool holds analysis", check_analysis_pool),
     ("Korea Chair podcasts from transcripts", check_korea_chair_podcasts),
     ("front pages and listings are not articles", check_front_pages_dropped),
