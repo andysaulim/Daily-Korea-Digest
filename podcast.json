@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-11-04",
-    "title": "Korea Daily Brief | Wednesday, November 4",
-    "summary": "North Korea fires missiles on U.S. midterm day, Kim Yo Jong keeps talks door ajar, Democrats take Congress, Yoon election conviction upheld.",
-    "file": "digest_2026-11-04.mp3",
-    "bytes": 5205675,
-    "seconds": 650,
-    "script": "written",
-    "transcript_text": "digest_2026-11-04.txt",
-    "notes": [
-      {
-        "headline": "North Korea fires several missiles toward East Sea, fourth weapons launch in a week",
-        "source": "Yonhap English",
-        "url": "https://en.yna.co.kr/view/AEN20261104005500315"
-      },
-      {
-        "headline": "Seoul High Court upholds Yoon's suspended prison term in election law case; PPP faces 39.7B won liability",
-        "source": "Yonhap English / Korea Times",
-        "url": "https://en.yna.co.kr/view/AEN20261104001651315"
-      },
-      {
-        "headline": "Kim inspects Nampho Shipyard, reveals new warship class larger than destroyers under construction",
-        "source": "NK News / Korea Herald / Reuters",
-        "url": "https://www.nknews.org/2026/11/north-korea-teases-new-warship-under-construction-larger-than-destroyers/"
-      }
-    ],
-    "transcript": "digest_2026-11-04.vtt",
-    "chapters": "digest_2026-11-04.chapters.json",
-    "page": "listen/2026-11-04.html"
-  },
-  {
     "date": "2026-11-05",
     "title": "Korea Daily Brief | Thursday, November 5",
     "summary": "North Korean 4th test in a week: air-defense SAM cruise missile drill, Democrats sweep Congress, complicating Trump-Kim summit, Seoul expands Cheonghae anti-piracy zone toward Hormuz, Current account surplus hits record 61.5 billion dollars in September.",
@@ -980,5 +950,35 @@
     "transcript": "digest_2026-12-03.vtt",
     "chapters": "digest_2026-12-03.chapters.json",
     "page": "listen/2026-12-03.html"
+  },
+  {
+    "date": "2026-12-04",
+    "title": "Korea Daily Brief | Friday, December 4",
+    "summary": "Kim returns from China, Yoon sentence cut to 23 yrs, nuclear sub hull near complete, NCG meets next week, KOSPI down 5 percent.",
+    "file": "digest_2026-12-04.mp3",
+    "bytes": 5126736,
+    "seconds": 640,
+    "script": "written",
+    "transcript_text": "digest_2026-12-04.txt",
+    "notes": [
+      {
+        "headline": "Seoul appeals court cuts Yoon's sentence to 23 years in North Korea drone case",
+        "source": "Yonhap English",
+        "url": "https://en.yna.co.kr/view/AEN20261204006952315"
+      },
+      {
+        "headline": "Seoul's Defense Intelligence Agency assesses North Korea's nuclear submarine hull nearing exterior completion",
+        "source": "NK News",
+        "url": "https://www.nknews.org/2026/12/construction-on-north-korean-nuclear-submarines-hull-in-final-stage-seoul/"
+      },
+      {
+        "headline": "South Korea and US to hold seventh Nuclear Consultative Group meeting in Washington next week",
+        "source": "Korea Times",
+        "url": "https://www.koreatimes.co.kr/southkorea/defense/20261204/s-korea-us-to-hold-strategic-talks-on-nk-nuclear-deterrence-next-week?utm_source=rss"
+      }
+    ],
+    "transcript": "digest_2026-12-04.vtt",
+    "chapters": "digest_2026-12-04.chapters.json",
+    "page": "listen/2026-12-04.html"
   }
 ]

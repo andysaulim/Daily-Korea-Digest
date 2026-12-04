@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 37.29
+  },
+  {
+   "startTime": 37.29,
+   "title": "Seoul appeals court cuts Yoon's sentence to 23 years in North Korea…",
+   "url": "https://en.yna.co.kr/view/AEN20261204006952315",
+   "endTime": 126.58
+  },
+  {
+   "startTime": 126.58,
+   "title": "Seoul's Defense Intelligence Agency assesses North Korea's nuclear…",
+   "url": "https://www.nknews.org/2026/12/construction-on-north-korean-nuclear-submarines-hull-in-final-stage-seoul/",
+   "endTime": 219.52
+  },
+  {
+   "startTime": 219.52,
+   "title": "South Korea and US to hold seventh Nuclear Consultative Group meeting…",
+   "url": "https://www.koreatimes.co.kr/southkorea/defense/20261204/s-korea-us-to-hold-strategic-talks-on-nk-nuclear-deterrence-next-week?utm_source=rss",
+   "endTime": 317.39
+  },
+  {
+   "startTime": 317.39,
+   "title": "Pyongyang",
+   "endTime": 372.55
+  },
+  {
+   "startTime": 372.55,
+   "title": "The round-up",
+   "endTime": 534.82
+  },
+  {
+   "startTime": 534.82,
+   "title": "Capitol Hill",
+   "endTime": 559.9
+  },
+  {
+   "startTime": 559.9,
+   "title": "Korea and the World",
+   "endTime": 597.8
+  },
+  {
+   "startTime": 597.8,
+   "title": "Markets",
+   "endTime": 640.71
+  }
+ ]
+}
