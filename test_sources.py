@@ -3267,6 +3267,17 @@ def check_fact_check_enforces():
     factcheck.apply(g, pl, date(2026, 11, 11))
     if not g["morning_memo"] or not g.get("key_stat"):
         problems.append("a figure stated in a Korean report of the same story was removed")
+    # A date another article on the same subject gives is sourced (3 December:
+    # the item cited "this month"; News1 said "on 10th").
+    y = "https://en.yna.co.kr/view/hearings"
+    cal = {"calendar_watch": [{"month": "Dec", "day": 10, "headline": "FM nominee Lim Woong-soon confirmation hearing", "url": y},
+                              {"month": "Dec", "day": 19, "headline": "FM nominee Lim Woong-soon confirmation hearing", "url": y}]}
+    factcheck.apply(cal, {"tier1": [
+        {"url": y, "title": "Foreign, unification minister nominees to undergo confirmation hearings this month", "summary": ""},
+        {"url": "https://www.news1.kr/x", "title": "National Assembly Panel Approves Hearings for Lim Woong-soon on 10th, Hong Ik-pyo on 14th",
+         "summary": ""}]}, date(2026, 12, 3))
+    if [c["day"] for c in cal["calendar_watch"]] != [10]:
+        problems.append(f"calendar date check wrong: {[c['day'] for c in cal['calendar_watch']]}")
     if not factcheck.date_supported(10, 27, "said on Tuesday", date(2026, 10, 28), date(2026, 10, 28)):
         problems.append("a weekday in the source did not support its date")
     if factcheck.date_supported(11, 1, "a ministerial next month", date(2026, 10, 28), date(2026, 10, 28)):
@@ -3379,6 +3390,8 @@ def check_front_pages_dropped():
             {"title": "재단법인 아산정책연구원", "url": "https://www.asaninst.org/", "source": "ASAN Institute"},
             {"title": "재단법인 아산정책연구원", "url": "https://news.google.com/rss/articles/CBMiAsan", "source": "ASAN Institute"},
             {"title": "North Korea", "url": "https://www.38north.org/topics/north-korea/", "source": "38 North"},
+            {"title": "Barbara Demick > Speakers-Speakers", "url": "https://news.google.com/rss/articles/CBMiDemick",
+             "source": "ASAN Institute"},
             {"title": "Did the United States and Russia Just Agree to Collaborate",
              "url": "https://beyondparallel.csis.org/did-the-united-states-and-russia/", "source": "Beyond Parallel"},
             {"title": "Bank of Korea holds rate", "url": "https://news.google.com/rss/articles/CBMi", "source": "WSJ"}]

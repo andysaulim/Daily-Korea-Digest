@@ -2949,6 +2949,10 @@ def is_index_page(article: dict) -> bool:
     # (the Asan Institute's homepage, through Google News, most days in November).
     if re.fullmatch(r"(?:재단법인|사단법인|\(재\)|\(사\))\s*\S+(?:\s\S+)?", title):
         return True
+    # A breadcrumb title, a site's people or section page: "Barbara Demick >
+    # Speakers-Speakers" (Asan's speaker profiles, 30 November).
+    if re.search(r"\s>\s\S*\b(?:speakers?|experts?|people|staff|scholars?|fellows?|about|events?|programs?)\b", title):
+        return True
     names = {str(article.get(k) or "").strip().lower() for k in ("source", "feed", "publisher")}
     host = links.base_domain(url).split(".")[0] if url else ""
     return title in names or (bool(host) and title.replace(" ", "") == host)
