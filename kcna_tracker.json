@@ -1,6 +1,19 @@
 {
   "days": [
     {
+      "date": "2026-12-04",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA confirmed Kim's return home by train at dawn December 4 and separately disclosed a DPRK government delegation had departed simultaneously for Russia, while NK Pro imagery revealed new construction at Yongbyon adjacent to the 5 MWe reactor.",
+      "quotes": [
+        {
+          "speaker": "Kim Jong Un",
+          "quote": "The North Korea-China relationship is the most solid strategic choice and the foremost strategic priority in our external affairs.",
+          "source": "Kim Jong Un returns to North Korea after four-day state visit to China"
+        }
+      ]
+    },
+    {
       "date": "2026-12-03",
       "silence_today": false,
       "watch_flag": false,
@@ -133,20 +146,7 @@
       "silence_today": false,
       "watch_flag": false,
       "bottom_line": "State media released Kim's educational factory inspection as the dominant domestic image of the day, maintaining silence on Trump's failed outreach and the Shenzhen APEC trilateral discussion of Korean Peninsula dangers."
-    },
-    {
-      "date": "2026-11-20",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "State media led with Kim's east-coast naval university and construction site inspection and his criticism of adversary naval activities; North Korea's display of a domestic AI chatbot at a national IT exhibition marked a new public step in the country's technology signaling.",
-      "quotes": [
-        {
-          "speaker": "Kim Jong Un",
-          "quote": "The university's primary duty is to train professional naval commanders.",
-          "source": "Kim Jong Un slams 'enemy' naval activities amid Trump's calls to meet in China"
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-03T12:10:40.463514+00:00"
+  "last_updated": "2026-12-04T12:10:09.592821+00:00"
 }
