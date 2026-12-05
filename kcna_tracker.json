@@ -1,6 +1,19 @@
 {
   "days": [
     {
+      "date": "2026-12-05",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA confirmed Kim's return from China on December 4 and issued routine domestic economic and diplomatic output, with no provocations or weapons-related statements.",
+      "quotes": [
+        {
+          "speaker": "Kim Jong Un",
+          "quote": "The visit advanced North Korea-China relations to a new stage.",
+          "source": "N. Korean leader returns home after state visit to China: KCNA"
+        }
+      ]
+    },
+    {
       "date": "2026-12-04",
       "silence_today": false,
       "watch_flag": false,
@@ -140,13 +153,7 @@
       "silence_today": false,
       "watch_flag": false,
       "bottom_line": "State media's dominant image was Kim's direct receipt of the Russian ambassador's credentials — an unusual protocol shift — while domestic content covered light industry and social welfare; the failed Trump summit offer remained absent from KCNA output."
-    },
-    {
-      "date": "2026-11-21",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "State media released Kim's educational factory inspection as the dominant domestic image of the day, maintaining silence on Trump's failed outreach and the Shenzhen APEC trilateral discussion of Korean Peninsula dangers."
     }
   ],
-  "last_updated": "2026-12-04T12:10:09.592821+00:00"
+  "last_updated": "2026-12-05T12:09:03.828634+00:00"
 }
