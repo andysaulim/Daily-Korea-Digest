@@ -1942,5 +1942,12 @@
     "top_stories_count": 3,
     "word_count": 2998,
     "url": "digest_2026-12-04.html"
+  },
+  {
+    "date": "2026-12-05",
+    "headline_re": "Trump hints at Kim meeting · Kim returns home from China · Korea-Mercosur talks resume · Han Jun-ho nomination battle · BOK rate hike signal",
+    "top_stories_count": 3,
+    "word_count": 2186,
+    "url": "digest_2026-12-05.html"
   }
 ]

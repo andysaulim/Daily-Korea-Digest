@@ -1,6 +1,13 @@
 {
  "days": [
   {
+   "date": "2026-12-05",
+   "total": 883,
+   "used_in_digest": 25,
+   "shard": "index_2026-12.json",
+   "daily": "2026-12-05.json"
+  },
+  {
    "date": "2026-12-04",
    "total": 1422,
    "used_in_digest": 25,
@@ -419,5 +426,5 @@
   "index_2026-11.json",
   "index_2026-10.json"
  ],
- "updated": "2026-12-04T12:14:30.599390+00:00"
+ "updated": "2026-12-05T12:10:42.296854+00:00"
 }
