@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-06",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA output centered on the 80th KCNA founding anniversary and domestic economic mobilization, with no Kim Jong Un appearances or weapons-related statements in the 48 hours since his return from China."
+    },
+    {
       "date": "2026-12-05",
       "silence_today": false,
       "watch_flag": false,
@@ -147,13 +153,7 @@
           "source": "N. Korea's Kim says Pyongyang seeks no regional dominance, defending arms buildup as self-defense"
         }
       ]
-    },
-    {
-      "date": "2026-11-22",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "State media's dominant image was Kim's direct receipt of the Russian ambassador's credentials — an unusual protocol shift — while domestic content covered light industry and social welfare; the failed Trump summit offer remained absent from KCNA output."
     }
   ],
-  "last_updated": "2026-12-05T12:09:03.828634+00:00"
+  "last_updated": "2026-12-06T12:15:55.633613+00:00"
 }
