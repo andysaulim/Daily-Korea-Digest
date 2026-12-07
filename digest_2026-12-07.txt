@@ -1,0 +1,89 @@
+This is the Korea Daily Brief from the CSIS Korea Chair, read by an AI voice. It's Monday, December 7.
+
+Three things today: the U.S. The intelligence dispute had rattled the alliance for months, now Washington says it's largely resolved, though Seoul insists the fix had nothing to do with recent personnel shake-ups. Tomorrow, K-DEX 2026, South Korea's international army defense exhibition, opens in Goyang.
+
+First, the intelligence-sharing dispute between Washington and Seoul appears to be over, mostly.
+
+South Korea's presidential office announced Monday that the United States has lifted most restrictions on intelligence-sharing related to North Korea. The restrictions had been in place for months and had raised serious concerns about the state of the alliance. Bloomberg and Reuters separately confirmed the development.
+
+A Blue House official pushed back on one particular interpretation: that the resolution was tied to recent changes in Seoul's diplomatic and security leadership. Those personnel moves had removed officials described as a "pro-autonomy" faction, and some observers had drawn a direct line between those departures and the American decision. The Blue House says there is no such link.
+
+For anyone working Korea policy, this matters because the freeze had created real gaps in the daily flow of North Korea intelligence between the two governments. Lifting most of those restrictions restores the operational baseline the alliance depends on.
+
+What to watch now: the word "most" is doing a lot of work in Seoul's statement. It's not a full restoration. Watch for what categories of intelligence, if any, remain restricted, and whether the personnel question resurfaces in National Assembly hearings. Defense Minister Kang Shin-cheol attended the National Defense Committee plenary session Monday, that's the forum where these questions are likely to surface first.
+
+The bottom line: after months of friction, the core intelligence link between Washington and Seoul is largely back in place.
+
+Second, one of the world's largest electric vehicle battery makers was hit by a cyberattack that stopped production everywhere.
+
+LG Energy Solution halted operations at all 15 of its global manufacturing facilities after detecting a cyberattack early Sunday. Plants in Korea, Poland, Canada, China, and Indonesia all went offline as the company proactively shut down its network systems. By Monday, seven of the 15 facilities had partially resumed operations, according to a regulatory filing.
+
+The attack didn't stop there. LG CNS, which runs I.T. systems for the broader LG Group, separately detected signs of a suspected intrusion. That prompted major LG affiliates to block cloud-based virtual desktops, a precautionary move that rippled across the conglomerate.
+
+LG Energy Solution is a critical supplier in global electric vehicle supply chains. A production halt across all 15 plants simultaneously is the kind of event that gets the attention of automakers and governments alike, particularly given how concentrated battery manufacturing has become.
+
+Seven plants are partially back. The rest are not. The company has not said publicly who carried out the attack or what data, if any, was compromised. Watch the regulatory filings and any government cybersecurity agency statements out of Seoul for more on attribution and scope.
+
+The bottom line: a cyberattack took all 15 LG Energy Solution plants offline Sunday, and more than half are still not fully running.
+
+Third, South Korea's political system is heading toward another confrontation, this time over the Supreme Court.
+
+The Democratic Party plans to process an impeachment motion against Supreme Court Chief Justice Cho Hee-dae this week. That drew an immediate response Monday from single-judge panel judges at Seoul Central District Court, South Korea's largest district court, who issued a statement opposing any impeachment they say would threaten judicial independence.
+
+Inside the Democratic Party, the push is exposing a public rift. Party leader Kim Min-seok told members that "divisive language is forbidden", a signal that internal discipline is fraying. The friction centers on a split with former party leader Jeong Cheong-rae.
+
+President Lee Jae-myung moved to contain the damage Monday night, hosting a dinner at the Blue House with ruling party leaders including both Kim Min-seok and Jeong Cheong-rae. SBS described the dinner as a mediation effort.
+
+Gallup Korea's latest poll, taken December 1 to 3, puts President Lee's approval at 41 percent. The Democratic Party stands at 37 percent, with the People Power Party at 27 percent and independents at 28 percent, all stable.
+
+For Korea watchers, an impeachment of the chief justice would be constitutionally and politically significant. The judiciary's pushback is already on the record. Watch whether the Democratic Party holds together for the vote and how the court system responds if the motion passes.
+
+The bottom line: the Democratic Party plans to vote on impeaching Chief Justice Cho this week, and judges are already publicly opposing it.
+
+Now to Pyongyang.
+
+North Korean state media isn't addressing the intelligence-sharing story or the LG cyberattack. The three items getting attention from Daily N.K. today are telling in their own right.
+
+First, North Korean shoe factories have shifted to selling directly through their own market stalls at unified prices. That ends the practice by which workers supplemented their wages by selling factory goods themselves, leaving workers dependent entirely on volatile monthly wages.
+
+Second, North Korean military families were ordered back to base housing in late November ahead of winter training that began December 1, with families organized into what are called "family platoons" for support work. Daily N.K. says that mobilization is expected to disrupt household market trading.
+
+Third, Daily N.K. analyzes Kim Jong Un's stop at a Tianjin dairy factory during his China state visit as a message aimed at a domestic audience, projecting normal diplomatic engagement while pointing to food industry technology relevant to North Korea's chronic food shortages.
+
+Kim has not appeared publicly in three days. KCNA's output Monday centered on the agency's 80th founding anniversary and domestic economic mobilization. No weapons-related statements in the 72 hours since Kim's return from China.
+
+The rest of the news, quickly.
+
+On the military leadership front, the new Army Chief of Staff, General Kwon Dae-won, made his first field visit Monday to the 9th Infantry Division in Paju, where he inspected AI-powered surveillance systems deployed to front-line units. Kwon succeeded General Kim Gyu-ha, who moved up to become Joint Chiefs of Staff chairman.
+
+South Korea's Defense Acquisition Program Administration completed development of a new chemical, biological, radiological and nuclear hazard prediction system Monday, after a three-year development effort on a budget of 7.3 billion won. The new system replaces an older model and accounts for the Korean Peninsula's mountainous terrain and real-time weather data.
+
+South Korea's Ministry of National Defense said Monday the combined command structure for wartime operational control transition has not been finalized. A "parallel command" model giving Seoul and Washington co-equal roles has surfaced in public debate. The Kyunghyang Shinmun reviewed historical statements by former U.S. Forces Korea commanders who had supported the transfer but now express reservations.
+
+On North Korea intelligence, South Korea's National Intelligence Service told lawmaker Lee Yang-soo's office that Kim Jong Un has a child younger than his daughter, but has not determined that child's gender. The agency said it is still checking whether Kim has an older son, and assessed that even if he does, the son would not be in a position to succeed.
+
+A CSIS Impossible State podcast out Monday notes that the U.S. abstained for the first time on the annual U.N. North Korea human rights resolution. The North Korean Human Rights Act expired in September 2022, and the special envoy post remains vacant.
+
+South Korea recovered 214 sets of Korean War remains from 34 sites this year, surpassing the annual goal of 200 and up from 141 in 2025. North Korea did not participate. The campaign wrapped up November 27.
+
+An investigation by N.K. Pro finds Russia's largest aluminum supplier to Seoul advertised for North Korean dialect interpreters, with more than 20 Russian firms openly recruiting North Korean labor-management staff.
+
+South Korea's Foreign Ministry convened an interagency meeting Monday on illegal Chinese fishing in the Yellow Sea, calling on China to strengthen enforcement, including near the Northern Limit Line.
+
+On the economy: South Korea's per-capita national income has topped 50,000 dollars for the first time in a year, but consumer sentiment remains cold, with the gains concentrated in the semiconductor sector while worker disposable income declined year-on-year for the first time since 2019. Samsung is driving a year-end surge in South Korea's mergers and acquisitions market with a 15 billion dollar transaction, Bloomberg reports. The government announced it will broaden liability exemptions for loans and policy-fund investments in new industries. And South Korea's 2027 renewable energy budget rises 58 percent from 2026.
+
+Bank of Korea Monetary Policy Committee member Kim Jin-il said Monday that forward guidance is a "double-edged sword" under high uncertainty and confirmed his preference for a 25-basis-point cut pace.
+
+Tomorrow in Washington, the Korea Institute for National Unification and the Korea Economic Institute of America co-host the fourth seminar of the 2026 International Korean Peninsula Forum, sponsored by the Unification Ministry, focused on peace prospects and alliance cooperation after the U.S. midterms and the Kim-Xi summit. The confirmation hearing for Unification Minister nominee Hong Ik-pyo is scheduled for December 14.
+
+On Capitol Hill.
+
+The U.S. House of Representatives is advancing legislation that would fully ban Chinese-made vehicles from the American market. Korean auto industry analysts are evaluating potential downstream effects on Korean automakers with Chinese-assembled components or partnerships.
+
+Beyond the region.
+
+South Korea and Brazil have expanded aerospace cooperation ties, Businesskorea reports, following South Korea's growing defense-export relationships across Latin America. And Vietnam now accounts for 14 percent of South Korea's semiconductor chip exports, the Korea Herald reports, reflecting the country's growing role as a final-assembly hub for Korean chipmakers diversifying away from China.
+
+Finally, the markets. Seoul's main stock index, the KOSPI, closed down about a third of a percent at around 5,224. The won traded at about 1,312 to the dollar, up slightly on the day. Brent crude was just under 92 dollars a barrel. The Bank of Korea's policy rate stands at 3.25 percent.
+
+That's the Korea Daily Brief for Monday, December 7. The full text, with a link to every source, is in today's email.
