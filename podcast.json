@@ -1,38 +1,5 @@
 [
   {
-    "date": "2026-11-05",
-    "title": "Korea Daily Brief | Thursday, November 5",
-    "summary": "North Korean 4th test in a week: air-defense SAM cruise missile drill, Democrats sweep Congress, complicating Trump-Kim summit, Seoul expands Cheonghae anti-piracy zone toward Hormuz, Current account surplus hits record 61.5 billion dollars in September.",
-    "file": "digest_2026-11-05.mp3",
-    "bytes": 5206357,
-    "seconds": 650,
-    "script": "written",
-    "script_repaired": [
-      "Deputy Foreign Affairs Minister Jung Eui-hye also met a six-member parliamentary delegation from the United Kingdom today, covering the Korean Peninsula, Ukraine, and the Strait of Hormuz, among other topics."
-    ],
-    "transcript_text": "digest_2026-11-05.txt",
-    "notes": [
-      {
-        "headline": "North Korea tests new air-defense missile, conducts cruise missile airport-strike drill",
-        "source": "NK News / Korea Times / Reuters",
-        "url": "https://www.nknews.org/2026/11/north-korea-tests-anti-aircraft-missiles-conducts-attack-drill-on-airport-kcna/"
-      },
-      {
-        "headline": "Seoul expands Cheonghae anti-piracy mission toward Hormuz, adds P-8A and EOD team",
-        "source": "Yonhap News Agency",
-        "url": "https://en.yna.co.kr/view/AEN20261105000751315"
-      },
-      {
-        "headline": "South Korea's September current account surplus hits record on chip boom",
-        "source": "Bloomberg",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-05/south-korea-s-current-account-surplus-hits-record-on-chip-boom"
-      }
-    ],
-    "transcript": "digest_2026-11-05.vtt",
-    "chapters": "digest_2026-11-05.chapters.json",
-    "page": "listen/2026-11-05.html"
-  },
-  {
     "date": "2026-11-06",
     "title": "Korea Daily Brief | Friday, November 6",
     "summary": "KOSPI down 6 percent on AI selloff, North Korea expands naval buildup to third shipyard, Democrats take Congress, Lee nominates new justice minister.",
@@ -980,5 +947,40 @@
     "transcript": "digest_2026-12-04.vtt",
     "chapters": "digest_2026-12-04.chapters.json",
     "page": "listen/2026-12-04.html"
+  },
+  {
+    "date": "2026-12-08",
+    "title": "Korea Daily Brief | Tuesday, December 8",
+    "summary": "NSA Wi departs for DC ahead of G20, K-DEX opens with Poland memorandum of understanding, Cho Hee-dae impeachment imminent, Texas plant 7.6 billion dollar dispute, Bank of Korea holds tight.",
+    "file": "digest_2026-12-08.mp3",
+    "bytes": 4812699,
+    "seconds": 601,
+    "script": "written",
+    "transcript_text": "digest_2026-12-08.txt",
+    "notes": [
+      {
+        "headline": "NSA Wi Sung-lac flies to Washington ahead of Miami G20 summit",
+        "source": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261208010000315"
+      },
+      {
+        "headline": "US requests $7.6 billion second payment for Texas AI power plant",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/markets/asia/south-korea-says-us-asked-76-billion-second-payment-texas-ai-power-plant-2026-12-08/"
+      },
+      {
+        "headline": "Democratic Party to file Chief Justice Cho Hee-dae impeachment motion December 9",
+        "source": "SBS / Yonhap",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883531&plink=RSSLINK&cooper=RSSREADER"
+      },
+      {
+        "headline": "Bank of Korea governor defends rate hikes as K-shaped divide widens",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f?syn-25a6b1a6=1"
+      }
+    ],
+    "transcript": "digest_2026-12-08.vtt",
+    "chapters": "digest_2026-12-08.chapters.json",
+    "page": "listen/2026-12-08.html"
   }
 ]
