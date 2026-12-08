@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-08",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA output on December 8 was dominated by domestic economic mobilization and routine uncategorized items, with no Kim Jong Un appearances or weapons-related statements four days after his return from China."
+    },
+    {
       "date": "2026-12-07",
       "silence_today": false,
       "watch_flag": false,
@@ -133,20 +139,7 @@
       "silence_today": false,
       "watch_flag": false,
       "bottom_line": "State media's dominant output Wednesday was the expulsion of Switzerland's Pyongyang mission head and the demand for the office's closure, while domestic content covered mushroom production and health unit achievements; KCNA remained silent on the failed Trump-Kim summit offer and NK Pro's reported ICBM engine test."
-    },
-    {
-      "date": "2026-11-24",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "State media's dominant output Tuesday was Kim Yo Jong's threat to expel Switzerland's Pyongyang mission, the first such diplomatic coercive move against a European neutral since Switzerland opened the office, as KCNA continued to carry Kim Jong Un's credentials-ceremony speech asserting arms buildup as self-defense.",
-      "quotes": [
-        {
-          "speaker": "Kim Jong Un",
-          "quote": "The security situation in the DPRK and the political and military environment in East Asia urgently demand that we provide for ourselves the power and capability.",
-          "source": "N. Korea's Kim says Pyongyang seeks no regional dominance, defending arms buildup as self-defense"
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-07T12:10:16.642118+00:00"
+  "last_updated": "2026-12-08T12:10:50.169225+00:00"
 }
