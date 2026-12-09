@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-09",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA output on December 9 consisted of domestic economic mobilization items; state media carried no Kim Jong Un appearance or weapons-related statement five days after his return from China, while DPRK launched multiple SRBMs outside the KCNA cycle."
+    },
+    {
       "date": "2026-12-08",
       "silence_today": false,
       "watch_flag": false,
@@ -133,13 +139,7 @@
           "source": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture"
         }
       ]
-    },
-    {
-      "date": "2026-11-25",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "State media's dominant output Wednesday was the expulsion of Switzerland's Pyongyang mission head and the demand for the office's closure, while domestic content covered mushroom production and health unit achievements; KCNA remained silent on the failed Trump-Kim summit offer and NK Pro's reported ICBM engine test."
     }
   ],
-  "last_updated": "2026-12-08T12:10:50.169225+00:00"
+  "last_updated": "2026-12-09T12:08:42.163844+00:00"
 }
