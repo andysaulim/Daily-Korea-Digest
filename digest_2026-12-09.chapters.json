@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 33.59
+  },
+  {
+   "startTime": 33.59,
+   "title": "North Korea fires multiple SRBMs 800km+ toward East Sea, one day…",
+   "url": "https://en.yna.co.kr/view/AEN20261209009252315",
+   "endTime": 134.69
+  },
+  {
+   "startTime": 134.69,
+   "title": "Democratic Party files Chief Justice Jo Hui-dae impeachment motion",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885573&plink=RSSLINK&cooper=RSSREADER",
+   "endTime": 244.26
+  },
+  {
+   "startTime": 244.26,
+   "title": "Samsung acquires US data-center cooling group Modexus for $14.5B, the…",
+   "url": "https://www.ft.com/content/b91733b0-5c3b-46a9-aadc-2ee6ba90993a?syn-25a6b1a6=1",
+   "endTime": 301.51
+  },
+  {
+   "startTime": 301.51,
+   "title": "Pyongyang",
+   "endTime": 344.52
+  },
+  {
+   "startTime": 344.52,
+   "title": "The round-up",
+   "endTime": 476.37
+  },
+  {
+   "startTime": 476.37,
+   "title": "Capitol Hill",
+   "endTime": 493.49
+  },
+  {
+   "startTime": 493.49,
+   "title": "Korea and the World",
+   "endTime": 525.5
+  },
+  {
+   "startTime": 525.5,
+   "title": "Markets",
+   "endTime": 562.57
+  }
+ ]
+}

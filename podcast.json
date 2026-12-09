@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-11-06",
-    "title": "Korea Daily Brief | Friday, November 6",
-    "summary": "KOSPI down 6 percent on AI selloff, North Korea expands naval buildup to third shipyard, Democrats take Congress, Lee nominates new justice minister.",
-    "file": "digest_2026-11-06.mp3",
-    "bytes": 4948393,
-    "seconds": 618,
-    "script": "written",
-    "transcript_text": "digest_2026-11-06.txt",
-    "notes": [
-      {
-        "headline": "Korea's $1.7 trillion market rout burns day traders as AI selloff follows Democratic midterm sweep",
-        "source": "Bloomberg.com / Reuters",
-        "url": "https://www.bloomberg.com/news/articles/2026-11-06/korea-s-1-7-trillion-rout-burns-day-traders-challenges-lee"
-      },
-      {
-        "headline": "North Korea expands warship construction project to third shipyard",
-        "source": "NK News",
-        "url": "https://www.nknews.org/pro/?p=2266093"
-      },
-      {
-        "headline": "Lee nominates defense procurement chief Lee Yong-cheol as justice minister",
-        "source": "Yonhap English",
-        "url": "https://en.yna.co.kr/view/AEN20261106011051315"
-      }
-    ],
-    "transcript": "digest_2026-11-06.vtt",
-    "chapters": "digest_2026-11-06.chapters.json",
-    "page": "listen/2026-11-06.html"
-  },
-  {
     "date": "2026-11-07",
     "title": "Korea Daily Brief | Saturday, November 7",
     "summary": "KOSPI plunges 6 percent on AI selloff, People Power Party rallies against special counsel bill, Kim Sung-nam holds third Beijing meeting, MASGA U.S. Navy visit, South Korean nuclear sub accelerated.",
@@ -982,5 +952,46 @@
     "transcript": "digest_2026-12-08.vtt",
     "chapters": "digest_2026-12-08.chapters.json",
     "page": "listen/2026-12-08.html"
+  },
+  {
+    "date": "2026-12-09",
+    "title": "Korea Daily Brief | Wednesday, December 9",
+    "summary": "North Korea fires multiple short-range ballistic missiles 800 kilometers, Chief Justice impeachment motion filed, Samsung acquires Modexus for 14.5 billion dollars, South Korean NSA in Washington on wartime operational control, submarines.",
+    "file": "digest_2026-12-09.mp3",
+    "bytes": 4501604,
+    "seconds": 562,
+    "script": "written",
+    "script_repaired": [
+      "The missiles landed just one day after Washington wrapped its latest nuclear consultations with Seoul, and five days after Kim Jong Un returned from China.",
+      "It also comes five days after Kim Jong Un returned from his state visit to China.",
+      "Fourteen point five billion dollars.",
+      "KCNA carried no Kim Jong Un appearance and no weapons-related statement, five days after his return from China."
+    ],
+    "transcript_text": "digest_2026-12-09.txt",
+    "notes": [
+      {
+        "headline": "North Korea fires multiple SRBMs 800km+ toward East Sea, one day after US-ROK NCG meeting",
+        "source": "Yonhap English",
+        "url": "https://en.yna.co.kr/view/AEN20261209009252315"
+      },
+      {
+        "headline": "Samsung acquires US data-center cooling group Modexus for $14.5B, the largest-ever takeover by a South Korean company",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/b91733b0-5c3b-46a9-aadc-2ee6ba90993a?syn-25a6b1a6=1"
+      },
+      {
+        "headline": "Democratic Party files Chief Justice Jo Hui-dae impeachment motion; floor vote expected Thursday",
+        "source": "SBS",
+        "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008885573&plink=RSSLINK&cooper=RSSREADER"
+      },
+      {
+        "headline": "ROK National Security Adviser Wi Sung-lac in Washington to discuss OPCON transfer, nuclear submarines ahead of G20",
+        "source": "NK News",
+        "url": "https://www.nknews.org/2026/12/top-seoul-security-official-heads-to-us-to-discuss-north-korea-alliance-issues/"
+      }
+    ],
+    "transcript": "digest_2026-12-09.vtt",
+    "chapters": "digest_2026-12-09.chapters.json",
+    "page": "listen/2026-12-09.html"
   }
 ]
