@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-10",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA remained silent on North Korea's second consecutive day of SRBM launches on December 10, while state media domestically focused on economic mobilization and a flag redesign directive for school goods — Kim Jong Un's absence from KCNA output has now extended six days since his December 4 return from China."
+    },
+    {
       "date": "2026-12-09",
       "silence_today": false,
       "watch_flag": false,
@@ -126,20 +132,7 @@
           "source": "N. Korea's Kim inspects nuclear material sites, calls for broader use of tactical nukes"
         }
       ]
-    },
-    {
-      "date": "2026-11-26",
-      "silence_today": false,
-      "watch_flag": true,
-      "bottom_line": "State media led with Kim's inspection of nuclear warhead and enrichment facilities and his order for wider tactical nuclear deployment, while the WPK cell secretaries conference reinforced ideological control — KCNA maintained silence on Trump's APEC outreach and the ballistic missile engine test reported by NK News.",
-      "quotes": [
-        {
-          "speaker": "Kim Jong Un",
-          "quote": "The nuclear forces of the DPRK have been built up as a powerful treasured sword to protect the sovereignty and dignity of the state and people, and their status will never change.",
-          "source": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture"
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-09T12:08:42.163844+00:00"
+  "last_updated": "2026-12-10T12:10:02.106098+00:00"
 }
