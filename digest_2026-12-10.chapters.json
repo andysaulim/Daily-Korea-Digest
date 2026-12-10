@@ -1,0 +1,48 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 48.12
+  },
+  {
+   "startTime": 48.12,
+   "title": "North Korea fires SRBMs second straight day, Pyongyang silent as Kim…",
+   "url": "https://www.nknews.org/2026/12/north-korea-conducts-second-apparent-missile-test-in-two-days-south-korea-says/",
+   "endTime": 157.87
+  },
+  {
+   "startTime": 157.87,
+   "title": "National Assembly impeaches Supreme Court Chief Justice Jo Hee-de in…",
+   "url": "https://en.yna.co.kr/view/AEN20261210005054315",
+   "endTime": 283.25
+  },
+  {
+   "startTime": 283.25,
+   "title": "7th NCG meeting agrees to expand ROK conventional forces' role in…",
+   "url": "https://www.nknews.org/2026/12/us-south-korea-eye-bigger-seoul-role-in-nuclear-deterrence-of-north-korea/",
+   "endTime": 380.59
+  },
+  {
+   "startTime": 380.59,
+   "title": "Pyongyang",
+   "endTime": 456.84
+  },
+  {
+   "startTime": 456.84,
+   "title": "The round-up",
+   "endTime": 645.57
+  },
+  {
+   "startTime": 645.57,
+   "title": "Korea and the World",
+   "endTime": 687.49
+  },
+  {
+   "startTime": 687.49,
+   "title": "Markets",
+   "endTime": 723.77
+  }
+ ]
+}
