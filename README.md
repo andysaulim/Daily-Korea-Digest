@@ -11,16 +11,16 @@ Automated daily intelligence briefing on the Korean Peninsula for CSIS Korea Cha
 
 | Metric | Value |
 |--------|-------|
-| Last generated | December 10, 2026 at 7:15 AM ET |
-| Digest date | Thursday, December 10, 2026 |
-| Articles collected | 1407 |
-| Unique sources | 164 |
+| Last generated | December 11, 2026 at 7:16 AM ET |
+| Digest date | Friday, December 11, 2026 |
+| Articles collected | 1251 |
+| Unique sources | 187 |
 | Top stories | 3 |
-| Overnight items | 7 |
-| Word count | ~1,218 |
+| Overnight items | 8 |
+| Word count | ~1,163 |
 | Kim Jong Un appeared | No |
-| Est. API cost (this run) | $0.92 |
-| Est. API cost (month to date) | $10.12 (10 runs) |
+| Est. API cost (this run) | $1.03 |
+| Est. API cost (month to date) | $11.15 (11 runs) |
 
 <!-- STATS:END -->
 

@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-11",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "DPRK state media remained silent on two consecutive days of short-range ballistic missile launches while Kim Yo Jong and the Foreign Ministry issued back-to-back statements rejecting denuclearization and condemning the NCG meeting; Kim Jong Un has not appeared in state media for seven days since returning from China."
+    },
+    {
       "date": "2026-12-10",
       "silence_today": false,
       "watch_flag": false,
@@ -119,20 +125,7 @@
           "source": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture"
         }
       ]
-    },
-    {
-      "date": "2026-11-27",
-      "silence_today": false,
-      "watch_flag": true,
-      "bottom_line": "KCNA led with Kim's nuclear facility inspections and order for wider tactical nuclear deployment across multiple domains, while his attendance at a Russian art troupe performance in Pyongyang reinforced the DPRK-Russia partnership; KCNA maintained complete silence on Trump's APEC outreach.",
-      "quotes": [
-        {
-          "speaker": "Kim Jong Un",
-          "quote": "The nuclear forces of the DPRK have been built up as a powerful treasured sword to protect the sovereignty and dignity of the state and people, and their status will never change.",
-          "source": "N. Korea's Kim inspects nuclear material sites, calls for broader use of tactical nukes"
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-10T12:10:02.106098+00:00"
+  "last_updated": "2026-12-11T12:09:56.147867+00:00"
 }
