@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 48.97
+  },
+  {
+   "startTime": 48.97,
+   "title": "USTR Greer accuses South Korean automakers of 'laundering' Chinese…",
+   "url": "https://en.yna.co.kr/view/AEN20261212000200315",
+   "endTime": 139.81
+  },
+  {
+   "startTime": 139.81,
+   "title": "US defense official John Noh makes unannounced Seoul visit to…",
+   "url": "https://en.yna.co.kr/view/AEN20261212001000315",
+   "endTime": 254.61
+  },
+  {
+   "startTime": 254.61,
+   "title": "University students across Korea rise against chief justice…",
+   "url": "https://en.yna.co.kr/view/AEN20261212001351315",
+   "endTime": 367.08
+  },
+  {
+   "startTime": 367.08,
+   "title": "Pyongyang",
+   "endTime": 411.16
+  },
+  {
+   "startTime": 411.16,
+   "title": "The round-up",
+   "endTime": 574.92
+  },
+  {
+   "startTime": 574.92,
+   "title": "Capitol Hill",
+   "endTime": 605.44
+  },
+  {
+   "startTime": 605.44,
+   "title": "Korea and the World",
+   "endTime": 640.8
+  },
+  {
+   "startTime": 640.8,
+   "title": "Markets",
+   "endTime": 679.42
+  }
+ ]
+}

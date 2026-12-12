@@ -1,43 +1,5 @@
 [
   {
-    "date": "2026-11-09",
-    "title": "Korea Daily Brief | Monday, November 9",
-    "summary": "North Korean envoy Beijing visit fuels Kim-Xi summit talk, KN-23 missiles hit Ukraine energy site, Coupang fined 220 million dollars, wartime operational control transfer conditions unchanged, Cheonghae expansion draws Iran warning.",
-    "file": "digest_2026-11-09.mp3",
-    "bytes": 5433508,
-    "seconds": 679,
-    "script": "written",
-    "script_repaired": [
-      "Neither the North Korean nor Chinese sides have confirmed what was discussed.",
-      "Ukrainian President Volodymyr Zelensky said Saturday that Russia used North Korean KN-23 short-range ballistic missiles to strike a key Ukrainian energy facility.",
-      "Zelensky called the preliminary findings confirmation of KN-23 use and said it was proof that international sanctions must be strengthened.",
-      "That's the first time Kyiv has publicly named the specific missile model.",
-      "What to watch: whether the KN-23 attribution accelerates any allied response on North Korea sanctions, and how Seoul calibrates its own Ukraine commitment against its North Korea diplomacy.",
-      "The North Korean KN-23, named by Zelensky for the first time, struck a Ukrainian energy facility on Saturday."
-    ],
-    "transcript_text": "digest_2026-11-09.txt",
-    "notes": [
-      {
-        "headline": "North Korean envoy's Beijing visit fuels Kim-Xi summit speculation ahead of APEC",
-        "source": "Dong-A Ilbo",
-        "url": "https://www.donga.com/en/article/all/20261109/6451765/1"
-      },
-      {
-        "headline": "Zelensky says Russia used North Korean KN-23 missiles to strike Ukrainian energy facility",
-        "source": "NK News",
-        "url": "https://www.nknews.org/2026/11/russia-used-north-korean-kn-23-missiles-in-ukraine-energy-site-strike-zelensky/"
-      },
-      {
-        "headline": "South Korea fines Coupang $220 million for abusing dominance in food delivery market",
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/south-korea-fines-coupang-220-million-abusing-dominance-food-delivery-market-2026-11-09/"
-      }
-    ],
-    "transcript": "digest_2026-11-09.vtt",
-    "chapters": "digest_2026-11-09.chapters.json",
-    "page": "listen/2026-11-09.html"
-  },
-  {
     "date": "2026-11-10",
     "title": "Korea Daily Brief | Tuesday, November 10",
     "summary": "North Korean torpedo test, Cheonghae unit expansion approved, Lee on U.S. midterms, Kim Yo Jong slams U.N. chief, Bank of Korea governor named BIS CPMI chair.",
@@ -984,5 +946,40 @@
     "transcript": "digest_2026-12-11.vtt",
     "chapters": "digest_2026-12-11.chapters.json",
     "page": "listen/2026-12-11.html"
+  },
+  {
+    "date": "2026-12-12",
+    "title": "Korea Daily Brief | Saturday, December 12",
+    "summary": "The U.S. Trade Representative singles out Korean automakers for Chinese input 'laundering', wartime operational control talks intensify as U.S. defense official visits Seoul, Chief justice impeachment sparks campus protests, Kim Jong Un attends Kangnam factory ceremony.",
+    "file": "digest_2026-12-12.mp3",
+    "bytes": 5436415,
+    "seconds": 679,
+    "script": "written",
+    "transcript_text": "digest_2026-12-12.txt",
+    "notes": [
+      {
+        "headline": "USTR Greer accuses South Korean automakers of 'laundering' Chinese inputs, defends Section 301 tariffs",
+        "source": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261212000200315"
+      },
+      {
+        "headline": "US defense official John Noh makes unannounced Seoul visit to coordinate OPCON transition ahead of ministerial talks",
+        "source": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261212001000315"
+      },
+      {
+        "headline": "University students across Korea rise against chief justice impeachment, cite separation of powers",
+        "source": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261212001351315"
+      },
+      {
+        "headline": "Kim Jong Un attends Kangnam County factory inauguration, first confirmed public appearance in eight days",
+        "source": "Yonhap North Korea",
+        "url": "https://www.yna.co.kr/view/AKR20261212013400504"
+      }
+    ],
+    "transcript": "digest_2026-12-12.vtt",
+    "chapters": "digest_2026-12-12.chapters.json",
+    "page": "listen/2026-12-12.html"
   }
 ]
