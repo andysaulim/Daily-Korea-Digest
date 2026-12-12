@@ -1,6 +1,19 @@
 {
   "days": [
     {
+      "date": "2026-12-12",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "Kim Jong Un broke an eight-day public absence with a speech at the Kangnam County factory inauguration; KCNA separately carried domestic economic mobilization content while state media remained silent on the December 9-10 SRBM launches.",
+      "quotes": [
+        {
+          "speaker": "Kim Jong Un",
+          "quote": "Speech at the inauguration ceremony of the light industry factories and leisure complex in Kangnam County",
+          "source": "Comrade Kim Jong Un's speech at the inauguration ceremony of the light industry factories and leisure complex in Kangnam County"
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "silence_today": false,
       "watch_flag": false,
@@ -112,20 +125,7 @@
       "silence_today": false,
       "watch_flag": false,
       "bottom_line": "State media confirmed a Russian economic cooperation delegation departed Pyongyang and Russian culture ministry officials left after WPK conference cultural activities, while KCNA maintained complete silence on the Kim-Xi summit speculation proliferating in foreign media."
-    },
-    {
-      "date": "2026-11-28",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "KCNA led today with the DPRK-Russia intergovernmental economic cooperation meeting and Kim's attendance at a Russian art troupe performance, while state media maintained complete silence on speculation about Kim's possible China visit.",
-      "quotes": [
-        {
-          "speaker": "Kim Jong Un",
-          "quote": "The nuclear forces of the DPRK have been built up as a powerful treasured sword to protect the sovereignty and dignity of the state and people, and their status will never change.",
-          "source": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture"
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-11T12:09:56.147867+00:00"
+  "last_updated": "2026-12-12T12:11:54.882895+00:00"
 }
