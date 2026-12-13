@@ -1,43 +1,5 @@
 [
   {
-    "date": "2026-11-10",
-    "title": "Korea Daily Brief | Tuesday, November 10",
-    "summary": "North Korean torpedo test, Cheonghae unit expansion approved, Lee on U.S. midterms, Kim Yo Jong slams U.N. chief, Bank of Korea governor named BIS CPMI chair.",
-    "file": "digest_2026-11-10.mp3",
-    "bytes": 5044320,
-    "seconds": 630,
-    "script": "written",
-    "script_repaired": [
-      "Taken together: a new weapon with a 2027 timeline and a threat directed at the head of the United Nations."
-    ],
-    "transcript_text": "digest_2026-11-10.txt",
-    "notes": [
-      {
-        "headline": "North Korea tests new high-speed torpedo, announces early-2027 Navy deployment",
-        "source": "NK News / Korea Times / Bloomberg",
-        "url": "https://www.nknews.org/2026/11/north-korea-says-navy-to-deploy-new-high-speed-torpedo-in-early-2027/"
-      },
-      {
-        "headline": "Seoul Cabinet approves Cheonghae unit expansion toward Hormuz; Assembly consent next",
-        "source": "Korea Herald / Yonhap English",
-        "url": "https://www.koreaherald.com/article/10932107"
-      },
-      {
-        "headline": "Lee calls for bipartisan US congressional outreach after Democratic midterm sweep",
-        "source": "Yonhap English / Korea Herald",
-        "url": "https://en.yna.co.kr/view/AEN20261110003851315"
-      },
-      {
-        "headline": "Kim Yo Jong rejects UN Secretary-General's inter-Korean dialogue call, threatens consequences",
-        "source": "NK News",
-        "url": "https://www.nknews.org/2026/11/north-korean-leaders-sister-slams-un-chief-over-dmz-mine-blast-remarks/"
-      }
-    ],
-    "transcript": "digest_2026-11-10.vtt",
-    "chapters": "digest_2026-11-10.chapters.json",
-    "page": "listen/2026-11-10.html"
-  },
-  {
     "date": "2026-11-11",
     "title": "Korea Daily Brief | Wednesday, November 11",
     "summary": "North Korean constitution published, North Korea fires 2 ballistic missiles, Cho-Rubio meet in Paris, Bond dealers fined record 1.2 billion dollars, Congress post-midterm reshuffles.",
@@ -981,5 +943,35 @@
     "transcript": "digest_2026-12-12.vtt",
     "chapters": "digest_2026-12-12.chapters.json",
     "page": "listen/2026-12-12.html"
+  },
+  {
+    "date": "2026-12-13",
+    "title": "Korea Daily Brief | Sunday, December 13",
+    "summary": "Lee departs for G20 Miami, Kim Jong Un second straight day on economy, Chief justice impeachment fallout, North Korea warns Japan on missiles.",
+    "file": "digest_2026-12-13.mp3",
+    "bytes": 5301546,
+    "seconds": 662,
+    "script": "written",
+    "transcript_text": "digest_2026-12-13.txt",
+    "notes": [
+      {
+        "headline": "Lee departs for Miami G20 with Trump bilateral in view",
+        "source": "Yonhap English",
+        "url": "https://en.yna.co.kr/view/AEN20261213000551315"
+      },
+      {
+        "headline": "Kim Jong Un visits food machinery plant for second straight day, pushes localization",
+        "source": "Yonhap North Korea",
+        "url": "https://www.yna.co.kr/view/AKR20261213006351504"
+      },
+      {
+        "headline": "Student declarations at 109 universities oppose chief justice impeachment",
+        "source": "Kyunghyang Shinmun",
+        "url": "https://www.khan.co.kr/article/202612132055005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news"
+      }
+    ],
+    "transcript": "digest_2026-12-13.vtt",
+    "chapters": "digest_2026-12-13.chapters.json",
+    "page": "listen/2026-12-13.html"
   }
 ]

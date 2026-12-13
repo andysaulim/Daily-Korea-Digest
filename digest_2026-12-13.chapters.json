@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 46.0
+  },
+  {
+   "startTime": 46.0,
+   "title": "Lee departs for Miami G20 with Trump bilateral in view",
+   "url": "https://en.yna.co.kr/view/AEN20261213000551315",
+   "endTime": 157.13
+  },
+  {
+   "startTime": 157.13,
+   "title": "Kim Jong Un visits food machinery plant for second straight day…",
+   "url": "https://www.yna.co.kr/view/AKR20261213006351504",
+   "endTime": 253.55
+  },
+  {
+   "startTime": 253.55,
+   "title": "Student declarations at 109 universities oppose chief justice…",
+   "url": "https://www.khan.co.kr/article/202612132055005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "endTime": 343.7
+  },
+  {
+   "startTime": 343.7,
+   "title": "Pyongyang",
+   "endTime": 382.47
+  },
+  {
+   "startTime": 382.47,
+   "title": "The round-up",
+   "endTime": 575.37
+  },
+  {
+   "startTime": 575.37,
+   "title": "Capitol Hill",
+   "endTime": 591.3
+  },
+  {
+   "startTime": 591.3,
+   "title": "Korea and the World",
+   "endTime": 621.27
+  },
+  {
+   "startTime": 621.27,
+   "title": "Markets",
+   "endTime": 662.57
+  }
+ ]
+}
