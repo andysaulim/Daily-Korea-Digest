@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-13",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "Kim Jong Un made a second consecutive day of economic guidance appearances at a food machinery plant while KCNA continued to suppress reporting on the December 9-10 short-range ballistic missile launches."
+    },
+    {
       "date": "2026-12-12",
       "silence_today": false,
       "watch_flag": false,
@@ -119,13 +125,7 @@
       "silence_today": false,
       "watch_flag": false,
       "bottom_line": "KCNA confirmed Kim's China state visit and separately reported his inspection of a new missile education school and Air Force anniversary activities, while announcing that both a WPK plenum and an SPA session will be held in December — an unprecedented scheduling convergence."
-    },
-    {
-      "date": "2026-11-29",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "State media confirmed a Russian economic cooperation delegation departed Pyongyang and Russian culture ministry officials left after WPK conference cultural activities, while KCNA maintained complete silence on the Kim-Xi summit speculation proliferating in foreign media."
     }
   ],
-  "last_updated": "2026-12-12T12:11:54.882895+00:00"
+  "last_updated": "2026-12-13T12:09:22.958004+00:00"
 }
