@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-14",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA carried Kim's third consecutive day of rural economic guidance appearances while state media's threat statement on Japanese missile deployments marked the first explicit nuclear targeting declaration against Japan in this cycle."
+    },
+    {
       "date": "2026-12-13",
       "silence_today": false,
       "watch_flag": false,
@@ -119,13 +125,7 @@
           "source": "Breaking news report on Kim-Xi summit, Dong-A Ilbo Dec 1 2026"
         }
       ]
-    },
-    {
-      "date": "2026-11-30",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "KCNA confirmed Kim's China state visit and separately reported his inspection of a new missile education school and Air Force anniversary activities, while announcing that both a WPK plenum and an SPA session will be held in December — an unprecedented scheduling convergence."
     }
   ],
-  "last_updated": "2026-12-13T12:09:22.958004+00:00"
+  "last_updated": "2026-12-14T12:08:57.320389+00:00"
 }
