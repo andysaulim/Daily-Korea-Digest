@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 49.97
+  },
+  {
+   "startTime": 49.97,
+   "title": "Defense minister departs for Pentagon talks with Hegseth, Pacific…",
+   "url": "https://en.yna.co.kr/view/AEN20261214001400315",
+   "endTime": 165.82
+  },
+  {
+   "startTime": 165.82,
+   "title": "Constitutional Court sets December 29 preparatory hearing for chief…",
+   "url": "https://en.yna.co.kr/view/AEN20261214008951315",
+   "endTime": 275.87
+  },
+  {
+   "startTime": 275.87,
+   "title": "North Korea and China hold border committee talks for first time…",
+   "url": "https://www.nknews.org/2026/12/north-korea-china-hold-border-committee-talks-for-first-time-in-eight-years/",
+   "endTime": 369.23
+  },
+  {
+   "startTime": 369.23,
+   "title": "Pyongyang",
+   "endTime": 431.2
+  },
+  {
+   "startTime": 431.2,
+   "title": "The round-up",
+   "endTime": 588.21
+  },
+  {
+   "startTime": 588.21,
+   "title": "Capitol Hill",
+   "endTime": 613.11
+  },
+  {
+   "startTime": 613.11,
+   "title": "Korea and the World",
+   "endTime": 642.74
+  },
+  {
+   "startTime": 642.74,
+   "title": "Markets",
+   "endTime": 669.36
+  }
+ ]
+}
