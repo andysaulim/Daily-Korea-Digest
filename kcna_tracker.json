@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-15",
+      "silence_today": false,
+      "watch_flag": true,
+      "bottom_line": "KCNA timed Kim Jong Un's nuclear base inspection announcement to coincide with the G20 summit opening, with state media explicitly declaring new nuclear force measures will be enacted at the upcoming Workers' Party plenum."
+    },
+    {
       "date": "2026-12-14",
       "silence_today": false,
       "watch_flag": false,
@@ -112,20 +118,7 @@
           "source": "KCNA via Yonhap, Dec 2 2026"
         }
       ]
-    },
-    {
-      "date": "2026-12-01",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "KCNA's dominant output was Kim Jong Un's departure for and arrival in Beijing for his first state visit to China, with the bilateral summit statement characterizing China as DPRK's foremost strategic priority.",
-      "quotes": [
-        {
-          "speaker": "Kim Jong Un",
-          "quote": "The North Korea-China relationship is the most solid strategic choice and the foremost strategic priority in our external affairs.",
-          "source": "Breaking news report on Kim-Xi summit, Dong-A Ilbo Dec 1 2026"
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-14T12:08:57.320389+00:00"
+  "last_updated": "2026-12-15T12:09:30.427548+00:00"
 }
