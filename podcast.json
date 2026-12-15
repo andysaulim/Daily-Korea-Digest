@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-11-12",
-    "title": "Korea Daily Brief | Thursday, November 12",
-    "summary": "Kim inspects east coast naval base, Foreign Minister Cho to Beijing Friday, Samsung Chungcheong groundbreaking, Seoul dims APEC Trump-Kim prospect.",
-    "file": "digest_2026-11-12.mp3",
-    "bytes": 4824054,
-    "seconds": 602,
-    "script": "written",
-    "transcript_text": "digest_2026-11-12.txt",
-    "notes": [
-      {
-        "headline": "Kim inspects east coast naval base, orders timely completion",
-        "source": "NK News",
-        "url": "https://www.nknews.org/2026/11/kim-jong-un-inspects-new-naval-base-construction-on-east-coast/"
-      },
-      {
-        "headline": "FM Cho flies to Beijing Friday for Wang Yi talks on North Korea and bilateral ties",
-        "source": "Korea Times",
-        "url": "https://www.koreatimes.co.kr/foreignaffairs/others/20261112/fm-cho-to-visit-china-this-week-for-talks-with-wang-yi-on-n-korea-bilateral-ties?utm_source=rss"
-      },
-      {
-        "headline": "Lee says Samsung chip packaging expansion will spur $30 billion in additional investment",
-        "source": "Reuters",
-        "url": "https://www.reuters.com/world/asia-pacific/south-koreas-lee-says-samsung-chip-packaging-expansion-spur-30-billion-2026-11-12/"
-      }
-    ],
-    "transcript": "digest_2026-11-12.vtt",
-    "chapters": "digest_2026-11-12.chapters.json",
-    "page": "listen/2026-11-12.html"
-  },
-  {
     "date": "2026-11-13",
     "title": "Korea Daily Brief | Friday, November 13",
     "summary": "Kim inspects 2nd east-coast naval base, North Korean flag redesigned, Cho-Wang Yi Beijing talks, Nvidia GPU pledges confirmed, Justice Department seizes 1.2 billion dollars in North Korean crypto.",
@@ -982,5 +952,38 @@
     "transcript": "digest_2026-12-14.vtt",
     "chapters": "digest_2026-12-14.chapters.json",
     "page": "listen/2026-12-14.html"
+  },
+  {
+    "date": "2026-12-15",
+    "title": "Korea Daily Brief | Tuesday, December 15",
+    "summary": "Kim inspects nuclear base as G20 convenes, wartime operational control transfer conditions 'matured', South Korea launches free national AI, KOSPI slides 2.4 percent.",
+    "file": "digest_2026-12-15.mp3",
+    "bytes": 5648522,
+    "seconds": 705,
+    "script": "assembled",
+    "script_rejected": [
+      "number not in the brief here: 20 (the g 20 moment to)"
+    ],
+    "transcript_text": "digest_2026-12-15.txt",
+    "notes": [
+      {
+        "headline": "Kim inspects nuclear base, pledges accelerated buildup at upcoming Workers' Party plenum",
+        "source": "NK News",
+        "url": "https://www.nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/"
+      },
+      {
+        "headline": "JCS nominee says OPCON transfer conditions 'sufficiently matured,' diverging from USFK stance",
+        "source": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261215003151315"
+      },
+      {
+        "headline": "South Korea launches free national AI service, Modu AI, in bid to compete with US and China",
+        "source": "New York Times / FT",
+        "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html"
+      }
+    ],
+    "transcript": "digest_2026-12-15.vtt",
+    "chapters": "digest_2026-12-15.chapters.json",
+    "page": "listen/2026-12-15.html"
   }
 ]

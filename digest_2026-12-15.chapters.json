@@ -1,0 +1,103 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 27.16
+  },
+  {
+   "startTime": 27.16,
+   "title": "Kim inspects nuclear base, pledges accelerated buildup at upcoming…",
+   "url": "https://www.nknews.org/2026/12/north-korea-vows-to-enact-new-measures-for-nuke-buildup-at-upcoming-plenum/",
+   "endTime": 59.97
+  },
+  {
+   "startTime": 59.97,
+   "title": "JCS nominee says OPCON transfer conditions 'sufficiently matured,'…",
+   "url": "https://en.yna.co.kr/view/AEN20261215003151315",
+   "endTime": 96.65
+  },
+  {
+   "startTime": 96.65,
+   "title": "South Korea launches free national AI service, Modu AI, in bid to…",
+   "url": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-ai-service.html",
+   "endTime": 135.62
+  },
+  {
+   "startTime": 135.62,
+   "title": "Pyongyang",
+   "endTime": 186.83
+  },
+  {
+   "startTime": 186.83,
+   "title": "Number of the day",
+   "endTime": 212.83
+  },
+  {
+   "startTime": 212.83,
+   "title": "The round-up",
+   "endTime": 294.32
+  },
+  {
+   "startTime": 294.32,
+   "title": "Seoul: government and Assembly",
+   "endTime": 403.95
+  },
+  {
+   "startTime": 403.95,
+   "title": "Capitol Hill",
+   "endTime": 448.24
+  },
+  {
+   "startTime": 448.24,
+   "title": "Economy",
+   "endTime": 468.62
+  },
+  {
+   "startTime": 468.62,
+   "title": "The region",
+   "endTime": 494.49
+  },
+  {
+   "startTime": 494.49,
+   "title": "Korea and the World",
+   "endTime": 545.75
+  },
+  {
+   "startTime": 545.75,
+   "title": "Polling",
+   "endTime": 566.16
+  },
+  {
+   "startTime": 566.16,
+   "title": "In their own words",
+   "endTime": 579.9
+  },
+  {
+   "startTime": 579.9,
+   "title": "Coming up",
+   "endTime": 606.28
+  },
+  {
+   "startTime": 606.28,
+   "title": "Also today",
+   "endTime": 648.29
+  },
+  {
+   "startTime": 648.29,
+   "title": "Analysis",
+   "endTime": 669.42
+  },
+  {
+   "startTime": 669.42,
+   "title": "Markets",
+   "endTime": 693.65
+  },
+  {
+   "startTime": 693.65,
+   "title": "Close",
+   "endTime": 705.85
+  }
+ ]
+}
