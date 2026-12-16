@@ -1,0 +1,47 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 39.01
+  },
+  {
+   "startTime": 39.01,
+   "title": "North Korea fires multiple close-range ballistic missiles toward…",
+   "url": "https://en.yna.co.kr/view/AEN20261209009151315",
+   "endTime": 144.53
+  },
+  {
+   "startTime": 144.53,
+   "title": "Lee-Trump summit set for December 18 at Mar-a-Lago, security agenda…",
+   "url": "https://www.hani.co.kr/arti/politics/bluehouse/1292362.html",
+   "endTime": 251.78
+  },
+  {
+   "startTime": 251.78,
+   "title": "Lead story: third",
+   "endTime": 329.15
+  },
+  {
+   "startTime": 329.15,
+   "title": "Pyongyang",
+   "endTime": 370.77
+  },
+  {
+   "startTime": 370.77,
+   "title": "The round-up",
+   "endTime": 557.21
+  },
+  {
+   "startTime": 557.21,
+   "title": "Korea and the World",
+   "endTime": 583.86
+  },
+  {
+   "startTime": 583.86,
+   "title": "Markets",
+   "endTime": 618.06
+  }
+ ]
+}

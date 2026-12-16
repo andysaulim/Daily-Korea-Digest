@@ -1,40 +1,5 @@
 [
   {
-    "date": "2026-11-13",
-    "title": "Korea Daily Brief | Friday, November 13",
-    "summary": "Kim inspects 2nd east-coast naval base, North Korean flag redesigned, Cho-Wang Yi Beijing talks, Nvidia GPU pledges confirmed, Justice Department seizes 1.2 billion dollars in North Korean crypto.",
-    "file": "digest_2026-11-13.mp3",
-    "bytes": 5348728,
-    "seconds": 668,
-    "script": "written",
-    "transcript_text": "digest_2026-11-13.txt",
-    "notes": [
-      {
-        "headline": "FM Cho, Wang Yi meet in Beijing ahead of Lee-Xi APEC summit",
-        "source": "Hankyoreh",
-        "url": "https://www.hani.co.kr/arti/international/china/1287289.html"
-      },
-      {
-        "headline": "DOJ obtains court authorization to seize $1.2B in DPRK-linked Binance funds",
-        "source": "NK News / Bloomberg",
-        "url": "https://www.nknews.org/2026/11/us-moves-to-disrupt-north-korean-crypto-theft-seize-1-2b-in-binance-funds/"
-      },
-      {
-        "headline": "North Korea changes flag aspect ratio for first time since 1948",
-        "source": "NK News / Yonhap",
-        "url": "https://www.nknews.org/2026/11/north-korea-modifies-national-flag-in-break-with-decades-old-design/"
-      },
-      {
-        "headline": "South Korea confirms Nvidia will keep GPU supply pledges after Jensen Huang's resignation",
-        "source": "Reuters / Korea Times",
-        "url": "https://www.reuters.com/world/asia-pacific/south-korea-says-nvidia-will-keep-gpu-pledges-after-huangs-resignation-2026-11-13/"
-      }
-    ],
-    "transcript": "digest_2026-11-13.vtt",
-    "chapters": "digest_2026-11-13.chapters.json",
-    "page": "listen/2026-11-13.html"
-  },
-  {
     "date": "2026-11-14",
     "title": "Korea Daily Brief | Saturday, November 14",
     "summary": "wartime operational control-as-withdrawal signal, Wang Yi briefs Seoul on Kim's Dandong visit, People Power Party Busan rally, North Korean naval buildup continues.",
@@ -985,5 +950,30 @@
     "transcript": "digest_2026-12-15.vtt",
     "chapters": "digest_2026-12-15.chapters.json",
     "page": "listen/2026-12-15.html"
+  },
+  {
+    "date": "2026-12-16",
+    "title": "Korea Daily Brief | Wednesday, December 16",
+    "summary": "North Korea fires CRBMs toward Yellow Sea, Lee-Trump Mar-a-Lago summit set for December 18, Hegseth-Kang meet at Pentagon, Chief justice impeachment case proceeds.",
+    "file": "digest_2026-12-16.mp3",
+    "bytes": 4945367,
+    "seconds": 618,
+    "script": "written",
+    "transcript_text": "digest_2026-12-16.txt",
+    "notes": [
+      {
+        "headline": "North Korea fires multiple close-range ballistic missiles toward Yellow Sea",
+        "source": "Yonhap English",
+        "url": "https://en.yna.co.kr/view/AEN20261209009151315"
+      },
+      {
+        "headline": "Lee-Trump summit set for December 18 at Mar-a-Lago, security agenda leads",
+        "source": "Hankyoreh English",
+        "url": "https://www.hani.co.kr/arti/politics/bluehouse/1292362.html"
+      }
+    ],
+    "transcript": "digest_2026-12-16.vtt",
+    "chapters": "digest_2026-12-16.chapters.json",
+    "page": "listen/2026-12-16.html"
   }
 ]
