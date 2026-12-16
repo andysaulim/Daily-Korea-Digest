@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-16",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA reported Kim Jong Un's 15th visit to Wihwa Island for the Sinuiju factory and leisure complex inauguration; separately, a Daily NK-reported Kim Yo Jong propaganda directive and North Korea's December 16 CRBM launch into the Yellow Sea — not acknowledged by KCNA — mark the dominant operational signals of the day."
+    },
+    {
       "date": "2026-12-15",
       "silence_today": false,
       "watch_flag": true,
@@ -105,20 +111,7 @@
           "source": "Kim tells China's Xi North Korea's primary strategic task is boosting their ties, KCNA says"
         }
       ]
-    },
-    {
-      "date": "2026-12-02",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "KCNA output centered on Kim's Beijing state visit and his declaration of China as North Korea's foremost strategic priority, with both sides' readouts omitting any mention of denuclearization or the nuclear program.",
-      "quotes": [
-        {
-          "speaker": "Kim Jong Un",
-          "quote": "The North Korea-China relationship is the most solid strategic choice and the foremost strategic priority in our external affairs.",
-          "source": "KCNA via Yonhap, Dec 2 2026"
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-15T12:09:30.427548+00:00"
+  "last_updated": "2026-12-16T12:09:53.065781+00:00"
 }
