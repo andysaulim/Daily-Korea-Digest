@@ -1,33 +1,5 @@
 [
   {
-    "date": "2026-11-14",
-    "title": "Korea Daily Brief | Saturday, November 14",
-    "summary": "wartime operational control-as-withdrawal signal, Wang Yi briefs Seoul on Kim's Dandong visit, People Power Party Busan rally, North Korean naval buildup continues.",
-    "file": "digest_2026-11-14.mp3",
-    "bytes": 4665096,
-    "seconds": 583,
-    "script": "written",
-    "script_repaired": [
-      "Brent crude was near 95 dollars and 84 cents."
-    ],
-    "transcript_text": "digest_2026-11-14.txt",
-    "notes": [
-      {
-        "headline": "Trump seen using OPCON transfer as path to US troop withdrawal, experts warn",
-        "source": "Yonhap English",
-        "url": "https://en.yna.co.kr/view/AEN20261114000600315"
-      },
-      {
-        "headline": "China gives Seoul detailed account of Kim's Dandong visit; calls ties 'economic, not political'",
-        "source": "Yonhap English / Korea Times",
-        "url": "https://en.yna.co.kr/view/AEN20261114001900315"
-      }
-    ],
-    "transcript": "digest_2026-11-14.vtt",
-    "chapters": "digest_2026-11-14.chapters.json",
-    "page": "listen/2026-11-14.html"
-  },
-  {
     "date": "2026-11-15",
     "title": "Korea Daily Brief | Sunday, November 15",
     "summary": "Jo Yong-won in Moscow days before U.S.-China-Russia summit, AI exam cheating scandal triggers national security review, APEC CSOM concludes in Shenzhen.",
@@ -975,5 +947,44 @@
     "transcript": "digest_2026-12-16.vtt",
     "chapters": "digest_2026-12-16.chapters.json",
     "page": "listen/2026-12-16.html"
+  },
+  {
+    "date": "2026-12-17",
+    "title": "Korea Daily Brief | Thursday, December 17",
+    "summary": "Lee-Trump Mar-a-Lago summit Friday, wartime operational control target year for 2028 SCM, Kim inspects missile factory 7th straight day, Samsung stake row, U.N. HR resolution without U.S.",
+    "file": "digest_2026-12-17.mp3",
+    "bytes": 4674925,
+    "seconds": 584,
+    "script": "written",
+    "script_repaired": [
+      "Seven consecutive days of appearances, capped by visits to a nuclear base and a missile factory, points to an intensifying pace of weapons oversight heading into the new year.",
+      "The vote was 95 in favor, 13 against, and 63 abstentions."
+    ],
+    "transcript_text": "digest_2026-12-17.txt",
+    "notes": [
+      {
+        "headline": "Lee to meet Trump at Mar-a-Lago Friday as only G20 leader invited to Florida summit",
+        "source": "Korea Times",
+        "url": "https://www.koreatimes.co.kr/southkorea/politics/20261217/lee-set-to-become-only-g20-leader-to-meet-trump-at-mar-a-lago-after-miami-summit?utm_source=rss"
+      },
+      {
+        "headline": "Seoul and Washington aim to announce wartime OPCON transfer year at SCM in early 2027",
+        "source": "Korea Times / Yonhap",
+        "url": "https://www.koreatimes.co.kr/world/20261217/s-korea-us-aim-to-set-opcon-transfer-year-at-scm-in-early-2027?utm_source=rss"
+      },
+      {
+        "headline": "Kim Jong Un orders expanded guided missile production at munitions factory in seventh straight public appearance",
+        "source": "NK News / Reuters / Chosun Ilbo",
+        "url": "https://www.nknews.org/2026/12/at-guided-missile-factory-kim-jong-un-orders-increased-production-in-2027/"
+      },
+      {
+        "headline": "UN adopts North Korea human rights resolution without US support for first time",
+        "source": "NK News",
+        "url": "https://www.nknews.org/2026/12/un-adopts-resolution-on-north-korea-human-rights-without-us-support-a-first/"
+      }
+    ],
+    "transcript": "digest_2026-12-17.vtt",
+    "chapters": "digest_2026-12-17.chapters.json",
+    "page": "listen/2026-12-17.html"
   }
 ]

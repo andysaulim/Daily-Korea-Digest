@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 39.97
+  },
+  {
+   "startTime": 39.97,
+   "title": "Lee to meet Trump at Mar-a-Lago Friday as only G20 leader invited to…",
+   "url": "https://www.koreatimes.co.kr/southkorea/politics/20261217/lee-set-to-become-only-g20-leader-to-meet-trump-at-mar-a-lago-after-miami-summit?utm_source=rss",
+   "endTime": 194.43
+  },
+  {
+   "startTime": 194.43,
+   "title": "Kim Jong Un orders expanded guided missile production at munitions…",
+   "url": "https://www.nknews.org/2026/12/at-guided-missile-factory-kim-jong-un-orders-increased-production-in-2027/",
+   "endTime": 238.36
+  },
+  {
+   "startTime": 238.36,
+   "title": "UN adopts North Korea human rights resolution without US support for…",
+   "url": "https://www.nknews.org/2026/12/un-adopts-resolution-on-north-korea-human-rights-without-us-support-a-first/",
+   "endTime": 290.19
+  },
+  {
+   "startTime": 290.19,
+   "title": "Pyongyang",
+   "endTime": 346.5
+  },
+  {
+   "startTime": 346.5,
+   "title": "The round-up",
+   "endTime": 492.8
+  },
+  {
+   "startTime": 492.8,
+   "title": "Capitol Hill",
+   "endTime": 521.19
+  },
+  {
+   "startTime": 521.19,
+   "title": "Korea and the World",
+   "endTime": 548.43
+  },
+  {
+   "startTime": 548.43,
+   "title": "Markets",
+   "endTime": 584.23
+  }
+ ]
+}
