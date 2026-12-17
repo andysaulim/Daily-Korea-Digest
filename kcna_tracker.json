@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-17",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA foregrounded Kim's seventh consecutive appearance — this time at a guided missile factory with a 2027 production expansion order — while running four simultaneous regional factory inaugurations, and Daily NK reporting shows North Korea actively courting Chinese consumers via WeChat."
+    },
+    {
       "date": "2026-12-16",
       "silence_today": false,
       "watch_flag": false,
@@ -98,20 +104,7 @@
           "source": "Kim Jong Un returns to North Korea after four-day state visit to China"
         }
       ]
-    },
-    {
-      "date": "2026-12-03",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "KCNA output centered on Kim's conclusion of his China state visit and departure, with a parallel government delegation dispatched to Russia the same day — the joint readout with Beijing contained no mention of denuclearization.",
-      "quotes": [
-        {
-          "speaker": "Kim Jong Un",
-          "quote": "The North Korea-China relationship is the most solid strategic choice and the foremost strategic priority in our external affairs.",
-          "source": "Kim tells China's Xi North Korea's primary strategic task is boosting their ties, KCNA says"
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-16T12:09:53.065781+00:00"
+  "last_updated": "2026-12-17T12:10:22.658465+00:00"
 }
