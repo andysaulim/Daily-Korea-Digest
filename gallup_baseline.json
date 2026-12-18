@@ -1,32 +1,32 @@
 {
-  "poll": "Gallup Korea (week of December 1-3, 2026)",
-  "survey_dates": "December 1-3, 2026",
+  "poll": "Gallup Korea (week of December 15-17, 2026)",
+  "survey_dates": "December 15-17, 2026",
   "source": "Gallup Korea",
   "presidential_approval": {
-    "value": "41%",
-    "trend": "up"
+    "value": "31%",
+    "trend": "down"
   },
   "party_ruling": {
-    "value": "37%",
+    "value": "32%",
     "party": "Democratic Party",
     "party_kr": "더불어민주당",
-    "trend": "up"
+    "trend": "down"
   },
   "party_opposition": {
-    "value": "27%",
+    "value": "33%",
     "party": "People Power Party",
     "party_kr": "국민의힘",
-    "trend": "down"
+    "trend": "up"
   },
   "party_independent": {
     "value": "28%",
     "trend": "stable"
   },
   "spotlight": {
-    "headline": "President Lee Jae-myung's approval rose one point to 41% in Gallup Korea's December 1-3 poll. Democratic Party support rose to 37% and the People Power Party slipped to 27%, with independents at 28%.",
-    "poll_date": "December 1-3, 2026"
+    "headline": "President Lee Jae-myung's approval stood at 31% in Gallup Korea's December 15-17 poll. The People Power Party, at 33%, edged ahead of the Democratic Party at 32%; independents stood at 28%.",
+    "poll_date": "December 15-17, 2026"
   },
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-18",
   "updated_by": "gallup_update.py (manual entry)",
   "history": [
     {
@@ -78,7 +78,13 @@
       "date": "2026-12-01",
       "approval": 41.0,
       "label": "Dec 1-3"
+    },
+    {
+      "date": "2026-12-15",
+      "approval": 31.0,
+      "label": "Dec 15-17"
     }
   ],
-  "source_url": "https://www.gallup.co.kr/gallupdb/reportContent.asp?seqNo=1670"
+  "source_url": "https://www.koreaherald.com/article/10973841",
+  "source_note": "Figures as reported by Yonhap and FN News on Dec 18, 2026; Gallup Korea's official release on NESDC is due Dec 20."
 }
