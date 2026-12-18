@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-18",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA foregrounded Kim's tribute to Kim Jong Il on the 15th death anniversary and four simultaneous regional factory inaugurations, while state media's Japan 'war state' statement directly tracked Tokyo's revised security documents published the same day."
+    },
+    {
       "date": "2026-12-17",
       "silence_today": false,
       "watch_flag": false,
@@ -91,20 +97,7 @@
           "source": "N. Korean leader returns home after state visit to China: KCNA"
         }
       ]
-    },
-    {
-      "date": "2026-12-04",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "KCNA confirmed Kim's return home by train at dawn December 4 and separately disclosed a DPRK government delegation had departed simultaneously for Russia, while NK Pro imagery revealed new construction at Yongbyon adjacent to the 5 MWe reactor.",
-      "quotes": [
-        {
-          "speaker": "Kim Jong Un",
-          "quote": "The North Korea-China relationship is the most solid strategic choice and the foremost strategic priority in our external affairs.",
-          "source": "Kim Jong Un returns to North Korea after four-day state visit to China"
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-17T12:10:22.658465+00:00"
+  "last_updated": "2026-12-18T12:09:57.363344+00:00"
 }

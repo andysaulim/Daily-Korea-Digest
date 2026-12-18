@@ -3,8 +3,8 @@
     "Yongbyon Nuclear Complex": {
       "name": "Yongbyon Nuclear Complex",
       "status": "elevated",
-      "note": "As of April 2026: enrichment building expansion complete, new centrifuge hall operational. 5 MWe reactor and IRT-2000 both running. Thermal signatures consistent with increased plutonium/HEU production. South Korean authorities assessed that Kim Jong Un's November 25 inspection of uranium enrichment facilities, warheads including Hwasan-series tactical warheads and hydrogen bombs, and equipment associated with a nuclear-powered submarine reactor, is located at Yongbyon — his third confirmed visit there, following January 2025 and June 2026.",
-      "last_source_date": "2026-12-17",
+      "note": "As of December 18, 2026: new satellite imagery points to expanded uranium enrichment capacity. As of April 2026: enrichment building expansion complete, new centrifuge hall operational. 5 MWe reactor and IRT-2000 both running. Thermal signatures consistent with increased plutonium/HEU production. South Korean authorities assessed that Kim Jong Un's November 25 inspection of uranium enrichment facilities, warheads including Hwasan-series tactical warheads and hydrogen bombs, and equipment associated with a nuclear-powered submarine reactor, is located at Yongbyon — his third confirmed visit there, following January 2025 and June 2026.",
+      "last_source_date": "2026-12-18",
       "direction": "up"
     },
     "Sinpo South Shipyard": {
@@ -45,7 +45,7 @@
     "Sinuiju–Dandong (NK-China border)": {
       "name": "Sinuiju–Dandong (NK-China border)",
       "status": "activity",
-      "note": "As of December 13, 2026: housing prices in South Sinuiju and neighboring Yongchon county have roughly doubled since the New Yalu River Bridge opened in October 2026, as buyers bet that expanding trade with China will bring investment to North Pyongan province. Applications for border resident IDs have jumped in Dandong in late 2026, as the opening of the New Yalu River Bridge and Kim Jong Un's state visit fuel hopes for a trade boom. The Chinese ambassador to North Korea made visits to Chinese military cemeteries in North Korea following Kim's state visit to China. KCNA on December 16, 2026 reported the inauguration of the Sinuiju City Combined Vegetable Processing Factory and Hadan Leisure Complex, which Kim Jong Un attended on December 16.",
+      "note": "As of December 16, 2026: KCNA reported the inauguration of the Sinuiju City Combined Vegetable Processing Factory and Hadan Leisure Complex, which Kim Jong Un attended on December 16. As of December 13, 2026: housing prices in South Sinuiju and neighboring Yongchon county have roughly doubled since the New Yalu River Bridge opened in October 2026, as buyers bet that expanding trade with China will bring investment to North Pyongan province. Applications for border resident IDs have jumped in Dandong in late 2026, as the opening of the New Yalu River Bridge and Kim Jong Un's state visit fuel hopes for a trade boom.",
       "last_source_date": "2026-12-16",
       "direction": "up"
     },
@@ -78,5 +78,5 @@
       "direction": "up"
     }
   },
-  "last_updated": "2026-12-17T12:10:22.659385+00:00"
+  "last_updated": "2026-12-18T12:09:57.364409+00:00"
 }
