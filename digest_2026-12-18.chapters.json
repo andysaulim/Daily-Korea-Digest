@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 45.29
+  },
+  {
+   "startTime": 45.29,
+   "title": "Lee and Trump meet at Mar-a-Lago, nuclear submarines and OPCON…",
+   "url": "https://en.yna.co.kr/view/AEN20261218000500315",
+   "endTime": 200.62
+  },
+  {
+   "startTime": 200.62,
+   "title": "Seoul protests Japan's revised security documents",
+   "url": "https://en.yna.co.kr/view/AEN20261218007151315",
+   "endTime": 304.99
+  },
+  {
+   "startTime": 304.99,
+   "title": "Korea University students vote 98.4% to condemn chief justice's…",
+   "url": "https://en.yna.co.kr/view/AEN20261218003552315",
+   "endTime": 409.71
+  },
+  {
+   "startTime": 409.71,
+   "title": "Pyongyang",
+   "endTime": 460.55
+  },
+  {
+   "startTime": 460.55,
+   "title": "The round-up",
+   "endTime": 619.33
+  },
+  {
+   "startTime": 619.33,
+   "title": "Capitol Hill",
+   "endTime": 648.39
+  },
+  {
+   "startTime": 648.39,
+   "title": "Korea and the World",
+   "endTime": 677.77
+  },
+  {
+   "startTime": 677.77,
+   "title": "Markets",
+   "endTime": 716.54
+  }
+ ]
+}

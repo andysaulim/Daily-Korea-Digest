@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-11-15",
-    "title": "Korea Daily Brief | Sunday, November 15",
-    "summary": "Jo Yong-won in Moscow days before U.S.-China-Russia summit, AI exam cheating scandal triggers national security review, APEC CSOM concludes in Shenzhen.",
-    "file": "digest_2026-11-15.mp3",
-    "bytes": 4783858,
-    "seconds": 597,
-    "script": "written",
-    "transcript_text": "digest_2026-11-15.txt",
-    "notes": [
-      {
-        "headline": "Kim Jong Un's closest aide Jo Yong-won leads delegation to Moscow ahead of US-China-Russia summit",
-        "source": "NK News",
-        "url": "https://www.nknews.org/2026/11/kim-jong-uns-top-aide-heads-to-moscow-days-before-putin-xi-trump-summit/"
-      },
-      {
-        "headline": "AI exam cheating scandal triggers presidential office emergency response ahead of college entrance exam",
-        "source": "Yonhap English",
-        "url": "https://en.yna.co.kr/view/AEN20261115000753315"
-      },
-      {
-        "headline": "APEC Concluding Senior Officials' Meeting wraps in Shenzhen; ROK pushes AI cooperation and energy supply chain resilience",
-        "source": "ROK MOFA",
-        "url": "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377775"
-      }
-    ],
-    "transcript": "digest_2026-11-15.vtt",
-    "chapters": "digest_2026-11-15.chapters.json",
-    "page": "listen/2026-11-15.html"
-  },
-  {
     "date": "2026-11-16",
     "title": "Korea Daily Brief | Monday, November 16",
     "summary": "Jo Yong-won in Moscow before Trump-Xi-Putin summit, AI cheating crisis ahead of CSAT, Lee at ASEAN Manila, Han Duck-soo ruling November 19.",
@@ -986,5 +956,40 @@
     "transcript": "digest_2026-12-17.vtt",
     "chapters": "digest_2026-12-17.chapters.json",
     "page": "listen/2026-12-17.html"
+  },
+  {
+    "date": "2026-12-18",
+    "title": "Korea Daily Brief | Friday, December 18",
+    "summary": "Lee-Trump Mar-a-Lago summit today, Japan revises security docs, Seoul protests Dokdo claim, Chief justice impeachment drives student protests, Texas power plant approved.",
+    "file": "digest_2026-12-18.mp3",
+    "bytes": 5733295,
+    "seconds": 716,
+    "script": "written",
+    "transcript_text": "digest_2026-12-18.txt",
+    "notes": [
+      {
+        "headline": "Lee and Trump meet at Mar-a-Lago, nuclear submarines and OPCON transfer at the top of the agenda",
+        "source": "Yonhap English",
+        "url": "https://en.yna.co.kr/view/AEN20261218000500315"
+      },
+      {
+        "headline": "Seoul protests Japan's revised security documents; ROK MND summons Japanese embassy official over Dokdo claim",
+        "source": "Yonhap News Agency",
+        "url": "https://en.yna.co.kr/view/AEN20261218007151315"
+      },
+      {
+        "headline": "Korea University students vote 98.4% to condemn chief justice's impeachment; Seoul National University organizing",
+        "source": "Yonhap English / Korea Herald",
+        "url": "https://en.yna.co.kr/view/AEN20261218003552315"
+      },
+      {
+        "headline": "Seoul approves $7.6B for Texas power plant ahead of Lee-Trump summit",
+        "source": "Nikkei",
+        "url": "https://asia.nikkei.com/politics/international-relations/south-korea-approves-7.6bn-for-texas-power-plant-ahead-of-lee-trump-talks"
+      }
+    ],
+    "transcript": "digest_2026-12-18.vtt",
+    "chapters": "digest_2026-12-18.chapters.json",
+    "page": "listen/2026-12-18.html"
   }
 ]
