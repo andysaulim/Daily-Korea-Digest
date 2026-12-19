@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-19",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA foregrounded Kim Jong Un's chairing of the Workers' Party enlarged plenum to set 2027 policy, while state media's 'two hostile states' propaganda campaign reached factory floors in Ryanggang province."
+    },
+    {
       "date": "2026-12-18",
       "silence_today": false,
       "watch_flag": false,
@@ -84,20 +90,7 @@
       "silence_today": false,
       "watch_flag": false,
       "bottom_line": "KCNA output centered on the 80th KCNA founding anniversary and domestic economic mobilization, with no Kim Jong Un appearances or weapons-related statements in the 48 hours since his return from China."
-    },
-    {
-      "date": "2026-12-05",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "KCNA confirmed Kim's return from China on December 4 and issued routine domestic economic and diplomatic output, with no provocations or weapons-related statements.",
-      "quotes": [
-        {
-          "speaker": "Kim Jong Un",
-          "quote": "The visit advanced North Korea-China relations to a new stage.",
-          "source": "N. Korean leader returns home after state visit to China: KCNA"
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-18T12:09:57.363344+00:00"
+  "last_updated": "2026-12-19T12:09:54.552036+00:00"
 }
