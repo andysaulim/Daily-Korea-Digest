@@ -2040,5 +2040,12 @@
     "top_stories_count": 4,
     "word_count": 3048,
     "url": "digest_2026-12-18.html"
+  },
+  {
+    "date": "2026-12-19",
+    "headline_re": "Trump-Lee Mar-a-Lago summit · troop withdrawal threat · $90B trade deficit · Kim-Trump 2027 meeting · DPRK plenum opens · NIS/Unification minister appointed",
+    "top_stories_count": 3,
+    "word_count": 2472,
+    "url": "digest_2026-12-19.html"
   }
 ]

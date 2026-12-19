@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-11-16",
-    "title": "Korea Daily Brief | Monday, November 16",
-    "summary": "Jo Yong-won in Moscow before Trump-Xi-Putin summit, AI cheating crisis ahead of CSAT, Lee at ASEAN Manila, Han Duck-soo ruling November 19.",
-    "file": "digest_2026-11-16.mp3",
-    "bytes": 5653149,
-    "seconds": 706,
-    "script": "written",
-    "transcript_text": "digest_2026-11-16.txt",
-    "notes": [
-      {
-        "headline": "Rubio: Kim seeks nukes for survival, not expansion, but North Korea still on APEC agenda",
-        "source": "NK News",
-        "url": "https://www.nknews.org/2026/11/rubio-says-kim-jong-un-wants-nukes-for-regime-survival-not-to-support-invasions/"
-      },
-      {
-        "headline": "South Korea mandates glasses inspection at CSAT after AI cheating confession",
-        "source": "CNN / Korea Herald / FT / Reuters",
-        "url": "https://www.cnn.com/2026/11/16/asia/south-korea-ai-glasses-cheating-intl-hnk"
-      },
-      {
-        "headline": "Seoul asks Beijing to help return North Korea to talks before APEC summit",
-        "source": "NK News / Hankyoreh",
-        "url": "https://www.nknews.org/2026/11/seoul-asks-beijing-to-help-bring-north-korea-back-to-talks-ahead-of-apec-summit/"
-      }
-    ],
-    "transcript": "digest_2026-11-16.vtt",
-    "chapters": "digest_2026-11-16.chapters.json",
-    "page": "listen/2026-11-16.html"
-  },
-  {
     "date": "2026-11-17",
     "title": "Korea Daily Brief | Tuesday, November 17",
     "summary": "Trump floats Kim summit at APEC, Jo Yong Won meets Putin, Lee-Takaichi fourth summit in Manila, KOSPI breaks 5,000, CSAT AI-cheating emergency.",
@@ -991,5 +961,35 @@
     "transcript": "digest_2026-12-18.vtt",
     "chapters": "digest_2026-12-18.chapters.json",
     "page": "listen/2026-12-18.html"
+  },
+  {
+    "date": "2026-12-19",
+    "title": "Korea Daily Brief | Saturday, December 19",
+    "summary": "Trump-Lee Mar-a-Lago summit, troop withdrawal threat, 90 billion dollar trade deficit, Kim-Trump 2027 meeting, North Korean plenum opens, National Intelligence Service and Unification minister appointed.",
+    "file": "digest_2026-12-19.mp3",
+    "bytes": 5004742,
+    "seconds": 625,
+    "script": "written",
+    "transcript_text": "digest_2026-12-19.txt",
+    "notes": [
+      {
+        "headline": "Trump presses Lee on trade deficit, threatens troop withdrawal at Mar-a-Lago",
+        "source": "CNBC / Reuters",
+        "url": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html"
+      },
+      {
+        "headline": "Trump announces plans to meet Kim Jong Un in 2027",
+        "source": "Washington Post / AP News / Nikkei Asia",
+        "url": "https://www.washingtonpost.com/politics/2026/12/18/trump-forecasts-meeting-with-north-korea-kim-jong-un-2027/"
+      },
+      {
+        "headline": "North Korea convenes enlarged Workers' Party plenum to set 2027 policy direction",
+        "source": "Yonhap North Korea / Reuters",
+        "url": "https://www.yna.co.kr/view/AKR20261219011551504"
+      }
+    ],
+    "transcript": "digest_2026-12-19.vtt",
+    "chapters": "digest_2026-12-19.chapters.json",
+    "page": "listen/2026-12-19.html"
   }
 ]

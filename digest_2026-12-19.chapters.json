@@ -1,0 +1,48 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 42.61
+  },
+  {
+   "startTime": 42.61,
+   "title": "Trump presses Lee on trade deficit, threatens troop withdrawal at…",
+   "url": "https://www.cnbc.com/2026/12/19/trump-presses-south-korea-on-trade-gap-troop-costs-at-summit.html",
+   "endTime": 163.53
+  },
+  {
+   "startTime": 163.53,
+   "title": "Trump announces plans to meet Kim Jong Un in 2027",
+   "url": "https://www.washingtonpost.com/politics/2026/12/18/trump-forecasts-meeting-with-north-korea-kim-jong-un-2027/",
+   "endTime": 222.98
+  },
+  {
+   "startTime": 222.98,
+   "title": "North Korea convenes enlarged Workers' Party plenum to set 2027…",
+   "url": "https://www.yna.co.kr/view/AKR20261219011551504",
+   "endTime": 305.24
+  },
+  {
+   "startTime": 305.24,
+   "title": "Pyongyang",
+   "endTime": 345.85
+  },
+  {
+   "startTime": 345.85,
+   "title": "The round-up",
+   "endTime": 551.29
+  },
+  {
+   "startTime": 551.29,
+   "title": "Korea and the World",
+   "endTime": 585.75
+  },
+  {
+   "startTime": 585.75,
+   "title": "Markets",
+   "endTime": 625.48
+  }
+ ]
+}
