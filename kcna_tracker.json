@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-20",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "No new KCNA dispatches ingested today; Kim Jong Un last confirmed one day ago presiding over the Workers' Party plenum."
+    },
+    {
       "date": "2026-12-19",
       "silence_today": false,
       "watch_flag": false,
@@ -84,13 +90,7 @@
       "silence_today": false,
       "watch_flag": false,
       "bottom_line": "KCNA output on December 7 centered on the 80th KCNA founding anniversary and domestic economic mobilization; no Kim Jong Un appearances or weapons-related statements in the 72 hours since his return from China."
-    },
-    {
-      "date": "2026-12-06",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "KCNA output centered on the 80th KCNA founding anniversary and domestic economic mobilization, with no Kim Jong Un appearances or weapons-related statements in the 48 hours since his return from China."
     }
   ],
-  "last_updated": "2026-12-19T12:09:54.552036+00:00"
+  "last_updated": "2026-12-20T12:14:55.943974+00:00"
 }
