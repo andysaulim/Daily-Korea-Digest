@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-11-17",
-    "title": "Korea Daily Brief | Tuesday, November 17",
-    "summary": "Trump floats Kim summit at APEC, Jo Yong Won meets Putin, Lee-Takaichi fourth summit in Manila, KOSPI breaks 5,000, CSAT AI-cheating emergency.",
-    "file": "digest_2026-11-17.mp3",
-    "bytes": 4949563,
-    "seconds": 618,
-    "script": "written",
-    "transcript_text": "digest_2026-11-17.txt",
-    "notes": [
-      {
-        "headline": "Trump floats Kim Jong Un meeting at APEC; Kremlin says Putin would 'of course' meet Kim",
-        "source": "Yonhap / NK News / Reuters",
-        "url": "https://en.yna.co.kr/view/AEN20261116010052315"
-      },
-      {
-        "headline": "Lee and Takaichi hold fourth bilateral summit in Manila, confirm January Japan visit",
-        "source": "Yonhap English",
-        "url": "https://en.yna.co.kr/view/AEN20261117010051315"
-      },
-      {
-        "headline": "Kim Jong Un's top aide Jo Yong Won meets Putin in Moscow, pledges support against US 'neo-Nazism'",
-        "source": "NK News / KCNA via Yonhap",
-        "url": "https://www.nknews.org/2026/11/kim-jong-uns-top-aide-meets-putin-backs-fight-against-us-neo-nazism/"
-      }
-    ],
-    "transcript": "digest_2026-11-17.vtt",
-    "chapters": "digest_2026-11-17.chapters.json",
-    "page": "listen/2026-11-17.html"
-  },
-  {
     "date": "2026-11-18",
     "title": "Korea Daily Brief | Wednesday, November 18",
     "summary": "Lee-Xi summit clinches FTA phase 2, Rubio: Trump 'serious' on Kim meet, South Korea-U.S. CJADO drill, Suneung AI crackdown, Han Deok-su verdict tomorrow.",
@@ -991,5 +961,43 @@
     "transcript": "digest_2026-12-19.vtt",
     "chapters": "digest_2026-12-19.chapters.json",
     "page": "listen/2026-12-19.html"
+  },
+  {
+    "date": "2026-12-20",
+    "title": "Korea Daily Brief | Sunday, December 20",
+    "summary": "Lee returns after Mar-a-Lago summit, Trump links trade deficit to U.S. Forces Korea, Chief justice impeachment spreads to 30 campuses, Kim delivers plenum 'important speech'.",
+    "file": "digest_2026-12-20.mp3",
+    "bytes": 4144796,
+    "seconds": 517,
+    "script": "written",
+    "script_repaired": [
+      "National Security Adviser Wi Sung-lac said the two sides would exchange delegation visits early in 2027.",
+      "Trump also signaled that a summit with North Korea's Kim Jong Un was likely in 2027, and he urged Lee to pursue inter-Korean dialogue, saying no contact with Kim, in Trump's words, \"is always dangerous.\"",
+      "Victor Cha, Sydney Seiler, and Adam Farrar at Beyond Parallel are out with a parallel assessment of what each leader was seeking and what it means for the alliance heading into 2027.",
+      "The bottom line: the alliance is moving again, but the hard work starts in 2027.",
+      "South Korea's nuclear power project in the Czech Republic is moving ahead, but U.S.",
+      "Brent crude fell about 2 percent to around 87 dollars and 80 cents."
+    ],
+    "transcript_text": "digest_2026-12-20.txt",
+    "notes": [
+      {
+        "headline": "Mar-a-Lago summit revives alliance momentum but leaves nuclear submarine, OPCON talks unresolved",
+        "source": "Yonhap English",
+        "url": "https://en.yna.co.kr/view/AEN20261219004500315"
+      },
+      {
+        "headline": "Trump cites $90B trade deficit six times, ties it to US Forces Korea",
+        "source": "Hankyoreh",
+        "url": "https://www.hani.co.kr/arti/economy/economy_general/1292856.html"
+      },
+      {
+        "headline": "Chief justice impeachment backlash spreads from campuses to streets",
+        "source": "Yonhap Politics",
+        "url": "https://www.yna.co.kr/view/AKR20261220017951004"
+      }
+    ],
+    "transcript": "digest_2026-12-20.vtt",
+    "chapters": "digest_2026-12-20.chapters.json",
+    "page": "listen/2026-12-20.html"
   }
 ]

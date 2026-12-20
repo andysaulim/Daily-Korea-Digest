@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 45.3
+  },
+  {
+   "startTime": 45.3,
+   "title": "Mar-a-Lago summit revives alliance momentum but leaves nuclear…",
+   "url": "https://en.yna.co.kr/view/AEN20261219004500315",
+   "endTime": 108.39
+  },
+  {
+   "startTime": 108.39,
+   "title": "Trump cites $90B trade deficit six times, ties it to US Forces Korea",
+   "url": "https://www.hani.co.kr/arti/economy/economy_general/1292856.html",
+   "endTime": 186.93
+  },
+  {
+   "startTime": 186.93,
+   "title": "Chief justice impeachment backlash spreads from campuses to streets",
+   "url": "https://www.yna.co.kr/view/AKR20261220017951004",
+   "endTime": 261.8
+  },
+  {
+   "startTime": 261.8,
+   "title": "Pyongyang",
+   "endTime": 304.43
+  },
+  {
+   "startTime": 304.43,
+   "title": "The round-up",
+   "endTime": 446.45
+  },
+  {
+   "startTime": 446.45,
+   "title": "Capitol Hill",
+   "endTime": 462.21
+  },
+  {
+   "startTime": 462.21,
+   "title": "Korea and the World",
+   "endTime": 483.3
+  },
+  {
+   "startTime": 483.3,
+   "title": "Markets",
+   "endTime": 517.98
+  }
+ ]
+}
