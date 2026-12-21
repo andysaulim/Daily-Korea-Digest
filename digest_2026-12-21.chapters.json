@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 36.48
+  },
+  {
+   "startTime": 36.48,
+   "title": "Trump links USFK presence to $90B trade deficit, warns troops could…",
+   "url": "https://www.donga.com/en/article/all/20261221/6509065/1",
+   "endTime": 180.08
+  },
+  {
+   "startTime": 180.08,
+   "title": "NDAA effectively fails year-end passage, removing statutory floor on…",
+   "url": "https://en.fnnews.com/news/202612211038410313",
+   "endTime": 289.73
+  },
+  {
+   "startTime": 289.73,
+   "title": "Kim Jong Un stresses obedience and law enforcement as Workers' Party…",
+   "url": "https://www.nknews.org/2026/12/kim-jong-un-stresses-obedience-and-law-enforcement-at-start-of-year-end-plenum/",
+   "endTime": 355.42
+  },
+  {
+   "startTime": 355.42,
+   "title": "Pyongyang",
+   "endTime": 397.27
+  },
+  {
+   "startTime": 397.27,
+   "title": "The round-up",
+   "endTime": 630.1
+  },
+  {
+   "startTime": 630.1,
+   "title": "Capitol Hill",
+   "endTime": 664.24
+  },
+  {
+   "startTime": 664.24,
+   "title": "Korea and the World",
+   "endTime": 706.82
+  },
+  {
+   "startTime": 706.82,
+   "title": "Markets",
+   "endTime": 738.22
+  }
+ ]
+}
