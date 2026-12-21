@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-21",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA confirmed the plenum's third day with draft decisions under deliberation; no Kim Jong Un appearance reported in the last 48 hours."
+    },
+    {
       "date": "2026-12-20",
       "silence_today": false,
       "watch_flag": false,
@@ -84,13 +90,7 @@
       "silence_today": false,
       "watch_flag": false,
       "bottom_line": "KCNA output on December 8 was dominated by domestic economic mobilization and routine uncategorized items, with no Kim Jong Un appearances or weapons-related statements four days after his return from China."
-    },
-    {
-      "date": "2026-12-07",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "KCNA output on December 7 centered on the 80th KCNA founding anniversary and domestic economic mobilization; no Kim Jong Un appearances or weapons-related statements in the 72 hours since his return from China."
     }
   ],
-  "last_updated": "2026-12-20T12:14:55.943974+00:00"
+  "last_updated": "2026-12-21T12:08:57.333312+00:00"
 }
