@@ -1,6 +1,19 @@
 {
   "days": [
     {
+      "date": "2026-12-22",
+      "silence_today": false,
+      "watch_flag": true,
+      "bottom_line": "KCNA confirmed Kim Jong Un closed the year-end Workers' Party plenum on December 22 by ordering nuclear force expansion and unspecified 'decisive measures' in 2027, with state media releasing no details about the plenum's specific policy decisions.",
+      "quotes": [
+        {
+          "speaker": "Kim Jong Un",
+          "quote": "decisive measures to expand nuclear capability",
+          "source": "(2nd LD) N.K. leader highlights unspecified 'decisive' measures to expand nuclear capability at key party meeting"
+        }
+      ]
+    },
+    {
       "date": "2026-12-21",
       "silence_today": false,
       "watch_flag": false,
@@ -84,13 +97,7 @@
       "silence_today": false,
       "watch_flag": false,
       "bottom_line": "KCNA output on December 9 consisted of domestic economic mobilization items; state media carried no Kim Jong Un appearance or weapons-related statement five days after his return from China, while DPRK launched multiple SRBMs outside the KCNA cycle."
-    },
-    {
-      "date": "2026-12-08",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "KCNA output on December 8 was dominated by domestic economic mobilization and routine uncategorized items, with no Kim Jong Un appearances or weapons-related statements four days after his return from China."
     }
   ],
-  "last_updated": "2026-12-21T12:08:57.333312+00:00"
+  "last_updated": "2026-12-22T12:09:57.259152+00:00"
 }
