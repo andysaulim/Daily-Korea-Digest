@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 40.19
+  },
+  {
+   "startTime": 40.19,
+   "title": "Kim closes year-end plenum with nuclear expansion vow and 'decisive'…",
+   "url": "https://www.nknews.org/2026/12/north-korea-vows-to-build-more-nukes-alter-policy-for-people-with-disabilities/",
+   "endTime": 146.7
+  },
+  {
+   "startTime": 146.7,
+   "title": "Seoul and Washington agree on OPCON transfer target year, to announce…",
+   "url": "https://en.yna.co.kr/view/AEN20261222004800315?section=national/defense",
+   "endTime": 248.82
+  },
+  {
+   "startTime": 248.82,
+   "title": "Bank of Korea fights government plan to relocate it out of Seoul",
+   "url": "https://www.ft.com/content/164307d7-c695-4afb-b435-a33891216744",
+   "endTime": 338.76
+  },
+  {
+   "startTime": 338.76,
+   "title": "Pyongyang",
+   "endTime": 381.41
+  },
+  {
+   "startTime": 381.41,
+   "title": "The round-up",
+   "endTime": 540.92
+  },
+  {
+   "startTime": 540.92,
+   "title": "Capitol Hill",
+   "endTime": 568.7
+  },
+  {
+   "startTime": 568.7,
+   "title": "Korea and the World",
+   "endTime": 605.66
+  },
+  {
+   "startTime": 605.66,
+   "title": "Markets",
+   "endTime": 641.15
+  }
+ ]
+}

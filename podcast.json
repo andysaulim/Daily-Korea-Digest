@@ -1,43 +1,5 @@
 [
   {
-    "date": "2026-11-19",
-    "title": "Korea Daily Brief | Thursday, November 19",
-    "summary": "Trump-Xi-Putin trilateral omits North Korea, International Atomic Energy Agency confirms Yongbyon expansion, Korea hits 1 trillion dollar exports, Democratic Party moves to impeach chief justice.",
-    "file": "digest_2026-11-19.mp3",
-    "bytes": 5778751,
-    "seconds": 722,
-    "script": "written",
-    "script_repaired": [
-      "Three things today: Trump, Xi, and Putin meet in Shenzhen and say nothing about North Korea; the IAEA confirms Pyongyang is expanding its enrichment capacity at Yongbyon; and South Korea's Democrats move to impeach the Supreme Court chief justice after a ruling favoring the former prime minister."
-    ],
-    "transcript_text": "digest_2026-11-19.txt",
-    "notes": [
-      {
-        "headline": "Trump, Xi, Putin issue first trilateral joint declaration, Korean Peninsula absent",
-        "source": "Yonhap English",
-        "url": "https://en.yna.co.kr/view/AEN20261119001357315"
-      },
-      {
-        "headline": "IAEA confirms Yongbyon enrichment annex externally complete, reactor operating",
-        "source": "NK News",
-        "url": "https://www.nknews.org/2026/11/un-watchdog-voices-serious-concern-over-upgrades-at-north-korean-nuclear-site/"
-      },
-      {
-        "headline": "Democratic Party moves to impeach Supreme Court Chief Justice after Han Duck-soo ruling",
-        "source": "Yonhap English",
-        "url": "https://en.yna.co.kr/view/AEN20261119010300315"
-      },
-      {
-        "headline": "South Korea hits $1 trillion in annual exports, fourth country globally",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYjJyUW83NEllOTVXWDNHUnY0UW85MjF2dzVVQ1NxOVBGaW1EY0trbjRZZU5zZWFLUnZnQ1RGUkhiM3ZmZVA2VUxZNm5UQlpJR2F2OXotX0EzOUJJdHNkZlhCUXVnM2xqaEZ1Zmh6R19sSmUyelZzSVJSSkVTZHBvd2ZUQkNJOFZPaEZ6amhLd1BGWlcxd2M4N0pLa0J5Z28taFE2M293Z1puMWViY3FhZDh6WXd4SjFsNzg0dkZ3?oc=5"
-      }
-    ],
-    "transcript": "digest_2026-11-19.vtt",
-    "chapters": "digest_2026-11-19.chapters.json",
-    "page": "listen/2026-11-19.html"
-  },
-  {
     "date": "2026-11-20",
     "title": "Korea Daily Brief | Friday, November 20",
     "summary": "Trump-Kim no-show at APEC, Democratic Party moves to impeach chief justice, South Korea hits 1 trillion dollar exports, International Atomic Energy Agency flags Yongbyon expansion, AI cheating crisis.",
@@ -1004,5 +966,40 @@
     "transcript": "digest_2026-12-21.vtt",
     "chapters": "digest_2026-12-21.chapters.json",
     "page": "listen/2026-12-21.html"
+  },
+  {
+    "date": "2026-12-22",
+    "title": "Korea Daily Brief | Tuesday, December 22",
+    "summary": "Kim closes plenum with nuclear expansion vow, wartime operational control target year consensus reached, National Defense Authorization Act fails, Bank of Korea relocation fight, student protests spread.",
+    "file": "digest_2026-12-22.mp3",
+    "bytes": 5130220,
+    "seconds": 641,
+    "script": "written",
+    "transcript_text": "digest_2026-12-22.txt",
+    "notes": [
+      {
+        "headline": "Kim closes year-end plenum with nuclear expansion vow and 'decisive' unspecified measures",
+        "source": "NK News",
+        "url": "https://www.nknews.org/2026/12/north-korea-vows-to-build-more-nukes-alter-policy-for-people-with-disabilities/"
+      },
+      {
+        "headline": "Seoul and Washington agree on OPCON transfer target year, to announce at next SCM",
+        "source": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261222004800315?section=national/defense"
+      },
+      {
+        "headline": "Bank of Korea fights government plan to relocate it out of Seoul",
+        "source": "Financial Times",
+        "url": "https://www.ft.com/content/164307d7-c695-4afb-b435-a33891216744"
+      },
+      {
+        "headline": "Student councils at Seoul National University, Yonsei, Pusan National oppose chief justice impeachment",
+        "source": "Yonhap",
+        "url": "https://en.yna.co.kr/view/AEN20261222001954315"
+      }
+    ],
+    "transcript": "digest_2026-12-22.vtt",
+    "chapters": "digest_2026-12-22.chapters.json",
+    "page": "listen/2026-12-22.html"
   }
 ]
