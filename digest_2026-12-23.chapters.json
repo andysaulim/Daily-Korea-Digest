@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 46.45
+  },
+  {
+   "startTime": 46.45,
+   "title": "Kim rejects nuclear freeze, vows expansion and 'decisive measures' in…",
+   "url": "https://www.donga.com/en/article/all/20261223/6511450/1",
+   "endTime": 172.31
+  },
+  {
+   "startTime": 172.31,
+   "title": "Government orders Bank of Korea to Sejong",
+   "url": "https://www.koreaherald.com/article/10978218",
+   "endTime": 277.48
+  },
+  {
+   "startTime": 277.48,
+   "title": "5,000 students march on National Assembly over chief justice…",
+   "url": "https://en.yna.co.kr/view/AEN20261223009152320",
+   "endTime": 342.77
+  },
+  {
+   "startTime": 342.77,
+   "title": "Pyongyang",
+   "endTime": 376.42
+  },
+  {
+   "startTime": 376.42,
+   "title": "The round-up",
+   "endTime": 529.95
+  },
+  {
+   "startTime": 529.95,
+   "title": "Capitol Hill",
+   "endTime": 573.04
+  },
+  {
+   "startTime": 573.04,
+   "title": "Korea and the World",
+   "endTime": 614.13
+  },
+  {
+   "startTime": 614.13,
+   "title": "Markets",
+   "endTime": 640.1
+  }
+ ]
+}

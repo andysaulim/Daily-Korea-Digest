@@ -1,39 +1,5 @@
 [
   {
-    "date": "2026-11-20",
-    "title": "Korea Daily Brief | Friday, November 20",
-    "summary": "Trump-Kim no-show at APEC, Democratic Party moves to impeach chief justice, South Korea hits 1 trillion dollar exports, International Atomic Energy Agency flags Yongbyon expansion, AI cheating crisis.",
-    "file": "digest_2026-11-20.mp3",
-    "bytes": 5003785,
-    "seconds": 625,
-    "script": "written",
-    "script_repaired": [
-      "Three things today: Trump leaves Asia without meeting Kim, South Korea's Democrats move to impeach the chief justice, and the nuclear watchdog flags a completed expansion at Yongbyon.",
-      "The cheating response task force met today, one day after more than a hundred examinees were caught with smart devices at the college entrance exam."
-    ],
-    "transcript_text": "digest_2026-11-20.txt",
-    "notes": [
-      {
-        "headline": "Democratic Party formally adopts impeachment of Supreme Court Chief Justice Cho Hee-dae as party line",
-        "source": "Yonhap English",
-        "url": "https://en.yna.co.kr/view/AEN20261120008800315"
-      },
-      {
-        "headline": "Trump leaves Asia without meeting Kim Jong Un, says encounter will happen 'at some point'",
-        "source": "NK News",
-        "url": "https://www.nknews.org/2026/11/trump-wraps-up-asia-trip-without-meeting-north-korean-leader-kim-jong-un/"
-      },
-      {
-        "headline": "IAEA says North Korea has completed external works on Yongbyon enrichment facility extension",
-        "source": "AP News / Daily NK",
-        "url": "https://apnews.com/article/north-korea-nuclear-uranium-iaea-a74218014e9c141712e3abebdd9334ac"
-      }
-    ],
-    "transcript": "digest_2026-11-20.vtt",
-    "chapters": "digest_2026-11-20.chapters.json",
-    "page": "listen/2026-11-20.html"
-  },
-  {
     "date": "2026-11-21",
     "title": "Korea Daily Brief | Saturday, November 21",
     "summary": "Kim inspects factories as Trump-Kim meeting fails, Democrats target Supreme Court chief, Yongbyon enrichment expansion confirmed, KOSPI drops 5.2 percent.",
@@ -1001,5 +967,43 @@
     "transcript": "digest_2026-12-22.vtt",
     "chapters": "digest_2026-12-22.chapters.json",
     "page": "listen/2026-12-22.html"
+  },
+  {
+    "date": "2026-12-23",
+    "title": "Korea Daily Brief | Wednesday, December 23",
+    "summary": "Kim rejects nuclear freeze at year-end plenum, 5,000 students march on Assembly over chief justice impeachment, the Bank of Korea ordered to Sejong, Congress passes China chip controls.",
+    "file": "digest_2026-12-23.mp3",
+    "bytes": 5121823,
+    "seconds": 640,
+    "script": "written",
+    "script_repaired": [
+      "Brent crude fell roughly six percent to about 88 dollars and 59 cents."
+    ],
+    "transcript_text": "digest_2026-12-23.txt",
+    "notes": [
+      {
+        "headline": "Kim rejects nuclear freeze, vows expansion and 'decisive measures' in 2027",
+        "source": "Dong-A Ilbo",
+        "url": "https://www.donga.com/en/article/all/20261223/6511450/1"
+      },
+      {
+        "headline": "Government orders Bank of Korea to Sejong; staff vow resistance",
+        "source": "The Korea Herald",
+        "url": "https://www.koreaherald.com/article/10978218"
+      },
+      {
+        "headline": "5,000 students march on National Assembly over chief justice impeachment",
+        "source": "Yonhap English",
+        "url": "https://en.yna.co.kr/view/AEN20261223009152320"
+      },
+      {
+        "headline": "US seeks narrowed combat role under revised OPCON transfer plan",
+        "source": "Dong-A Ilbo",
+        "url": "https://www.donga.com/en/article/all/20261223/6511426/1"
+      }
+    ],
+    "transcript": "digest_2026-12-23.vtt",
+    "chapters": "digest_2026-12-23.chapters.json",
+    "page": "listen/2026-12-23.html"
   }
 ]
