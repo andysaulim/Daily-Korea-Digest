@@ -1,6 +1,19 @@
 {
   "days": [
     {
+      "date": "2026-12-23",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA confirmed Kim's nuclear force expansion directive from the December 22 plenum closing and carried the Foreign Ministry's threat to strike all of Japan, while domestic dispatches emphasized light industry factory construction and ski resort promotion.",
+      "quotes": [
+        {
+          "speaker": "Kim Jong Un",
+          "quote": "New units have been equipped with advanced weapons systems and placed on alert to respond to the latest threats.",
+          "source": "N. Korea's Kim vows no change in military policy, nuclear expansion in key party meeting"
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "silence_today": false,
       "watch_flag": true,
@@ -91,13 +104,7 @@
       "silence_today": false,
       "watch_flag": false,
       "bottom_line": "KCNA remained silent on North Korea's second consecutive day of SRBM launches on December 10, while state media domestically focused on economic mobilization and a flag redesign directive for school goods — Kim Jong Un's absence from KCNA output has now extended six days since his December 4 return from China."
-    },
-    {
-      "date": "2026-12-09",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "KCNA output on December 9 consisted of domestic economic mobilization items; state media carried no Kim Jong Un appearance or weapons-related statement five days after his return from China, while DPRK launched multiple SRBMs outside the KCNA cycle."
     }
   ],
-  "last_updated": "2026-12-22T12:09:57.259152+00:00"
+  "last_updated": "2026-12-23T12:09:16.880747+00:00"
 }
