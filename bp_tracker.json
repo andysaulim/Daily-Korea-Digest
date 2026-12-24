@@ -73,10 +73,10 @@
     "Vostochny/Dunai (Russian Far East)": {
       "name": "Vostochny/Dunai (Russian Far East)",
       "status": "activity",
-      "note": "As of December 14, 2026: NK News reported the Ukrainian military struck the cargo freighter Angara — one of the four vessels in the documented arms-transfer fleet — in a drone attack that also sank the Russian corvette Merkury. As of January 2026: arms shipments had slowed due to ice, with one Russian vessel visiting Rason and docking January 14, 2026 at the arms export berth, cargo routed to Vostochny. Since September 2023: 64 voyages by 4 vessels (Angara, Maria, Maya-1, Lady R) delivered approximately 15,800 containers from Rajin to Vostochny/Dunai. A sanctioned Russian cargo ship, the Viktor Zabelin, sailed from waters near Vladivostok to Rason port on December 13.",
-      "last_source_date": "2026-12-14",
+      "note": "As of December 24, 2026: Bloomberg reports North Korea's arms pipeline to Russia has effectively dried up as the Ukraine war shifts away from artillery-intensive combat, reducing demand for the type of munitions North Korea supplied. As of December 14, 2026: NK News reported the Ukrainian military struck the cargo freighter Angara — one of the four vessels in the documented arms-transfer fleet — in a drone attack that also sank the Russian corvette Merkury. Since September 2023: 64 voyages by 4 vessels (Angara, Maria, Maya-1, Lady R) delivered approximately 15,800 containers from Rajin to Vostochny/Dunai.",
+      "last_source_date": "2026-12-24",
       "direction": "up"
     }
   },
-  "last_updated": "2026-12-23T12:09:16.882389+00:00"
+  "last_updated": "2026-12-24T12:08:30.312447+00:00"
 }
