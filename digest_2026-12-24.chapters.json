@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 48.61
+  },
+  {
+   "startTime": 48.61,
+   "title": "FM Lim and SecState Rubio hold first call",
+   "url": "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377918",
+   "endTime": 156.26
+  },
+  {
+   "startTime": 156.26,
+   "title": "8,500 university students march to National Assembly against chief…",
+   "url": "https://www.washingtonpost.com/world/2026/12/23/south-korea-supreme-court-jo-students-protest/b3ba2b88-fec8-11f1-80de-af242cb53285_story.html",
+   "endTime": 253.82
+  },
+  {
+   "startTime": 253.82,
+   "title": "North Korea's arms pipeline to Russia effectively halted as Ukraine…",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/kim-s-arms-pipeline-to-putin-dries-up-as-ukraine-war-shifts",
+   "endTime": 337.17
+  },
+  {
+   "startTime": 337.17,
+   "title": "Pyongyang",
+   "endTime": 394.0
+  },
+  {
+   "startTime": 394.0,
+   "title": "The round-up",
+   "endTime": 563.38
+  },
+  {
+   "startTime": 563.38,
+   "title": "Capitol Hill",
+   "endTime": 581.41
+  },
+  {
+   "startTime": 581.41,
+   "title": "Korea and the World",
+   "endTime": 606.24
+  },
+  {
+   "startTime": 606.24,
+   "title": "Markets",
+   "endTime": 638.22
+  }
+ ]
+}

@@ -1,39 +1,5 @@
 [
   {
-    "date": "2026-11-21",
-    "title": "Korea Daily Brief | Saturday, November 21",
-    "summary": "Kim inspects factories as Trump-Kim meeting fails, Democrats target Supreme Court chief, Yongbyon enrichment expansion confirmed, KOSPI drops 5.2 percent.",
-    "file": "digest_2026-11-21.mp3",
-    "bytes": 5399449,
-    "seconds": 674,
-    "script": "written",
-    "script_repaired": [
-      "Switzerland has added North Korea's Songdowon International Youth Camp to its Russia-related sanctions list, following similar designations by the U.K.",
-      "and the E.U."
-    ],
-    "transcript_text": "digest_2026-11-21.txt",
-    "notes": [
-      {
-        "headline": "New satellite photos confirm expansion of North Korea's Yongbyon uranium-enrichment plant",
-        "source": "WSJ / Reuters",
-        "url": "https://www.wsj.com/world/asia/new-satellite-photos-show-expansion-of-north-korean-uranium-enrichment-plant-f23c5512"
-      },
-      {
-        "headline": "Democratic Party targets December 3 for Supreme Court chief justice impeachment motion",
-        "source": "Dong-A Ilbo",
-        "url": "https://www.donga.com/en/article/all/20261121/6467950/1"
-      },
-      {
-        "headline": "Kim inspects educational factory sites as KCNA ignores Trump's Asia trip outreach",
-        "source": "CNA / Yahoo",
-        "url": "https://www.channelnewsasia.com/east-asia/north-korea-kim-jong-un-donald-trump-snub-6571201"
-      }
-    ],
-    "transcript": "digest_2026-11-21.vtt",
-    "chapters": "digest_2026-11-21.chapters.json",
-    "page": "listen/2026-11-21.html"
-  },
-  {
     "date": "2026-11-22",
     "title": "Korea Daily Brief | Sunday, November 22",
     "summary": "Kim snubs Trump meeting, Education minister resigns over AI cheating, KOSPI plunges 5.21 percent, the Wall Street Journal and ArmsControlWonk: Yongbyon enrichment expansion confirmed, Democratic Party targets chief justice impeachment by December.",
@@ -1005,5 +971,35 @@
     "transcript": "digest_2026-12-23.vtt",
     "chapters": "digest_2026-12-23.chapters.json",
     "page": "listen/2026-12-23.html"
+  },
+  {
+    "date": "2026-12-24",
+    "title": "Korea Daily Brief | Thursday, December 24",
+    "summary": "Foreign Minister Lim-Rubio call advances Mar-a-Lago summit, 8,500 students protest chief justice impeachment, North Korea arms pipeline to Russia dries up, Bank of Korea relocation fight escalates.",
+    "file": "digest_2026-12-24.mp3",
+    "bytes": 5106784,
+    "seconds": 638,
+    "script": "written",
+    "transcript_text": "digest_2026-12-24.txt",
+    "notes": [
+      {
+        "headline": "FM Lim and SecState Rubio hold first call; Washington visit set for January",
+        "source": "ROK MOFA",
+        "url": "https://www.mofa.go.kr/www/brd/m_4080/view.do?seq=377918"
+      },
+      {
+        "headline": "8,500 university students march to National Assembly against chief justice impeachment",
+        "source": "Washington Post / Yonhap",
+        "url": "https://www.washingtonpost.com/world/2026/12/23/south-korea-supreme-court-jo-students-protest/b3ba2b88-fec8-11f1-80de-af242cb53285_story.html"
+      },
+      {
+        "headline": "North Korea's arms pipeline to Russia effectively halted as Ukraine war dynamics shift",
+        "source": "Bloomberg",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-24/kim-s-arms-pipeline-to-putin-dries-up-as-ukraine-war-shifts"
+      }
+    ],
+    "transcript": "digest_2026-12-24.vtt",
+    "chapters": "digest_2026-12-24.chapters.json",
+    "page": "listen/2026-12-24.html"
   }
 ]
