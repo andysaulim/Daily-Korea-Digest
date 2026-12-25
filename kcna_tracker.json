@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-25",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA foregrounded Russia's monument to North Korean troops in Ukraine and continued Japan threat rhetoric, while domestic dispatches covered Constitution Day observances and regional factory inaugurations."
+    },
+    {
       "date": "2026-12-24",
       "silence_today": false,
       "watch_flag": false,
@@ -98,13 +104,7 @@
           "source": "Comrade Kim Jong Un's speech at the inauguration ceremony of the light industry factories and leisure complex in Kangnam County"
         }
       ]
-    },
-    {
-      "date": "2026-12-11",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "DPRK state media remained silent on two consecutive days of short-range ballistic missile launches while Kim Yo Jong and the Foreign Ministry issued back-to-back statements rejecting denuclearization and condemning the NCG meeting; Kim Jong Un has not appeared in state media for seven days since returning from China."
     }
   ],
-  "last_updated": "2026-12-24T12:08:30.311234+00:00"
+  "last_updated": "2026-12-25T12:09:22.378262+00:00"
 }
