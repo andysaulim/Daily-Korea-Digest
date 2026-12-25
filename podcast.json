@@ -1,40 +1,5 @@
 [
   {
-    "date": "2026-11-22",
-    "title": "Korea Daily Brief | Sunday, November 22",
-    "summary": "Kim snubs Trump meeting, Education minister resigns over AI cheating, KOSPI plunges 5.21 percent, the Wall Street Journal and ArmsControlWonk: Yongbyon enrichment expansion confirmed, Democratic Party targets chief justice impeachment by December.",
-    "file": "digest_2026-11-22.mp3",
-    "bytes": 4749423,
-    "seconds": 593,
-    "script": "written",
-    "transcript_text": "digest_2026-11-22.txt",
-    "notes": [
-      {
-        "headline": "Kim Jong Un spurned Trump's meeting offer; Trump administration had explored Korean War end declaration to secure a summit",
-        "source": "WSJ / Yonhap / CNA",
-        "url": "https://www.wsj.com/world/asia/kim-jong-un-north-korea-trump-2920ff49"
-      },
-      {
-        "headline": "Education Minister Choi Kyo-jin resigns over AI cheating chaos ahead of Suneung; Lee accepts within one hour",
-        "source": "Yonhap English",
-        "url": "https://en.yna.co.kr/view/AEN20261122001052315"
-      },
-      {
-        "headline": "New satellite imagery confirms additional expansion at Yongbyon uranium enrichment plant",
-        "source": "ArmsControlWonk",
-        "url": "https://www.armscontrolwonk.com/archive/1222510/keeping-up-with-the-kangs-a-small-addition-to-yongbyons-original-uep/"
-      },
-      {
-        "headline": "KOSPI plunges 5.21% on November 20; government convenes emergency 'F4' meeting and prepares market stabilization fund",
-        "source": "Hankyoreh",
-        "url": "https://www.hani.co.kr/arti/economy/finance/1288551.html"
-      }
-    ],
-    "transcript": "digest_2026-11-22.vtt",
-    "chapters": "digest_2026-11-22.chapters.json",
-    "page": "listen/2026-11-22.html"
-  },
-  {
     "date": "2026-11-23",
     "title": "Korea Daily Brief | Monday, November 23",
     "summary": "Lee reshuffles security team, names first female spy chief, KOSPI drops 3.3 percent, government prepares market stabilization fund, Kim holds first-ever direct ambassador credentials ceremony.",
@@ -1001,5 +966,35 @@
     "transcript": "digest_2026-12-24.vtt",
     "chapters": "digest_2026-12-24.chapters.json",
     "page": "listen/2026-12-24.html"
+  },
+  {
+    "date": "2026-12-25",
+    "title": "Korea Daily Brief | Friday, December 25",
+    "summary": "Rubio reaffirms alliance 'ironclad' after Trump pullout threat, AI hack exposes 860K customs records, Korea-Japan Foreign Minister call ahead of January shuttle, student protests over chief justice impeachment spread nationwide.",
+    "file": "digest_2026-12-25.mp3",
+    "bytes": 5048778,
+    "seconds": 630,
+    "script": "written",
+    "transcript_text": "digest_2026-12-25.txt",
+    "notes": [
+      {
+        "headline": "Rubio reaffirms 'ironclad' US commitment to Seoul the day after Trump floated troop pullout",
+        "source": "State Dept readout",
+        "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-rok-foreign-minister-lim/"
+      },
+      {
+        "headline": "AI-assisted hack of Korea Customs website may have exposed data of 860,000 travelers",
+        "source": "Korea Times",
+        "url": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site?utm_source=rss"
+      },
+      {
+        "headline": "Korea and Japan foreign ministers agree to push for successful January shuttle diplomacy",
+        "source": "Yonhap English",
+        "url": "https://en.yna.co.kr/view/AEN20261225002900315"
+      }
+    ],
+    "transcript": "digest_2026-12-25.vtt",
+    "chapters": "digest_2026-12-25.chapters.json",
+    "page": "listen/2026-12-25.html"
   }
 ]

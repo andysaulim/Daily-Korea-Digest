@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 44.34
+  },
+  {
+   "startTime": 44.34,
+   "title": "Rubio reaffirms 'ironclad' US commitment to Seoul the day after Trump…",
+   "url": "https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-rok-foreign-minister-lim/",
+   "endTime": 138.68
+  },
+  {
+   "startTime": 138.68,
+   "title": "AI-assisted hack of Korea Customs website may have exposed data of…",
+   "url": "https://www.koreatimes.co.kr/economy/20261225/data-of-860000-people-may-have-been-exposed-in-ai-assisted-hack-of-s-korea-customs-declaration-site?utm_source=rss",
+   "endTime": 225.95
+  },
+  {
+   "startTime": 225.95,
+   "title": "Korea and Japan foreign ministers agree to push for successful…",
+   "url": "https://en.yna.co.kr/view/AEN20261225002900315",
+   "endTime": 320.42
+  },
+  {
+   "startTime": 320.42,
+   "title": "Pyongyang",
+   "endTime": 374.72
+  },
+  {
+   "startTime": 374.72,
+   "title": "The round-up",
+   "endTime": 533.09
+  },
+  {
+   "startTime": 533.09,
+   "title": "Capitol Hill",
+   "endTime": 565.04
+  },
+  {
+   "startTime": 565.04,
+   "title": "Korea and the World",
+   "endTime": 598.12
+  },
+  {
+   "startTime": 598.12,
+   "title": "Markets",
+   "endTime": 630.96
+  }
+ ]
+}
