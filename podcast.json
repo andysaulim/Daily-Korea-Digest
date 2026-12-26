@@ -1,39 +1,5 @@
 [
   {
-    "date": "2026-11-23",
-    "title": "Korea Daily Brief | Monday, November 23",
-    "summary": "Lee reshuffles security team, names first female spy chief, KOSPI drops 3.3 percent, government prepares market stabilization fund, Kim holds first-ever direct ambassador credentials ceremony.",
-    "file": "digest_2026-11-23.mp3",
-    "bytes": 4925691,
-    "seconds": 615,
-    "script": "written",
-    "script_repaired": [
-      "The ceremony, held at the Workers' Party of Korea Central Committee headquarters, was the first such direct reception in over thirty years, according to Korea Times.",
-      "The thirty-first U.N."
-    ],
-    "transcript_text": "digest_2026-11-23.txt",
-    "notes": [
-      {
-        "headline": "Lee reshuffles security team, names first female spy chief in NIS history",
-        "source": "Korea Herald / Yonhap",
-        "url": "https://www.koreaherald.com/article/10946349"
-      },
-      {
-        "headline": "Seoul activates market stabilization measures as KOSPI drops 3.3% on AI selloff fears",
-        "source": "Korea.net",
-        "url": "https://www.korea.net/Government/Briefing-Room/Press-Releases/view?articleId=2019578&type=N&insttCode=A260122"
-      },
-      {
-        "headline": "Kim Jong Un holds first direct ambassador credentials ceremony in over 30 years, cites East Asia security threat",
-        "source": "NK News / Korea Times / SBS",
-        "url": "https://www.nknews.org/2026/11/kim-jong-un-personally-accepts-foreign-ambassadors-credentials-for-first-time/"
-      }
-    ],
-    "transcript": "digest_2026-11-23.vtt",
-    "chapters": "digest_2026-11-23.chapters.json",
-    "page": "listen/2026-11-23.html"
-  },
-  {
     "date": "2026-11-24",
     "title": "Korea Daily Brief | Tuesday, November 24",
     "summary": "Russian jets trigger KADIZ alert, Nvidia and Huang KOSPI rebound, Kim Yo Jong threatens Swiss office, Lee cabinet reshuffle analysis, Justice Department seeks 1.1 billion dollars North Korean crypto forfeiture.",
@@ -996,5 +962,38 @@
     "transcript": "digest_2026-12-25.vtt",
     "chapters": "digest_2026-12-25.chapters.json",
     "page": "listen/2026-12-25.html"
+  },
+  {
+    "date": "2026-12-26",
+    "title": "Korea Daily Brief | Saturday, December 26",
+    "summary": "Lee confirms nuclear sub construction begun, Samjiyon ski resort opens, Chief justice impeachment rallies split Seoul, North Korea-Russia monument unveiled.",
+    "file": "digest_2026-12-26.mp3",
+    "bytes": 4409079,
+    "seconds": 551,
+    "script": "written",
+    "script_repaired": [
+      "South Korea's Ministry of Trade, Industry and Energy dispatched a rapid-response team to assess the impact of new U.S."
+    ],
+    "transcript_text": "digest_2026-12-26.txt",
+    "notes": [
+      {
+        "headline": "Lee confirms nuclear submarine construction has begun, US nuclear fuel talks ongoing",
+        "source": "Yonhap English",
+        "url": "https://en.yna.co.kr/view/AEN20261226001400315"
+      },
+      {
+        "headline": "Kim opens Samjiyon ski resort near Chinese border, calls it 'revolutionary' success",
+        "source": "NK News / Yonhap North Korea",
+        "url": "https://www.nknews.org/2026/12/kim-jong-un-opens-ski-resort-on-china-border-a-centerpiece-of-his-tourism-drive/"
+      },
+      {
+        "headline": "Rival rallies over chief justice impeachment draw competing crowds across Seoul",
+        "source": "Yonhap English",
+        "url": "https://en.yna.co.kr/view/AEN20261226001900320"
+      }
+    ],
+    "transcript": "digest_2026-12-26.vtt",
+    "chapters": "digest_2026-12-26.chapters.json",
+    "page": "listen/2026-12-26.html"
   }
 ]

@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 43.18
+  },
+  {
+   "startTime": 43.18,
+   "title": "Lee confirms nuclear submarine construction has begun, US nuclear…",
+   "url": "https://en.yna.co.kr/view/AEN20261226001400315",
+   "endTime": 120.58
+  },
+  {
+   "startTime": 120.58,
+   "title": "Kim opens Samjiyon ski resort near Chinese border, calls it…",
+   "url": "https://www.nknews.org/2026/12/kim-jong-un-opens-ski-resort-on-china-border-a-centerpiece-of-his-tourism-drive/",
+   "endTime": 216.77
+  },
+  {
+   "startTime": 216.77,
+   "title": "Rival rallies over chief justice impeachment draw competing crowds…",
+   "url": "https://en.yna.co.kr/view/AEN20261226001900320",
+   "endTime": 305.98
+  },
+  {
+   "startTime": 305.98,
+   "title": "Pyongyang",
+   "endTime": 358.15
+  },
+  {
+   "startTime": 358.15,
+   "title": "The round-up",
+   "endTime": 450.79
+  },
+  {
+   "startTime": 450.79,
+   "title": "Capitol Hill",
+   "endTime": 483.08
+  },
+  {
+   "startTime": 483.08,
+   "title": "Korea and the World",
+   "endTime": 500.83
+  },
+  {
+   "startTime": 500.83,
+   "title": "Markets",
+   "endTime": 551.0
+  }
+ ]
+}
