@@ -1,5 +1,5 @@
 """
-X (Twitter) signal scraper via twitterapi.io.
+X (Twitter) signal scraper for the daily brief.
 
 Pulls recent posts from a CURATED ALLOWLIST of authoritative Korea-relevant
 accounts (ROK presidential office, ministries, politicians; US officials such
@@ -12,7 +12,9 @@ Best-effort by design: if no API key is set, or any request fails, this returns
 [] and never blocks the pipeline.
 
 CONFIG:
-  - API key: set one of TWITTERAPI_KEY / TWITTERAPI_IO_KEY / X_SCRAPER_KEY.
+  - Legacy: set one of TWITTERAPI_KEY / TWITTERAPI_IO_KEY / X_SCRAPER_KEY.
+  - Paid timeline alternative: X_SIGNAL_PROVIDER=blipbird and BLIPBIRD_API_KEY.
+    A full page per handle is billed before the age and item filters.
   - Handles: edit X_ACCOUNTS below. VERIFY every handle — a wrong handle scrapes
     the wrong account. Remove the "verify": True flag once you've confirmed one.
 """
@@ -26,12 +28,16 @@ _API_ENDPOINT = "https://api.twitterapi.io/twitter/user/last_tweets"
 _KEY_ENV_NAMES = ("TWITTERAPI_KEY", "TWITTERAPI_IO_KEY", "X_SCRAPER_KEY")
 
 
-def _api_key():
-    for name in _KEY_ENV_NAMES:
-        v = os.environ.get(name)
-        if v:
-            return v
-    return None
+def _timeline_config():
+    provider = os.getenv("X_SIGNAL_PROVIDER", "twitterapi").strip().lower()
+    if provider == "blipbird":
+        return "https://api.blipbird.com/twitter/user/last_tweets", os.getenv("BLIPBIRD_API_KEY", "").strip()
+    if provider == "twitterapi":
+        for name in _KEY_ENV_NAMES:
+            key = os.getenv(name, "").strip()
+            if key:
+                return _API_ENDPOINT, key
+    return None, None
 
 
 # ── CURATED ALLOWLIST ────────────────────────────────────────────────────────
@@ -83,7 +89,7 @@ def _parse_twitter_date(s: str):
 
 
 def _extract_tweets(data):
-    """Pull the tweet list out of twitterapi.io's response, tolerating shapes."""
+    """Pull the tweet list out of the timeline response, tolerating shapes."""
     if isinstance(data, dict):
         d = data.get("data")
         if isinstance(d, dict) and isinstance(d.get("tweets"), list):
@@ -97,10 +103,10 @@ def _extract_tweets(data):
     return []
 
 
-def _fetch_user_tweets(handle: str, key: str, hours: int, max_items: int):
+def _fetch_user_tweets(handle: str, endpoint: str, key: str, hours: int, max_items: int):
     try:
-        r = requests.get(_API_ENDPOINT, params={"userName": handle},
-                         headers={"X-API-Key": key}, timeout=10)
+        r = requests.get(endpoint, params={"userName": handle},
+                         headers={"X-API-Key": key}, timeout=10, allow_redirects=False)
         if r.status_code != 200:
             return []
         tweets = _extract_tweets(r.json())
@@ -130,10 +136,9 @@ def _fetch_user_tweets(handle: str, key: str, hours: int, max_items: int):
 def collect_x_signals(hours: int = 24, max_per_account: int = 3) -> list:
     """Fetch recent posts from the allowlist. Returns a list of signal dicts
     {handle, name, category, verify, text, url, created_at}. Never raises."""
-    key = _api_key()
+    endpoint, key = _timeline_config()
     if not key:
-        print("  🐦  X scraper: no API key set "
-              f"({' / '.join(_KEY_ENV_NAMES)}) — skipping")
+        print("  🐦  X scraper: no matching provider and key — skipping")
         return []
     accounts = [(cat, a) for cat, lst in X_ACCOUNTS.items() for a in lst
                 if (a.get("handle") or "").strip()]
@@ -144,7 +149,7 @@ def collect_x_signals(hours: int = 24, max_per_account: int = 3) -> list:
     unverified = 0
     try:
         with ThreadPoolExecutor(max_workers=8) as ex:
-            futs = {ex.submit(_fetch_user_tweets, a["handle"], key, hours, max_per_account): (cat, a)
+            futs = {ex.submit(_fetch_user_tweets, a["handle"], endpoint, key, hours, max_per_account): (cat, a)
                     for cat, a in accounts}
             for fut in as_completed(futs):
                 cat, a = futs[fut]
