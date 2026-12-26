@@ -52,8 +52,8 @@
     "Rason SEZ": {
       "name": "Rason SEZ",
       "status": "activity",
-      "note": "As of December 14, 2026: Chinese businesspeople re-entry to Rason SEZ expanded. Coal exports through Rason at highest levels in years throughout 2025. Arms export berth also active. Daily NK separately reports North Korea has set an early December 2026 deadline for preparations for a Rason-Vladivostok bus route across the new Tumen River road bridge, with a rush squeezing local officials and families. A sanctioned Russian cargo ship, the Viktor Zabelin (IMO 9210256), entered Rason port on December 13, raising the possibility it could pick up weapons shipments for the Ukraine war.",
-      "last_source_date": "2026-12-14",
+      "note": "As of December 26, 2026: Daily NK reports specialty goods from Wonsan, Hamhung, and other cities are flowing into Rason market as more Chinese businesspeople visit the northeastern border city; ordinary North Koreans still lack permission to enter Rason but their products move in briskly. As of December 14, 2026: Chinese businesspeople re-entry to Rason SEZ expanded. A sanctioned Russian cargo ship, the Viktor Zabelin (IMO 9210256), entered Rason port on December 13, raising the possibility it could pick up weapons shipments for the Ukraine war.",
+      "last_source_date": "2026-12-26",
       "direction": "up"
     },
     "Yellow Sea NLL": {
@@ -78,5 +78,5 @@
       "direction": "up"
     }
   },
-  "last_updated": "2026-12-25T12:09:22.381621+00:00"
+  "last_updated": "2026-12-26T12:08:58.387848+00:00"
 }

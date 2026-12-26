@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-26",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA foregrounded Kim Jong Un's attendance at the Samjiyon ski resort inauguration and Russia's unveiling of a monument to North Korean troops in Ukraine, while domestic dispatches covered regional factory openings under the 20x10 Policy."
+    },
+    {
       "date": "2026-12-25",
       "silence_today": false,
       "watch_flag": false,
@@ -91,20 +97,7 @@
       "silence_today": false,
       "watch_flag": false,
       "bottom_line": "Kim Jong Un made a second consecutive day of economic guidance appearances at a food machinery plant while KCNA continued to suppress reporting on the December 9-10 short-range ballistic missile launches."
-    },
-    {
-      "date": "2026-12-12",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "Kim Jong Un broke an eight-day public absence with a speech at the Kangnam County factory inauguration; KCNA separately carried domestic economic mobilization content while state media remained silent on the December 9-10 SRBM launches.",
-      "quotes": [
-        {
-          "speaker": "Kim Jong Un",
-          "quote": "Speech at the inauguration ceremony of the light industry factories and leisure complex in Kangnam County",
-          "source": "Comrade Kim Jong Un's speech at the inauguration ceremony of the light industry factories and leisure complex in Kangnam County"
-        }
-      ]
     }
   ],
-  "last_updated": "2026-12-25T12:09:22.378262+00:00"
+  "last_updated": "2026-12-26T12:08:58.386791+00:00"
 }
