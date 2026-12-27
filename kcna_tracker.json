@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-27",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA foregrounded Kim Jong Un's Rakwon County factory visit and Constitution Day's nuclear force messaging, while Rason market data confirmed continued Chinese commercial access to the northeastern SEZ."
+    },
+    {
       "date": "2026-12-26",
       "silence_today": false,
       "watch_flag": false,
@@ -91,13 +97,7 @@
       "silence_today": false,
       "watch_flag": false,
       "bottom_line": "KCNA carried Kim's third consecutive day of rural economic guidance appearances while state media's threat statement on Japanese missile deployments marked the first explicit nuclear targeting declaration against Japan in this cycle."
-    },
-    {
-      "date": "2026-12-13",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "Kim Jong Un made a second consecutive day of economic guidance appearances at a food machinery plant while KCNA continued to suppress reporting on the December 9-10 short-range ballistic missile launches."
     }
   ],
-  "last_updated": "2026-12-26T12:08:58.386791+00:00"
+  "last_updated": "2026-12-27T12:07:19.769649+00:00"
 }
