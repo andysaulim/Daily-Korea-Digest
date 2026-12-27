@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 47.41
+  },
+  {
+   "startTime": 47.41,
+   "title": "Lee confirms nuclear submarine construction has begun, sets mid-2030s…",
+   "url": "https://www.donga.com/news/Politics/article/all/20261227/135273028/1",
+   "endTime": 125.64
+  },
+  {
+   "startTime": 125.64,
+   "title": "ROK-US combined exercises remain below 200 for second straight year",
+   "url": "https://en.yna.co.kr/view/AEN20261227001000315",
+   "endTime": 224.66
+  },
+  {
+   "startTime": 224.66,
+   "title": "More than 2,000 secondary school students march against Chief Justice…",
+   "url": "https://en.yna.co.kr/view/AEN20261227000752315",
+   "endTime": 339.26
+  },
+  {
+   "startTime": 339.26,
+   "title": "Pyongyang",
+   "endTime": 404.42
+  },
+  {
+   "startTime": 404.42,
+   "title": "The round-up",
+   "endTime": 559.09
+  },
+  {
+   "startTime": 559.09,
+   "title": "Capitol Hill",
+   "endTime": 579.15
+  },
+  {
+   "startTime": 579.15,
+   "title": "Korea and the World",
+   "endTime": 604.0
+  },
+  {
+   "startTime": 604.0,
+   "title": "Markets",
+   "endTime": 648.28
+  }
+ ]
+}

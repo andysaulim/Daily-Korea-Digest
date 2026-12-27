@@ -1,40 +1,5 @@
 [
   {
-    "date": "2026-11-24",
-    "title": "Korea Daily Brief | Tuesday, November 24",
-    "summary": "Russian jets trigger KADIZ alert, Nvidia and Huang KOSPI rebound, Kim Yo Jong threatens Swiss office, Lee cabinet reshuffle analysis, Justice Department seeks 1.1 billion dollars North Korean crypto forfeiture.",
-    "file": "digest_2026-11-24.mp3",
-    "bytes": 4608343,
-    "seconds": 575,
-    "script": "written",
-    "transcript_text": "digest_2026-11-24.txt",
-    "notes": [
-      {
-        "headline": "Russian warplanes approach Ulleung Island, triggering air raid alert and fighter scramble",
-        "source": "Yonhap / Korea Times / Korea Herald / Bloomberg / NK News",
-        "url": "https://en.yna.co.kr/view/AEN20261124002254315"
-      },
-      {
-        "headline": "Kim Yo Jong threatens to force closure of Switzerland's newly opened Pyongyang mission over children's camp sanctions",
-        "source": "NK News / Nov 24 / Reuters / AP / Nikkei Asia / Washington Post / Arirang TV",
-        "url": "https://www.nknews.org/2026/11/north-korea-threatens-to-expel-swiss-diplomatic-mission-following-sanctions/"
-      },
-      {
-        "headline": "KOSPI surges 6.32% to reclaim 5,000 as Jensen Huang returns to Nvidia",
-        "source": "Korea Herald / Korea Times / Yonhap English",
-        "url": "https://www.koreaherald.com/article/10946708"
-      },
-      {
-        "headline": "US DOJ seeks civil forfeiture of $1.17B in cryptocurrency stolen by North Korean hackers from Binance",
-        "source": "NK News",
-        "url": "https://www.nknews.org/2026/11/us-seeks-forfeiture-of-1b-in-binance-crypto-stolen-by-north-korean-hackers/"
-      }
-    ],
-    "transcript": "digest_2026-11-24.vtt",
-    "chapters": "digest_2026-11-24.chapters.json",
-    "page": "listen/2026-11-24.html"
-  },
-  {
     "date": "2026-11-25",
     "title": "Korea Daily Brief | Wednesday, November 25",
     "summary": "North Korea expels Swiss diplomat, KOSPI down 6.16 percent on AI selloff, Cheonghae unit expanded, Chief Justice impeachment push, Russia Tu-160 near Ulleungdo.",
@@ -995,5 +960,43 @@
     "transcript": "digest_2026-12-26.vtt",
     "chapters": "digest_2026-12-26.chapters.json",
     "page": "listen/2026-12-26.html"
+  },
+  {
+    "date": "2026-12-27",
+    "title": "Korea Daily Brief | Sunday, December 27",
+    "summary": "Lee pushes nuclear sub timeline, South Korea-U.S. drill count falls below 200, Chief justice impeachment protests spread to secondary students, Korea hacking wave widens.",
+    "file": "digest_2026-12-27.mp3",
+    "bytes": 5187275,
+    "seconds": 648,
+    "script": "written",
+    "script_repaired": [
+      "A Korea Economic Institute piece argues that the durability of U.S.-Korea AI cooperation in 2027 depends less on summit-level agreements than on overcoming domestic opposition to data centers in both countries."
+    ],
+    "transcript_text": "digest_2026-12-27.txt",
+    "notes": [
+      {
+        "headline": "Lee confirms nuclear submarine construction has begun, sets mid-2030s target",
+        "source": "Dong-A Ilbo",
+        "url": "https://www.donga.com/news/Politics/article/all/20261227/135273028/1"
+      },
+      {
+        "headline": "ROK-US combined exercises remain below 200 for second straight year",
+        "source": "Yonhap News Agency",
+        "url": "https://en.yna.co.kr/view/AEN20261227001000315"
+      },
+      {
+        "headline": "More than 2,000 secondary school students march against Chief Justice Jo's impeachment",
+        "source": "Yonhap English",
+        "url": "https://en.yna.co.kr/view/AEN20261227000752315"
+      },
+      {
+        "headline": "North Korea's hackers used American AI to steal faces, files, and crypto",
+        "source": "WSJ",
+        "url": "https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b"
+      }
+    ],
+    "transcript": "digest_2026-12-27.vtt",
+    "chapters": "digest_2026-12-27.chapters.json",
+    "page": "listen/2026-12-27.html"
   }
 ]
