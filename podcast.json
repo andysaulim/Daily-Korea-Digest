@@ -1,38 +1,5 @@
 [
   {
-    "date": "2026-11-25",
-    "title": "Korea Daily Brief | Wednesday, November 25",
-    "summary": "North Korea expels Swiss diplomat, KOSPI down 6.16 percent on AI selloff, Cheonghae unit expanded, Chief Justice impeachment push, Russia Tu-160 near Ulleungdo.",
-    "file": "digest_2026-11-25.mp3",
-    "bytes": 5316392,
-    "seconds": 664,
-    "script": "written",
-    "script_repaired": [
-      "Pyongyang just shut down a Western diplomatic mission over a children's camp in occupied Ukraine, and the question now is whether this is the start of something broader."
-    ],
-    "transcript_text": "digest_2026-11-25.txt",
-    "notes": [
-      {
-        "headline": "North Korea expels Swiss diplomat, orders Pyongyang mission closed within 48 hours",
-        "source": "NK News",
-        "url": "https://www.nknews.org/2026/11/north-korea-expels-swiss-diplomat-over-sanctions-on-childrens-camp/"
-      },
-      {
-        "headline": "Lee reaffirms Cheonghae unit expansion to Arabian Sea, bars Strait of Hormuz operations",
-        "source": "Yonhap English",
-        "url": "https://en.yna.co.kr/view/AEN20261125010300315"
-      },
-      {
-        "headline": "KOSPI drops 6.16% as AI trade reverses; Democratic Party formally proposes five-party coalition to impeach Chief Justice",
-        "source": "Yonhap English",
-        "url": "https://en.yna.co.kr/view/AEN20261125009200315"
-      }
-    ],
-    "transcript": "digest_2026-11-25.vtt",
-    "chapters": "digest_2026-11-25.chapters.json",
-    "page": "listen/2026-11-25.html"
-  },
-  {
     "date": "2026-11-26",
     "title": "Korea Daily Brief | Thursday, November 26",
     "summary": "Kim inspects nuclear sites, urges tactical nuke expansion, Bank of Korea hikes to 3.25 percent, Section 301 targets Korea at 15 percent cap, Russia KADIZ talks, Swiss mission closed.",
@@ -998,5 +965,46 @@
     "transcript": "digest_2026-12-27.vtt",
     "chapters": "digest_2026-12-27.chapters.json",
     "page": "listen/2026-12-27.html"
+  },
+  {
+    "date": "2026-12-28",
+    "title": "Korea Daily Brief | Monday, December 28",
+    "summary": "U.S. strikes Cuba, Seoul issues Level 3 advisory, South Korean Foreign Minister meets U.S. Ambassador on alliance, Constitutional Court proceeds on chief justice impeachment, Nuclear submarine roadmap gaps widen.",
+    "file": "digest_2026-12-28.mp3",
+    "bytes": 5173822,
+    "seconds": 646,
+    "script": "assembled",
+    "script_rejected": [
+      "number not in the brief here: 68 (dollars and 68 cents a)",
+      "name not in the brief: American",
+      "name not in the brief: European",
+      "name not in the brief: HBM"
+    ],
+    "transcript_text": "digest_2026-12-28.txt",
+    "notes": [
+      {
+        "headline": "Seoul issues Level 3 Cuba travel advisory after US airstrikes, activates overseas nationals task force",
+        "source": "Financial News",
+        "url": "https://en.fnnews.com/news/202612282033364436"
+      },
+      {
+        "headline": "FM Lim holds first meeting with US Ambassador Steel, focuses on summit Joint Fact Sheet implementation",
+        "source": "Yonhap English",
+        "url": "https://en.yna.co.kr/view/AEN20261228003051315"
+      },
+      {
+        "headline": "Constitutional Court will proceed with chief justice impeachment trial under full bench, first hearing Tuesday",
+        "source": "Yonhap English",
+        "url": "https://en.yna.co.kr/view/AEN20261228009300315"
+      },
+      {
+        "headline": "Seoul's nuclear submarine program advances domestically but US fuel supply talks have not begun",
+        "source": "Dong-A Ilbo (English)",
+        "url": "https://www.donga.com/en/article/all/20261228/6517015/1"
+      }
+    ],
+    "transcript": "digest_2026-12-28.vtt",
+    "chapters": "digest_2026-12-28.chapters.json",
+    "page": "listen/2026-12-28.html"
   }
 ]

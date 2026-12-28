@@ -1,0 +1,104 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 29.33
+  },
+  {
+   "startTime": 29.33,
+   "title": "Seoul issues Level 3 Cuba travel advisory after US airstrikes…",
+   "url": "https://en.fnnews.com/news/202612282033364436",
+   "endTime": 67.78
+  },
+  {
+   "startTime": 67.78,
+   "title": "FM Lim holds first meeting with US Ambassador Steel, focuses on…",
+   "url": "https://en.yna.co.kr/view/AEN20261228003051315",
+   "endTime": 103.16
+  },
+  {
+   "startTime": 103.16,
+   "title": "Constitutional Court will proceed with chief justice impeachment…",
+   "url": "https://en.yna.co.kr/view/AEN20261228009300315",
+   "endTime": 142.48
+  },
+  {
+   "startTime": 142.48,
+   "title": "Seoul's nuclear submarine program advances domestically but US fuel…",
+   "url": "https://www.donga.com/en/article/all/20261228/6517015/1",
+   "endTime": 188.42
+  },
+  {
+   "startTime": 188.42,
+   "title": "Pyongyang",
+   "endTime": 244.0
+  },
+  {
+   "startTime": 244.0,
+   "title": "Number of the day",
+   "endTime": 267.48
+  },
+  {
+   "startTime": 267.48,
+   "title": "The round-up",
+   "endTime": 338.38
+  },
+  {
+   "startTime": 338.38,
+   "title": "Seoul: government and Assembly",
+   "endTime": 369.23
+  },
+  {
+   "startTime": 369.23,
+   "title": "Capitol Hill",
+   "endTime": 387.4
+  },
+  {
+   "startTime": 387.4,
+   "title": "Economy",
+   "endTime": 443.21
+  },
+  {
+   "startTime": 443.21,
+   "title": "The region",
+   "endTime": 464.78
+  },
+  {
+   "startTime": 464.78,
+   "title": "Korea and the World",
+   "endTime": 484.24
+  },
+  {
+   "startTime": 484.24,
+   "title": "Polling",
+   "endTime": 504.8
+  },
+  {
+   "startTime": 504.8,
+   "title": "Coming up",
+   "endTime": 519.01
+  },
+  {
+   "startTime": 519.01,
+   "title": "Also today",
+   "endTime": 590.19
+  },
+  {
+   "startTime": 590.19,
+   "title": "Analysis",
+   "endTime": 609.91
+  },
+  {
+   "startTime": 609.91,
+   "title": "Markets",
+   "endTime": 634.33
+  },
+  {
+   "startTime": 634.33,
+   "title": "Close",
+   "endTime": 646.5
+  }
+ ]
+}
