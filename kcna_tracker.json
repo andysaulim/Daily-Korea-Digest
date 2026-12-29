@@ -1,6 +1,12 @@
 {
   "days": [
     {
+      "date": "2026-12-29",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA declared completion of the third-year Regional Development 20x10 Policy targets ahead of the expected Supreme People's Assembly session, while Kim Jong Un had his most recent confirmed appearance on December 28."
+    },
+    {
       "date": "2026-12-28",
       "silence_today": false,
       "watch_flag": false,
@@ -91,13 +97,7 @@
       "silence_today": false,
       "watch_flag": false,
       "bottom_line": "KCNA reported Kim Jong Un's 15th visit to Wihwa Island for the Sinuiju factory and leisure complex inauguration; separately, a Daily NK-reported Kim Yo Jong propaganda directive and North Korea's December 16 CRBM launch into the Yellow Sea — not acknowledged by KCNA — mark the dominant operational signals of the day."
-    },
-    {
-      "date": "2026-12-15",
-      "silence_today": false,
-      "watch_flag": true,
-      "bottom_line": "KCNA timed Kim Jong Un's nuclear base inspection announcement to coincide with the G20 summit opening, with state media explicitly declaring new nuclear force measures will be enacted at the upcoming Workers' Party plenum."
     }
   ],
-  "last_updated": "2026-12-28T12:08:09.763967+00:00"
+  "last_updated": "2026-12-29T12:09:02.070160+00:00"
 }

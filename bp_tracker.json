@@ -10,7 +10,7 @@
     "Sinpo South Shipyard": {
       "name": "Sinpo South Shipyard",
       "status": "activity",
-      "note": "As of December 21, 2026: NK Pro satellite imagery shows North Korea's largest floating dry dock has moved to a shipyard in Nampho on the west coast where a new warship is under construction, possibly in preparation to launch the ship in the coming weeks. As of November 24, 2026: Daily NK satellite imagery places the Kang Kon at Mayang Island naval base and the Choe Hyon at Nampo, with shipyard expansion visible at Chongjin and Nampo consistent with additional large-warship construction.",
+      "note": "As of December 21, 2026: NK Pro satellite imagery shows North Korea's largest floating dry dock has moved to a shipyard in Nampho on the west coast where a new warship is under construction, possibly in preparation to launch the ship in the coming weeks. As of November 24, 2026: Daily NK satellite imagery places the Kang Kon at Mayang Island naval base and the Choe Hyon at Nampo, with shipyard expansion visible at Chongjin and Nampo consistent with additional large-warship construction. ArmsControlWonk analysis through December 19, 2026 assesses continued expansion of refined POL storage at Nampo Port to 192,973 cubic meters estimated capacity.",
       "last_source_date": "2026-12-21",
       "direction": "up"
     },
@@ -78,5 +78,5 @@
       "direction": "up"
     }
   },
-  "last_updated": "2026-12-28T12:08:09.764946+00:00"
+  "last_updated": "2026-12-29T12:09:02.071814+00:00"
 }
