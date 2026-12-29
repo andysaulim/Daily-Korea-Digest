@@ -1,0 +1,48 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 42.85
+  },
+  {
+   "startTime": 42.85,
+   "title": "Seoul vows to swiftly negotiate separate nuclear fuel agreement with…",
+   "url": "https://en.yna.co.kr/view/AEN20261229007200315",
+   "endTime": 141.76
+  },
+  {
+   "startTime": 141.76,
+   "title": "Constitutional Court opens first preparatory hearing in Supreme Court…",
+   "url": "https://en.yna.co.kr/view/AEN20261229002254315",
+   "endTime": 236.83
+  },
+  {
+   "startTime": 236.83,
+   "title": "North Korea stole $6.9 billion in virtual assets in 2026, Seoul…",
+   "url": "https://www.reuters.com/legal/government/north-korea-stole-virtual-assets-worth-69-billion-2026-seoul-says-2026-12-29/",
+   "endTime": 337.94
+  },
+  {
+   "startTime": 337.94,
+   "title": "Pyongyang",
+   "endTime": 391.02
+  },
+  {
+   "startTime": 391.02,
+   "title": "The round-up",
+   "endTime": 560.36
+  },
+  {
+   "startTime": 560.36,
+   "title": "Korea and the World",
+   "endTime": 589.02
+  },
+  {
+   "startTime": 589.02,
+   "title": "Markets",
+   "endTime": 626.26
+  }
+ ]
+}
