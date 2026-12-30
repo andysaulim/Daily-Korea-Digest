@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-11-27",
-    "title": "Korea Daily Brief | Friday, November 27",
-    "summary": "Kim inspects nuclear sites, orders tactical nuke expansion, Bank of Korea hikes to 3.25 percent, Iran warns Seoul on Cheonghae, Democratic Party disciplines lawmaker, North Korean military demarcation line crossings at 40.",
-    "file": "digest_2026-11-27.mp3",
-    "bytes": 4662665,
-    "seconds": 582,
-    "script": "written",
-    "transcript_text": "digest_2026-11-27.txt",
-    "notes": [
-      {
-        "headline": "Kim inspects nuclear sites, orders tactical nuke expansion after snubbing Trump",
-        "source": "Washington Post / Bloomberg / Korea JoongAng Daily",
-        "url": "https://www.washingtonpost.com/world/2026/11/25/north-korea-kim-nuclear-uranium-trump/ec5ea97a-e936-11f1-8db0-6f1e3c389e7c_story.html"
-      },
-      {
-        "headline": "Bank of Korea raises policy rate to 3.25% on strong AI-driven growth",
-        "source": "Nikkei",
-        "url": "https://asia.nikkei.com/economy/central-banks/bank-of-korea-hikes-rate-to-3.25-against-backdrop-of-strong-economy"
-      },
-      {
-        "headline": "Iran warns Seoul on Gulf deployment as Cheonghae expansion reviewed in National Assembly",
-        "source": "Reuters / Straits Times",
-        "url": "https://www.straitstimes.com/asia/iran-warns-on-gulf-military-presence-as-south-korea-readies-expanded-naval-role?ref=latest-headlines"
-      }
-    ],
-    "transcript": "digest_2026-11-27.vtt",
-    "chapters": "digest_2026-11-27.chapters.json",
-    "page": "listen/2026-11-27.html"
-  },
-  {
     "date": "2026-11-28",
     "title": "Korea Daily Brief | Saturday, November 28",
     "summary": "Kim possible China visit imminent, North Korea-Russia economic cooperation meeting, GS AI data center groundbreaking, Bank of Korea rate hike household pressure.",
@@ -1006,5 +976,43 @@
     "transcript": "digest_2026-12-29.vtt",
     "chapters": "digest_2026-12-29.chapters.json",
     "page": "listen/2026-12-29.html"
+  },
+  {
+    "date": "2026-12-30",
+    "title": "Korea Daily Brief | Wednesday, December 30",
+    "summary": "Kim Jong Un vows intercontinental ballistic missile expansion, calls Cuba strike 'barbaric' but keeps Trump door open, Cheonghae unit expanded near Hormuz, Iran warns Seoul, SPA reshuffles senior North Korean leadership.",
+    "file": "digest_2026-12-30.mp3",
+    "bytes": 4494366,
+    "seconds": 561,
+    "script": "written",
+    "script_repaired": [
+      "Three things today: Kim Jong Un vows new ICBM deployments while keeping a Trump channel open; South Korea's parliament votes to push its naval unit toward the Strait of Hormuz, drawing a warning from Iran; and North Korea's Supreme People's Assembly reshuffles senior leadership at the same session."
+    ],
+    "transcript_text": "digest_2026-12-30.txt",
+    "notes": [
+      {
+        "headline": "Kim vows new ICBM deployments, calls Cuba strike 'barbaric' but keeps Trump channel open",
+        "source": "NK News",
+        "url": "https://www.nknews.org/2026/12/kim-jong-un-condemns-us-attack-on-cuba-but-says-relations-with-trump-remain-good/"
+      },
+      {
+        "headline": "South Korea's parliament expands Cheonghae naval unit's area toward Hormuz, Iran warns Seoul",
+        "source": "Reuters",
+        "url": "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/"
+      },
+      {
+        "headline": "DPRK Supreme People's Assembly elects Ju Chang Il presidium chair, reshuffles state posts",
+        "source": "Yonhap North Korea",
+        "url": "https://www.yna.co.kr/view/AKR20261230023351504"
+      },
+      {
+        "headline": "Seoul plans uranium ingots from US for nuclear submarine, Agency for Defense Development to lead reactor work",
+        "source": "Dong-A Ilbo (English)",
+        "url": "https://www.donga.com/en/article/all/20261230/6519658/1"
+      }
+    ],
+    "transcript": "digest_2026-12-30.vtt",
+    "chapters": "digest_2026-12-30.chapters.json",
+    "page": "listen/2026-12-30.html"
   }
 ]

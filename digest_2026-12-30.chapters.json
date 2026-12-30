@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 21.63
+  },
+  {
+   "startTime": 21.63,
+   "title": "Kim vows new ICBM deployments, calls Cuba strike 'barbaric' but keeps…",
+   "url": "https://www.nknews.org/2026/12/kim-jong-un-condemns-us-attack-on-cuba-but-says-relations-with-trump-remain-good/",
+   "endTime": 120.02
+  },
+  {
+   "startTime": 120.02,
+   "title": "South Korea's parliament expands Cheonghae naval unit's area toward…",
+   "url": "https://www.reuters.com/world/asia-pacific/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-2026-12-29/",
+   "endTime": 201.14
+  },
+  {
+   "startTime": 201.14,
+   "title": "DPRK Supreme People's Assembly elects Ju Chang Il presidium chair…",
+   "url": "https://www.yna.co.kr/view/AKR20261230023351504",
+   "endTime": 268.07
+  },
+  {
+   "startTime": 268.07,
+   "title": "Pyongyang",
+   "endTime": 322.77
+  },
+  {
+   "startTime": 322.77,
+   "title": "The round-up",
+   "endTime": 482.77
+  },
+  {
+   "startTime": 482.77,
+   "title": "Capitol Hill",
+   "endTime": 506.12
+  },
+  {
+   "startTime": 506.12,
+   "title": "Korea and the World",
+   "endTime": 529.58
+  },
+  {
+   "startTime": 529.58,
+   "title": "Markets",
+   "endTime": 561.66
+  }
+ ]
+}
