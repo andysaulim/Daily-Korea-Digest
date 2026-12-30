@@ -1,6 +1,19 @@
 {
   "days": [
     {
+      "date": "2026-12-30",
+      "silence_today": false,
+      "watch_flag": true,
+      "bottom_line": "Kim Jong Un announced new ICBM deployments and expanded nuclear force goals at the Supreme People's Assembly while simultaneously signaling openness to Trump engagement — Pyongyang's clearest dual-track posture articulation of the year.",
+      "quotes": [
+        {
+          "speaker": "Kim Jong Un",
+          "quote": "The United States once again crossed the line in international relations that it should not. The aggressive and barbaric violation of sovereignty by the United States can never be tolerated on any grounds.",
+          "source": "North Korea's Kim calls US Cuba strike 'barbaric' but he has 'good feelings' toward Trump"
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "silence_today": false,
       "watch_flag": false,
@@ -91,13 +104,7 @@
       "silence_today": false,
       "watch_flag": false,
       "bottom_line": "KCNA foregrounded Kim's seventh consecutive appearance — this time at a guided missile factory with a 2027 production expansion order — while running four simultaneous regional factory inaugurations, and Daily NK reporting shows North Korea actively courting Chinese consumers via WeChat."
-    },
-    {
-      "date": "2026-12-16",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "KCNA reported Kim Jong Un's 15th visit to Wihwa Island for the Sinuiju factory and leisure complex inauguration; separately, a Daily NK-reported Kim Yo Jong propaganda directive and North Korea's December 16 CRBM launch into the Yellow Sea — not acknowledged by KCNA — mark the dominant operational signals of the day."
     }
   ],
-  "last_updated": "2026-12-29T12:09:02.070160+00:00"
+  "last_updated": "2026-12-30T12:09:30.923662+00:00"
 }
