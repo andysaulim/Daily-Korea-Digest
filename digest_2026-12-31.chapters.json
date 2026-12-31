@@ -1,0 +1,52 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 38.8
+  },
+  {
+   "startTime": 38.8,
+   "title": "Kim Jong Un vows to 'unconditionally' reject Seoul, signals openness…",
+   "url": "https://www.donga.com/en/article/all/20261231/6520939/1",
+   "endTime": 137.41
+  },
+  {
+   "startTime": 137.41,
+   "title": "CRS upgrades US-ROK relations from 'turbulence' to 'strained,' cites…",
+   "url": "https://www.asiae.co.kr/en/article/2026123015384019870",
+   "endTime": 243.84
+  },
+  {
+   "startTime": 243.84,
+   "title": "Lead story: third",
+   "endTime": 328.94
+  },
+  {
+   "startTime": 328.94,
+   "title": "Pyongyang",
+   "endTime": 374.3
+  },
+  {
+   "startTime": 374.3,
+   "title": "The round-up",
+   "endTime": 655.76
+  },
+  {
+   "startTime": 655.76,
+   "title": "Capitol Hill",
+   "endTime": 683.93
+  },
+  {
+   "startTime": 683.93,
+   "title": "Korea and the World",
+   "endTime": 725.89
+  },
+  {
+   "startTime": 725.89,
+   "title": "Markets",
+   "endTime": 759.85
+  }
+ ]
+}

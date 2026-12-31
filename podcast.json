@@ -1,35 +1,5 @@
 [
   {
-    "date": "2026-11-28",
-    "title": "Korea Daily Brief | Saturday, November 28",
-    "summary": "Kim possible China visit imminent, North Korea-Russia economic cooperation meeting, GS AI data center groundbreaking, Bank of Korea rate hike household pressure.",
-    "file": "digest_2026-11-28.mp3",
-    "bytes": 4840337,
-    "seconds": 604,
-    "script": "written",
-    "transcript_text": "digest_2026-11-28.txt",
-    "notes": [
-      {
-        "headline": "NIS monitors signs of imminent Kim Jong Un visit to China",
-        "source": "Yonhap English",
-        "url": "https://en.yna.co.kr/view/AEN20261128000751315"
-      },
-      {
-        "headline": "North Korea and Russia hold 13th economic cooperation committee meeting, agree to boost joint projects",
-        "source": "Yonhap News Agency / KCNA",
-        "url": "https://en.yna.co.kr/view/AEN20261128000500315"
-      },
-      {
-        "headline": "Lee breaks ground on GS Group's 2.4 GW AI data center campus in Gangwon, calling AI race a 'silent war'",
-        "source": "Korea Herald / Yonhap English",
-        "url": "https://www.koreaherald.com/article/10952453"
-      }
-    ],
-    "transcript": "digest_2026-11-28.vtt",
-    "chapters": "digest_2026-11-28.chapters.json",
-    "page": "listen/2026-11-28.html"
-  },
-  {
     "date": "2026-11-29",
     "title": "Korea Daily Brief | Sunday, November 29",
     "summary": "Kim-Xi summit signals multiply in Dandong, Lee backs wartime operational control transfer, appoints justice minister, Bank of Korea resumes rate hikes, Stock rescue fund talks begin.",
@@ -1014,5 +984,30 @@
     "transcript": "digest_2026-12-30.vtt",
     "chapters": "digest_2026-12-30.chapters.json",
     "page": "listen/2026-12-30.html"
+  },
+  {
+    "date": "2026-12-31",
+    "title": "Korea Daily Brief | Thursday, December 31",
+    "summary": "Kim Jong Un vows to 'unconditionally' reject Seoul, courts Trump, South Korean Marine Corps reclaims 1st Division wartime operational control after 53 years, Congressional Research Service upgrades U.S.-South Korean tension to 'strained', South Korea inflation hits 3-year high.",
+    "file": "digest_2026-12-31.mp3",
+    "bytes": 6079775,
+    "seconds": 759,
+    "script": "written",
+    "transcript_text": "digest_2026-12-31.txt",
+    "notes": [
+      {
+        "headline": "Kim Jong Un vows to 'unconditionally' reject Seoul, signals openness to Trump on nuclear state terms",
+        "source": "Dong-A Ilbo / Yonhap English",
+        "url": "https://www.donga.com/en/article/all/20261231/6520939/1"
+      },
+      {
+        "headline": "CRS upgrades US-ROK relations from 'turbulence' to 'strained,' cites investment delays, Iran, and regulatory actions",
+        "source": "Asia Economy (Asia Economy)",
+        "url": "https://www.asiae.co.kr/en/article/2026123015384019870"
+      }
+    ],
+    "transcript": "digest_2026-12-31.vtt",
+    "chapters": "digest_2026-12-31.chapters.json",
+    "page": "listen/2026-12-31.html"
   }
 ]
