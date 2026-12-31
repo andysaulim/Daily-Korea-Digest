@@ -1,6 +1,19 @@
 {
   "days": [
     {
+      "date": "2026-12-31",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA's dominant output was Kim Jong Un's December 30 Supreme People's Assembly address — new ICBM deployments, unconditional rejection of Seoul, goodwill toward Trump, and unshakable support for Putin — alongside regional 20x10 Policy factory inaugurations.",
+      "quotes": [
+        {
+          "speaker": "Kim Jong Un",
+          "quote": "I still have good feelings toward Trump, and I can therefore say that we have a good personal relationship.",
+          "source": "(LEAD) N. Korea's Kim says has 'good feelings' toward Trump, denounces U.S. strike on Cuba"
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "silence_today": false,
       "watch_flag": true,
@@ -98,13 +111,7 @@
       "silence_today": false,
       "watch_flag": false,
       "bottom_line": "KCNA foregrounded Kim's tribute to Kim Jong Il on the 15th death anniversary and four simultaneous regional factory inaugurations, while state media's Japan 'war state' statement directly tracked Tokyo's revised security documents published the same day."
-    },
-    {
-      "date": "2026-12-17",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "KCNA foregrounded Kim's seventh consecutive appearance — this time at a guided missile factory with a 2027 production expansion order — while running four simultaneous regional factory inaugurations, and Daily NK reporting shows North Korea actively courting Chinese consumers via WeChat."
     }
   ],
-  "last_updated": "2026-12-30T12:09:30.923662+00:00"
+  "last_updated": "2026-12-31T12:10:00.957065+00:00"
 }
