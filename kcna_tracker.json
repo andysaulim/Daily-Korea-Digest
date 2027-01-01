@@ -1,6 +1,19 @@
 {
   "days": [
     {
+      "date": "2027-01-01",
+      "silence_today": false,
+      "watch_flag": false,
+      "bottom_line": "KCNA's New Year output centered on Kim's munitions factory visit and claim of a ballistic missile intercept, plus the large-scale New Year performance; domestic dispatches covered a Pyongyang phone-ban relaxation and factory reward distributions.",
+      "quotes": [
+        {
+          "speaker": "Kim Jong Un",
+          "quote": "We have made a pivotal breakthrough and reached a very high level in the development of ultra-modern military technologies.",
+          "source": "N. Korean leader touts 'pivotal breakthrough' in anti-missile defense"
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "silence_today": false,
       "watch_flag": false,
@@ -105,13 +118,7 @@
       "silence_today": false,
       "watch_flag": false,
       "bottom_line": "KCNA foregrounded Kim Jong Un's chairing of the Workers' Party enlarged plenum to set 2027 policy, while state media's 'two hostile states' propaganda campaign reached factory floors in Ryanggang province."
-    },
-    {
-      "date": "2026-12-18",
-      "silence_today": false,
-      "watch_flag": false,
-      "bottom_line": "KCNA foregrounded Kim's tribute to Kim Jong Il on the 15th death anniversary and four simultaneous regional factory inaugurations, while state media's Japan 'war state' statement directly tracked Tokyo's revised security documents published the same day."
     }
   ],
-  "last_updated": "2026-12-31T12:10:00.957065+00:00"
+  "last_updated": "2027-01-01T12:09:02.686003+00:00"
 }
