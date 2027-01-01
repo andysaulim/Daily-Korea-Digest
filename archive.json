@@ -2131,5 +2131,12 @@
     "top_stories_count": 2,
     "word_count": 2707,
     "url": "digest_2026-12-31.html"
+  },
+  {
+    "date": "2027-01-01",
+    "headline_re": "Kim claims ballistic missile intercept · DPRK 172 appearances in 2026 · Lee New Year address · ROK exports record $1.19T · Connected Vehicle Security Act bans NK cars",
+    "top_stories_count": 3,
+    "word_count": 2413,
+    "url": "digest_2027-01-01.html"
   }
 ]

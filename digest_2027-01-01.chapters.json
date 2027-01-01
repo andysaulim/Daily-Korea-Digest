@@ -1,0 +1,53 @@
+{
+ "version": "1.2.0",
+ "chapters": [
+  {
+   "startTime": 0.0,
+   "title": "Today's headlines",
+   "endTime": 38.18
+  },
+  {
+   "startTime": 38.18,
+   "title": "Kim claims air-defense missile intercepted ballistic missiles in…",
+   "url": "https://en.yna.co.kr/view/AEN20270101001751315",
+   "endTime": 147.05
+  },
+  {
+   "startTime": 147.05,
+   "title": "South Korea's 2026 exports hit record $1.19 trillion on chip boom",
+   "url": "https://www.wsj.com/economy/trade/south-koreas-exports-hit-record-in-2026-on-chip-boom-30e92ca0",
+   "endTime": 235.14
+  },
+  {
+   "startTime": 235.14,
+   "title": "Lee New Year address pledges inter-Korean dialogue, nuclear-free…",
+   "url": "https://www.nknews.org/2027/01/lee-jae-myung-vows-to-pursue-talks-with-north-korea-for-peace-in-new-year/",
+   "endTime": 321.49
+  },
+  {
+   "startTime": 321.49,
+   "title": "Pyongyang",
+   "endTime": 379.73
+  },
+  {
+   "startTime": 379.73,
+   "title": "The round-up",
+   "endTime": 599.37
+  },
+  {
+   "startTime": 599.37,
+   "title": "Capitol Hill",
+   "endTime": 630.26
+  },
+  {
+   "startTime": 630.26,
+   "title": "Korea and the World",
+   "endTime": 666.6
+  },
+  {
+   "startTime": 666.6,
+   "title": "Markets",
+   "endTime": 711.03
+  }
+ ]
+}
